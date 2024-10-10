@@ -9611,7 +9611,7 @@ body {
 
 h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, .logo {
   font-family: "Work Sans", sans-serif;
-  color: #00204a; }
+  color: #1b3c35; }
 
 a {
   -webkit-transition: .3s all ease;
@@ -9797,7 +9797,7 @@ textarea {
   -o-transition: .3s all ease;
   transition: .3s all ease; }
   .btn.btn-primary {
-    background: #005555;
+    background: #1b3c35;
     color: #fff; }
   .btn:hover {
     top: -2px;
@@ -9906,7 +9906,7 @@ textarea {
     font-weight: 700;
     color: #000; }
   .property-item .property-content .price {
-    color: #005555; }
+    color: #1b3c35; }
     .property-item .property-content .price span {
       position: relative;
       padding-bottom: 4px;
@@ -9997,7 +9997,7 @@ textarea {
     -ms-transform: scale(1.07);
     transform: scale(1.07); }
   .feature-h:hover [class^="icon-"], .feature-h:focus [class^="icon-"] {
-    color: #00204a; }
+    color: #1b3c35; }
 
 .img-about img {
   position: relative;
@@ -10298,7 +10298,7 @@ nav[aria-label="breadcrumb"] li:before {
   float: left;
   width: 44px;
   height: 44px;
-  background: #00204a;
+  background: #1b3c35;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
