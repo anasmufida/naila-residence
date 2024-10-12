@@ -10324,12 +10324,12 @@ nav[aria-label="breadcrumb"] li:before {
   font-size: 14px; }
 
 .site-footer {
-  background: #efefef;
+  background: #1b3c35;
   font-size: 14px;
   color: #888;
   padding: 70px 0; }
   .site-footer a {
-    color: #777;
+    color: #fff;
     position: relative;
     display: inline-block;
     text-decoration: underline; }
@@ -10351,7 +10351,7 @@ nav[aria-label="breadcrumb"] li:before {
       font-weight: 700;
       text-transform: uppercase;
       margin-bottom: 15px;
-      color: #00204a; }
+      color: #d1a04b; }
     .site-footer .widget .links {
       width: 150px; }
       .site-footer .widget .links li {
@@ -10363,7 +10363,7 @@ nav[aria-label="breadcrumb"] li:before {
       width: 40px;
       height: 40px;
       position: relative;
-      background: #ccc;
+      background: #d1a04b;
       border-radius: 40%; }
       .site-footer .social li a:before {
         display: none; }
