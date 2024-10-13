@@ -1,3 +1,8 @@
+:root
+{
+    --primary: #1b3c35;
+}
+
 .py-6 {
     padding-top: 6rem;
     padding-bottom: 6rem;
@@ -159,4 +164,33 @@
     color: #FFFFFF;
     background: #000000;
     opacity: 1;
+}
+
+/* feature */
+.feature-img {
+    position: relative;
+    height: 100%;
+    min-height: 400px;
+}
+
+.feature-img img {
+    position: absolute;
+    width: 60%;
+    height: 80%;
+    object-fit: cover;
+}
+
+.feature-img img:last-child {
+    margin: 20% 0 0 40%;
+}
+
+.feature-img::before {
+    position: absolute;
+    content: "";
+    width: 60%;
+    height: 80%;
+    top: 10%;
+    left: 20%;
+    border: 5px solid var(--primary);
+    z-index: -1;
 }
