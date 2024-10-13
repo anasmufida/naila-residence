@@ -36,6 +36,7 @@
 	var tinySdlier = function() {
 
 		var heroSlider = document.querySelectorAll('.hero-slide');
+		var priceSlider = document.querySelectorAll('.price-slide');
 		var propertySlider = document.querySelectorAll('.property-slider');
 		var imgPropertySlider = document.querySelectorAll('.img-property-slide');
 		var testimonialSlider = document.querySelectorAll('.testimonial-slider');
@@ -46,6 +47,18 @@
 				container: '.hero-slide',
 				mode: 'carousel',
 				speed: 700,
+				autoplay: true,
+				controls: false,
+				nav: false,
+				autoplayButtonOutput: false,
+				controlsContainer: '#hero-nav',
+			});
+		}		
+		if ( priceSlider.length > 0 ) {
+			var tnsPriceSlider = tns({
+				container: '.price-slide',
+				mode: 'carousel',
+				speed: 600,
 				autoplay: true,
 				controls: false,
 				nav: false,
