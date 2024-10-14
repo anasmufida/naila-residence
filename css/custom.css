@@ -219,7 +219,7 @@ a.close-chat{
   right: 0; 
 }
 .price-slide .img {
-  height: 65vh;
+  height: 75vh;
   min-height: 600px;
   background-size: cover;
   background-repeat: no-repeat;
@@ -228,6 +228,30 @@ a.close-chat{
 .price-slide .img.overlay {
   position: relative; }
 .price-slide .img.overlay:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  z-index: 1;
+}
+.price-slide2 {
+  top: 0;
+  position: absolute;
+  left: 0;
+  right: 0; 
+}
+.price-slide2 .img {
+  height: 75vh;
+  min-height: 600px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center; 
+}
+.price-slide2 .img.overlay {
+  position: relative; }
+.price-slide2 .img.overlay:before {
   content: "";
   position: absolute;
   left: 0;
