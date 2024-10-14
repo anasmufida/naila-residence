@@ -36,8 +36,6 @@
 	var tinySdlier = function() {
 
 		var heroSlider = document.querySelectorAll('.hero-slide');
-		var priceSlider = document.querySelectorAll('.price-slide');
-		var priceSlider2 = document.querySelectorAll('.price-slide2');
 		var propertySlider = document.querySelectorAll('.property-slider');
 		var imgPropertySlider = document.querySelectorAll('.img-property-slide');
 		var testimonialSlider = document.querySelectorAll('.testimonial-slider');
@@ -55,32 +53,6 @@
 				controlsContainer: '#hero-nav',
 			});
 		}		
-		if ( priceSlider.length > 0 ) {
-			var tnsPriceSlider = tns({
-				container: '.price-slide',
-				mode: 'carousel',
-				speed: 600,
-				autoplay: true,
-				controls: false,
-				nav: false,
-				autoplayButtonOutput: false,
-				controlsContainer: '#hero-nav',
-			});
-		}		
-		if ( priceSlider2.length > 0 ) {
-			var tnsPriceSlider2 = tns({
-				container: '.price-slide2',
-				mode: 'carousel',
-				speed: 600,
-				autoplay: true,
-				controls: false,
-				nav: false,
-				autoplayButtonOutput: false,
-				controlsContainer: '#hero-nav',
-			});
-		}
-
-
 		if ( imgPropertySlider.length > 0 ) {
 			var tnsPropertyImageSlider = tns({
 				container: '.img-property-slide',
