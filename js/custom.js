@@ -28,7 +28,7 @@
 		setTimeout(function() {
 			fadeOut(loader);
 			fadeOut(overlay);
-		}, 200);
+		}, 300);
 	};
 	preloader();
 	
