@@ -8,7 +8,11 @@
 		easing: 'slide',
 		once: true
 	});
-
+	/* 
+	---------------------------------------------
+	Pre-loader JS
+	--------------------------------------------- 
+	*/
 	var preloader = function() {
 
 		var loader = document.querySelector('.loader');
@@ -32,7 +36,11 @@
 	};
 	preloader();
 	
-
+	/* 
+	---------------------------------------------
+	Slider JS
+	--------------------------------------------- 
+	*/
 	var tinySdlier = function() {
 
 		var heroSlider = document.querySelectorAll('.hero-slide');
