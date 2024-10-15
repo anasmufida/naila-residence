@@ -9218,9 +9218,12 @@ textarea.form-control-lg {
         padding: 10px 15px;
         display: inline-block;
         text-decoration: none !important;
-        color: rgba(255, 255, 255, 0.5); }
+        /* color: rgba(255, 255, 255, 0.5);  */
+        color: #fff;
+      }
         .site-nav .site-navigation .site-menu > li > a:hover {
-          color: #fff; }
+          color: #d1a04b; 
+        }
       .site-nav .site-navigation .site-menu > li.cta-button a {
         padding: 6px 20px;
         border: 2px solid rgba(0, 0, 0, 0.1);
@@ -9231,7 +9234,7 @@ textarea.form-control-lg {
           background: #00204a;
           border-color: #00204a; }
       .site-nav .site-navigation .site-menu > li.active > a {
-        color: #fff; }
+        color: #d1a04b; }
     .site-nav .site-navigation .site-menu .has-children {
       position: relative; }
       .site-nav .site-navigation .site-menu .has-children > a {
@@ -9358,7 +9361,7 @@ textarea.form-control-lg {
   right: 0;
   z-index: 2000;
   padding-top: 20px;
-  background: #fff;
+  background: #1b3c35;
   height: calc(100vh);
   -webkit-transform: translateX(100%);
   -ms-transform: translateX(100%);
@@ -9417,14 +9420,14 @@ textarea.form-control-lg {
       padding: 5px 20px;
       display: block;
       position: relative;
-      color: #000; }
+      color: #fff; }
       .site-mobile-menu .site-nav-wrap a:hover {
-        color: #00204a; }
+        color: #d1a04b; }
     .site-mobile-menu .site-nav-wrap li {
       position: relative;
       display: block; }
       .site-mobile-menu .site-nav-wrap li.active > a {
-        color: #00204a; }
+        color: #d1a04b; }
     .site-mobile-menu .site-nav-wrap .arrow-collapse {
       position: absolute;
       right: 0px;
