@@ -9345,7 +9345,7 @@ textarea.form-control-lg {
       content: "";
       width: 2px;
       height: 30px;
-      background: #000; }
+      background: #fff; }
     .site-mobile-menu-close > span:before {
       -webkit-transform: rotate(45deg);
       -ms-transform: rotate(45deg);

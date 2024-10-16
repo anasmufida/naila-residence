@@ -40,7 +40,7 @@
 	---------------------------------------------
 	Slider JS
 	--------------------------------------------- 
-	*/
+	*/	
 	var tinySdlier = function() {
 
 		var heroSlider = document.querySelectorAll('.hero-slide');
