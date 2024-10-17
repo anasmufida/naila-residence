@@ -199,30 +199,42 @@
     background-size: cover;
     background-position: 100% center;
     background-repeat: no-repeat;
-    background-attachment: fixed; }
-    .sec-cta.overlay {
-    position: relative; }
-    .sec-cta.overlay:before {
-        background: #d1a04b;
-        background: -webkit-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
-        background: -o-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
-        background: linear-gradient(140deg, #d1a04b 0%, #d1a04b 100%);
-        opacity: .9;
-        overflow: hidden;
-        content: "";
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        top: 0;
-        z-index: 1; }
-    .sec-cta > .container {
+    background-attachment: fixed;
+}
+    
+.sec-cta.overlay {
+    position: relative; 
+}
+    
+.sec-cta.overlay:before {
+    background: #d1a04b;
+    background: -webkit-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
+    background: -o-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
+    background: linear-gradient(140deg, #d1a04b 0%, #d1a04b 100%);
+    opacity: 0.8;
+    overflow: hidden;
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    z-index: 0; 
+    border-radius: 20px;
+}
+    
+.sec-cta > .container {
     position: relative;
-    z-index: 2; }
-    .sec-cta .heading {
-    color: #fff; }
-    .sec-cta p {
-    color: #fff; }
+    z-index: 2;
+    /* border-radius: px;
+    overflow: hidden; */
+}
+    
+.sec-cta .heading, .sec-cta p {
+    position: relative;
+    z-index: 3;
+    color: #fff;
+}
 
 .btn.btn-outline-white-reverse {
     background-color: #fff;
@@ -231,8 +243,9 @@
 }
 
 #button-sec-cta {
-    grid-gap: 1.5rem;
+    grid-gap: 1.2rem;
     display: flex;
     flex-direction: column;
     width: 250px;
+    margin: 15px 15px;
 }
