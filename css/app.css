@@ -207,10 +207,10 @@
 }
     
 .sec-cta.overlay:before {
-    background: #d1a04b;
-    background: -webkit-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
-    background: -o-linear-gradient(310deg, #d1a04b 0%, #d1a04b 100%);
-    background: linear-gradient(140deg, #d1a04b 0%, #d1a04b 100%);
+    background: #1b3c35;
+    background: -webkit-linear-gradient(310deg, #1b3c35 0%, #1b3c35 100%);
+    background: -o-linear-gradient(310deg, #1b3c35 0%, #1b3c35 100%);
+    background: linear-gradient(140deg, #1b3c35 0%, #1b3c35 100%);
     opacity: 0.8;
     overflow: hidden;
     content: "";
@@ -237,9 +237,9 @@
 }
 
 .btn.btn-outline-white-reverse {
-    background-color: #fff;
-    border-color: #fff;
-    color: var(--primary);
+    background-color: #d1a04b;
+    border-color: #d1a04b;
+    color: #ffff;
 }
 
 #button-sec-cta {
