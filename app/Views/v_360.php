@@ -30,7 +30,7 @@
           <div class="row g-2 justify-content-around">
             <div class="card-360 border-primary col-md-12 mb-3">
               <div class="card-360">
-                <h4 class="text-center">Klik Panah Untuk Merasakan Sensasi 360° View</h4>
+                <h4 class="text-center text-white">Klik Panah Untuk Merasakan Sensasi 360° View</h4>
               </div>
               <div id="halaman_depan" class="card-body-360" style="height: 600px;"></div>
           </div>

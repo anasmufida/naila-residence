@@ -153,35 +153,27 @@
 </div>
 <!-- .site-footer -->
   
-           <!-- contact start -->
-           <div id='whatsapp-chat' class='hide'>
-            <div class='header-chat'>
-                <div class='head-home'>
-                    <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
-                </div>
+    <!-- contact start -->
+    <div id='whatsapp-chat' class='hide'>
+        <div class='header-chat'>
+            <div class='head-home'>
+                <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
             </div>
+        </div>
+        <?php foreach ($data_cta as $value) : ?>
           <div class='home-chat'>
-            <a class='informasi' href='https://wa.me/+6285750911052' target="_blank" title='Chat Whatsapp'>
+            <a class='informasi' href='https://wa.me/+<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
                 <div class='info-avatar'>
                     <img src='https://2.bp.blogspot.com/-y6xNA_8TpFo/XXWzkdYk0MI/AAAAAAAAA5s/RCzTBJ_FbMwVt5AEZKekwQqiDNqdNQJjgCLcBGAs/s70/supportmale.png'/>
                 </div>
                 <div class='info-chat'>
                     <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
-                    <span class='chat-nama'>Moh. Nadin</span>
+                    <span class='chat-nama'><?= $value['nama']; ?></span>
                     <b class="wa-online">Online</b>
                 </div>
             </a>
-            <a class='informasi' href='https://wa.me/+6285787763053' title='Chat Whatsapp'>
-                <div class='info-avatar'>
-                    <img src='https://4.bp.blogspot.com/-X1Xs2iRKabY/XXWzkqQ-iDI/AAAAAAAAA5w/HSyhR0gIXvUzlAx5XgaZzmlrCJkTgrOFQCLcBGAs/s70/supportfemale.png'/>
-                </div>
-                <div class='info-chat'>
-                    <span class='chat-label'>Butuh Cepat? Langsung Order Disini</span>
-                    <span class='chat-nama'>Ahmat Fauzi</span>
-                    <b class="wa-online">Online</b>
-                </div>
-             </a>
-         </div>
+          </div>
+          <?php endforeach; ?>
           <a class='close-chat' href='javascript:void'>×</a>
        </div>
       <a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
