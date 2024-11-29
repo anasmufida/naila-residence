@@ -125,6 +125,20 @@
     border-bottom: 22px solid transparent;
 }
 
+.card-360 {
+    background-color: #1b3c35;
+    padding: 10px 10px;
+    border-radius: 15px;
+}
+
+.card-body-360 {
+    border-radius: 10px;
+}
+
+.card-360 h4 {
+    color: #fff;
+}
+
 @keyframes pulse-border {
     0% {
         transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
