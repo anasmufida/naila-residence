@@ -3,6 +3,7 @@
 namespace App\Controllers;
 use App\Models\ModelCta;
 use App\Models\ModelContact;
+use App\Controllers\BaseController;
 
 class Frontend extends BaseController
 {

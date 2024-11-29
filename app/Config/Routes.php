@@ -12,3 +12,8 @@ $routes->get('360View', 'Frontend::threeSixtyView');
 $routes->get('price', 'Frontend::price');
 $routes->get('kpr', 'Frontend::KPR');
 $routes->get('contact', 'Frontend::contact');
+
+$routes->group('admin', static function ($routes) {
+    // dashboard
+    $routes->get('/', 'Admin\Admin::index');
+});
