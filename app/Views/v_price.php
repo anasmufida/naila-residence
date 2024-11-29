@@ -1,0 +1,105 @@
+<div class="hero page-inner overlay" style="background-image: url('<?= base_url('web_naila_residence') ?>/images/tes.jpg')">
+        <div class="container">
+          <div class="row justify-content-center align-items-center">
+            <div class="col-lg-9 text-center mt-5">
+              <h1 class="heading" data-aos="fade-up" style="color: #d1a04b;">Price</h1>
+              <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                <ol class="breadcrumb text-center justify-content-center">
+                  <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                  <li class="breadcrumb-item active text-white-50" aria-current="page">Price</li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section mt-5">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-5">
+              <h2 class="font-weight-bold heading mb-5">Harga Rumah Siap Huni Tipe 65</h2>
+            </div>
+          </div>
+          <div class="row justify-content-center mb-5">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+              <img src="<?= base_url('web_naila_residence') ?>/images/feature12.jpg" alt="Image" class="img-fluid-price" />
+            </div>
+            <div class="col-md-4 mt-lg-5" data-aos="fade-up" data-aos-delay="100">
+              <img src="<?= base_url('web_naila_residence') ?>/images/feature5.jpg" alt="Image" class="img-fluid-price" />
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+              <img src="<?= base_url('web_naila_residence') ?>/images/feature7.jpg" alt="Image" class="img-fluid-price" />
+            </div>          
+            <div class="col-lg-5 plist mt-5">
+                  <div class="itemplist">
+                    <div class="innerplist">
+                        <h3>Rumah Tipe 65</h3>
+                        <h5>Bagian Dalam Komplek</h5>
+                        <h3 class="mt-2" style="font-size: 20px;">Harga Cash</h3>
+                          <b>Rp475.000.000</b>
+                        <h3 class="mt-2" style="font-size: 20px;">Harga Kredit/KPR</h3>
+                          <b>Rp485.000.000</b>
+                        <ul>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Tersedia<span >8 unit</span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Luas Tanah<span>165 M<sup>2</sup></span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Luas Bangunan<span>65 M<sup>2</sup></span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Payment Cash<span>Cash/Cashless</span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Payment KPR<span>Semua Bank</span></li>
+                            <li><img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" width="150px" height="37px"/><span>                     
+                              <div class="text-lg-end mt-1">
+                                <a href="<?= base_url('kpr') ?>" class="btn btn-warning text-white py-2 px-3">Lihat Simulasi KPR Btn Syariah</a>
+                              </div>  
+                              </span>
+                            </li>
+                        </ul>
+                          <div class="actplist">
+                              <span >Tertarik dengan tipe ini ?</span>
+                              <a href="https://wa.me/+6285750911052" class="btn-primary"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
+                          </div>
+                    </div>
+                </div>
+            </div>           
+             <div class="col-lg-5 plist mt-5">
+                  <div class="itemplist">
+                    <div class="innerplist">
+                        <h3>Rumah Tipe 65</h3>
+                        <h5>Bagian Depan Komplek</h5>
+                        <h3 class="mt-2" style="font-size: 20px;">Harga Cash</h3>
+                         <b>Rp505.000.000</b>
+                        <h3 class="mt-2" style="font-size: 20px;">Harga Kredit/KPR</h3>
+                          <b>Rp525.000.000</b>
+                        <ul>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Tersedia<span >4 unit</span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Luas Tanah<span>165 M<sup>2</sup></span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Luas Bangunan<span>65 M<sup>2</sup></span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Payment Cash<span>Cash/Cashless</span></li>
+                            <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                              Payment KPR<span>Semua Bank</span></li>
+                            <li>
+                              <img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" width="150px" height="37px"/><span>                     
+                              <div class="text-lg-end mt-1">
+                                <a href="<?= base_url('kpr') ?>" class="btn btn-warning text-white py-2 px-3">Lihat Simulasi KPR Btn Syariah</a>
+                              </div>  
+                              </span>
+                            </li>
+                        </ul>
+                          <div class="actplist">
+                              <span >Tertarik dengan tipe ini ?</span>
+                              <a href="https://wa.me/+6285750911052" class="btn-primary"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
+                          </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
