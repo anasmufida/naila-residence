@@ -17,7 +17,12 @@ $routes->group('admin', static function ($routes) {
     // dashboard
     $routes->get('/', 'Admin\Admin::index');
     // home
-    $routes->get('home', 'Admin\Home::index');
+        //slider
+        $routes->get('home/slider', 'Admin\Home::index');        
+        //galeri home
+        $routes->get('home/galeri', 'Admin\Home::galeriHome');        
+        //tengang kami home
+        $routes->get('home/tentang', 'Admin\Home::tentangKami');
     // price
     $routes->get('price', 'Admin\Price::index');
     // contact us

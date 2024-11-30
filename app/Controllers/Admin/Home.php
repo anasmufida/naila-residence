@@ -16,9 +16,190 @@ class Home extends BaseController
         $data = [
             'title' => 'Edit Slider Image Home',
             'menu_active' => 'home',
-            'sub_menu' => 'slider_home',
             'data_slider' => $this->modelHome->dataSliderHome(),
         ];
         return view('backend/home/v_slider_home',$data);
     }
+    public function updateDataSlider(){
+        try {
+            $validation = \Config\Services::validation();
+ 
+            $rules = [
+                'image_slider_1' => [
+                    'label' => 'Image Slider 1',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],
+            ];
+ 
+            $validation->setRules($rules);
+ 
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('home/slider'));
+            }
+ 
+            $image_slider_1 = $this->request->getFile('image_slider_1');
+            $image_slider_2 = $this->request->getFile('image_slider_2');
+            $image_slider_3 = $this->request->getFile('image_slider_3');
+            // cek gambar, apakah tetap gambar lama
+            if ($fileSampul->getError() == 4) {
+                $namaSampul = $this->request->getVar('sampulLama');
+            } else {
+                $namaSampul = $fileSampul->getName();
+                //pindahkan gambar
+                $fileSampul->move('img', $namaSampul);
+    
+                //hapus gambar lama digantii gambar baru
+                unlink('img/' . $this->request->getVar('sampulLama'));
+            }
+
+            $data = [
+                'image_slider_1' => $image_slider_1,
+                'image_slider_2' => $image_slider_2,
+                'image_slider_3' => $image_slider_3,
+            ];
+            $this->modelHome->updateSliderHome($data);
+            if ($data) {
+                session()->setFlashdata('success', 'Data berhasil ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            }    
+            else if (!$data) {
+                session()->setFlashdata('failed', 'Data gagal ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            } 
+        } catch (\Exception $e) {
+            exit($e->getMessage());
+        }
+    }
+    // galeri home
+    public function galeriHome()
+    {
+        $data = [
+            'title' => 'Edit Slider Image Home',
+            'menu_active' => 'galeri_home',
+            'data_slider' => $this->modelHome->dataGaleriHome(),
+        ];
+        return view('backend/home/v_galeri_home',$data);
+    }
+    public function updateDataGaleriHome(){
+        try {
+            $validation = \Config\Services::validation();
+ 
+            $rules = [
+                'image_slider_1' => [
+                    'label' => 'Image Slider 1',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],
+            ];
+ 
+            $validation->setRules($rules);
+ 
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('home/slider'));
+            }
+ 
+            $image_slider_1 = $this->request->getFile('image_slider_1');
+            $image_slider_2 = $this->request->getFile('image_slider_2');
+            $image_slider_3 = $this->request->getFile('image_slider_3');
+            // cek gambar, apakah tetap gambar lama
+            if ($fileSampul->getError() == 4) {
+                $namaSampul = $this->request->getVar('sampulLama');
+            } else {
+                $namaSampul = $fileSampul->getName();
+                //pindahkan gambar
+                $fileSampul->move('img', $namaSampul);
+    
+                //hapus gambar lama digantii gambar baru
+                unlink('img/' . $this->request->getVar('sampulLama'));
+            }
+
+            $data = [
+                'image_slider_1' => $image_slider_1,
+                'image_slider_2' => $image_slider_2,
+                'image_slider_3' => $image_slider_3,
+            ];
+            $this->modelHome->updateSliderHome($data);
+            if ($data) {
+                session()->setFlashdata('success', 'Data berhasil ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            }    
+            else if (!$data) {
+                session()->setFlashdata('failed', 'Data gagal ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            } 
+        } catch (\Exception $e) {
+            exit($e->getMessage());
+        }
+    }
+    //tengtang kami
+    public function tentangKami()
+    {
+        $data = [
+            'title' => 'Edit Tengtang Kami Home',
+            'menu_active' => 'tentang_kami',
+            'data_tentang' => $this->modelHome->dataTentangKami(),
+        ];
+        return view('backend/home/v_tentangKami_home',$data);
+    }
+    public function updateDataTentangKami(){
+        try {
+            $validation = \Config\Services::validation();
+ 
+            $rules = [
+                'image_slider_1' => [
+                    'label' => 'Image Slider 1',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],
+            ];
+ 
+            $validation->setRules($rules);
+ 
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('home/slider'));
+            }
+ 
+            $image_slider_1 = $this->request->getFile('image_slider_1');
+            $image_slider_2 = $this->request->getFile('image_slider_2');
+            $image_slider_3 = $this->request->getFile('image_slider_3');
+            // cek gambar, apakah tetap gambar lama
+            if ($fileSampul->getError() == 4) {
+                $namaSampul = $this->request->getVar('sampulLama');
+            } else {
+                $namaSampul = $fileSampul->getName();
+                //pindahkan gambar
+                $fileSampul->move('img', $namaSampul);
+    
+                //hapus gambar lama digantii gambar baru
+                unlink('img/' . $this->request->getVar('sampulLama'));
+            }
+
+            $data = [
+                'image_slider_1' => $image_slider_1,
+                'image_slider_2' => $image_slider_2,
+                'image_slider_3' => $image_slider_3,
+            ];
+            $this->modelHome->updateSliderHome($data);
+            if ($data) {
+                session()->setFlashdata('success', 'Data berhasil ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            }    
+            else if (!$data) {
+                session()->setFlashdata('failed', 'Data gagal ditambahkan');
+                return redirect()->to(base_url('home/slider'));
+            } 
+        } catch (\Exception $e) {
+            exit($e->getMessage());
+        }
+    }   
 }
