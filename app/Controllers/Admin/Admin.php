@@ -20,6 +20,6 @@ class Admin extends BaseController
             'title' => 'Dashboard',
             'menu_active' => 'dashboard',
         ];
-        return view('backend/v_dashboard',$data);
-    }
+        return view('backend/v_admin_dashboard',$data);
+    } 
 }

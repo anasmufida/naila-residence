@@ -103,12 +103,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/7.2.0/sweetalert2.all.min.js"></script>
     <!-- my js -->
     <script src="<?= base_url('backEnd_template') ?>/assets/js/app.js"></script>
-    
-    <script>
-        // Simple Datatable
-        // let table1 = document.querySelector('#table1');
-        // let dataTable = new simpleDatatables.DataTable(table1); 
-    </script>
+    <script src="<?= base_url('backEnd_template') ?>/assets/js/my.js"></script>
+
     <script type="text/javascript">
     document.addEventListener("DOMContentLoaded", function() {
         <?php if (session()->getFlashdata('success')) : ?>

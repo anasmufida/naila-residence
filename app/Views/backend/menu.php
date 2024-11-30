@@ -1,8 +1,8 @@
-<div class="sidebar-wrapper active">
+<div class="sidebar-wrapper active bg-primary">
 <div class="sidebar-header">
                     <div class="d-flex justify-content-between">
-                        <div class="logo" style="margin-left: 28px;color:#45b39d;">
-                            <a href="index.html">E-ABSENSI</a>
+                        <div class="logo" style="margin-left: 18px;">
+                            <a href="index.html" class="text-white">Naila Residence</a>
                         </div>
                         <div class="toggler">
                             <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
@@ -14,82 +14,84 @@
 
                         <li class="sidebar-item  <?= $menu_active == 'dashboard' ? 'active' : ''; ?>">
                             <a href="<?= base_url('admin') ?>" class="sidebar-link">
-                                <i class="text-primary bi bi-speedometer2"></i>
-                                <span class="text-primary">Dashboard</span>
+                                <i class="text-white bi bi-speedometer2"></i>
+                                <span class="text-white">Dashboard</span>
                             </a>
                         </li>
+
+
                     
 
-                        <li class="sidebar-title text-primary">Edit Menu</li>
+                        <li class="sidebar-title text-white">Edit Menu</li>
                         
-                        <li class="sidebar-item  has-sub">
+                        <li class="sidebar-item <?= $menu_active == 'home' ? 'active' : ''; ?>  has-sub ">
                             <a href="#" class="sidebar-link">
-                                <i class="text-primary bi bi-house-door-fill"></i>
-                                <span>Home</span>
+                                <i class="text-white bi bi-house-door-fill"></i>
+                                <span class="text-white">Home</span>
                             </a>
-                            
-                            <ul class="submenu submenu-closed" style="--submenu-height: 344px;">   
-                                <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link">Slider Image</a>
-                                </li>    
-                                <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link">Galeri</a>
-                                </li>
-                                <li class="submenu-item  ">
+                            <ul class="submenu <?= $menu_active == 'home' ? 'active' : ''; ?> submenu-open" style="--submenu-height: 172px;">     
+                                <li class="submenu-item <?= $subs_menu == 'slider_home' ? 'active' : ''; ?>">
+                                    <a href="<?= base_url('admin/home') ?>" class="submenu-link">Slider Image</a>
+                                </li>        
+                                <li class="submenu-item">
+                                    <a href="#" class=" submenu-link">Galeri</a>
+                                </li>  
+                                <li class="submenu-item ">
                                     <a href="#" class="submenu-link">Tentang Kami</a>  
                                 </li>
                             </ul>
-                        </li>                        
+                        </li> 
+
                         <li class="sidebar-item  has-sub">
                             <a href="#" class="sidebar-link">
-                                <i class="text-primary bi bi-cash"></i>
-                                <span>Price</span>
+                                <i class="text-white bi bi-cash"></i>
+                                <span class="text-white">Price</span>
                             </a>
                             
                             <ul class="submenu submenu-closed" style="--submenu-height: 344px;">   
                                 <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link">Price Image</a>
+                                    <a href="#" class="submenu-link text-white">Price Image</a>
                                 </li>    
                                 <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link">Price Card 1</a>
+                                    <a href="#" class="submenu-link text-white">Price Card 1</a>
                                 </li>
                                 <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link">Price Card 2</a>  
+                                    <a href="#" class="submenu-link text-white">Price Card 2</a>  
                                 </li>
                             </ul>
                         </li>
-                        <li class="sidebar-item">
-                            <a href="#" class='sidebar-link'>
-                                <i class="text-primary bi bi-person-lines-fill"></i>
-                                <span class="text-primary">Contact Us</span>
+                        <li class="sidebar-item <?= $menu_active == 'contact' ? 'active' : ''; ?>">
+                            <a href="<?= base_url('admin/contact') ?>" class='sidebar-link'>
+                                <i class="text-white bi bi-person-lines-fill"></i>
+                                <span class="text-white">Contact Us</span>
                             </a>
                         </li>                        
-                        <li class="sidebar-item">
-                            <a href="#" class='sidebar-link'>
-                                <i class="text-primary bi bi-telephone-outbound-fill"></i>
-                                <span class="text-primary">Call To Action</span>
+                        <li class="sidebar-item <?= $menu_active == 'cta' ? 'active' : ''; ?>">
+                            <a href="<?= base_url('admin/cta') ?>" class='sidebar-link'>
+                                <i class="text-white bi bi-telephone-outbound-fill"></i>
+                                <span class="text-white">Call To Action</span>
                             </a>
                         </li>                        
-                        <li class="sidebar-item">
-                            <a href="#" class='sidebar-link'>
-                                <i class="text-primary fas fa-shoe-prints"></i>
-                                <span class="text-primary">Footer</span>
+                        <li class="sidebar-item <?= $menu_active == 'footer' ? 'active' : ''; ?>">
+                            <a href="<?= base_url('admin/footer') ?>" class='sidebar-link'>
+                                <i class="text-white fas fa-shoe-prints"></i>
+                                <span class="text-white">Footer</span>
                             </a>
                         </li>
                          
-                        <li class="sidebar-title text-primary">profile</li>
+                        <li class="sidebar-title text-white">profile</li>
 
                         <li class="sidebar-item">
                             <a href="#" class='sidebar-link'>
-                                <i class="text-primary bi bi-person-badge"></i>
-                                <span class="text-primary">Profile</span>
+                                <i class="text-white bi bi-person-badge"></i>
+                                <span class="text-white">Profile</span>
                                 <span class="badge bg-danger" style="margin-left:83px;">soon</span>
                             </a>
                         </li>                        
                         <li class="sidebar-item">
                             <a href="#" class='sidebar-link'>
-                                <i class="text-primary bi bi-eye-slash-fill"></i>
-                                <span class="text-primary">Ubah Password</span>
+                                <i class="text-white bi bi-eye-slash-fill"></i>
+                                <span class="text-white">Ubah Password</span>
                                 <span class="badge bg-danger" style="margin-left:60px;">soon</span>
                             </a>
                         </li>                        

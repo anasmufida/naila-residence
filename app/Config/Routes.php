@@ -16,4 +16,14 @@ $routes->get('contact', 'Frontend::contact');
 $routes->group('admin', static function ($routes) {
     // dashboard
     $routes->get('/', 'Admin\Admin::index');
+    // home
+    $routes->get('home', 'Admin\Home::index');
+    // price
+    $routes->get('price', 'Admin\Price::index');
+    // contact us
+    $routes->get('contact', 'Admin\Contact::index');
+    // call to action
+    $routes->get('cta', 'Admin\Cta::index');
+    // footer
+    $routes->get('footer', 'Admin\Footer::index');
 });
