@@ -94,6 +94,7 @@ class Home extends BaseController
             exit($e->getMessage());
         }
     }
+
     // galeri home
     public function galeriHome()
     {
@@ -106,58 +107,138 @@ class Home extends BaseController
     }
     public function updateDataGaleriHome(){
         try {
-            $validation = \Config\Services::validation();
+            // $validation = \Config\Services::validation();
  
-            $rules = [
-                'image_slider_1' => [
-                    'label' => 'Image Slider 1',
-                    'rules' => 'required',
-                    'errors' => [
-                        'required' => '{field} harus diisi dulu',
-                    ]
-                ],
-            ];
+            // $rules = [
+            //     'image_slider_1' => [
+            //         'label' => 'Image Slider 1',
+            //         'rules' => 'required',
+            //         'errors' => [
+            //             'required' => '{field} harus diisi dulu',
+            //         ]
+            //     ],
+            // ];
  
-            $validation->setRules($rules);
+            // $validation->setRules($rules);
  
-            if (!$validation->withRequest($this->request)->run()) {
-                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-                 return redirect()->to(base_url('home/slider'));
-            }
+            // if (!$validation->withRequest($this->request)->run()) {
+            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+            //      return redirect()->to(base_url('home/slider'));
+            // }
  
-            $image_slider_1 = $this->request->getFile('image_slider_1');
-            $image_slider_2 = $this->request->getFile('image_slider_2');
-            $image_slider_3 = $this->request->getFile('image_slider_3');
-            // cek gambar, apakah tetap gambar lama
-            if ($fileSampul->getError() == 4) {
-                $namaSampul = $this->request->getVar('sampulLama');
+            $fotorumah_depan = $this->request->getFile('fotorumah_depan');
+            $fotorumah_halaman = $this->request->getFile('fotorumah_halaman');
+            $fotorumah_samping = $this->request->getFile('fotorumah_samping');
+            $fotorumah_belakang = $this->request->getFile('fotorumah_belakang');
+            $fotoperumahan_depan = $this->request->getFile('fotoperumahan_depan');
+            $fotoperumahan_dalam = $this->request->getFile('fotoperumahan_dalam');
+            $fotoperumahan_belakang = $this->request->getFile('fotoperumahan_belakang');
+            $fotoperumahan_keseluruhan = $this->request->getFile('fotoperumahan_keseluruhan');
+           // cek gambar, apakah tetap gambar lama
+            if ($fotorumah_depan->getError() == 4) {
+                $rumah_depan = $this->request->getVar('rumah_depan_Lama');
             } else {
-                $namaSampul = $fileSampul->getName();
+                $rumah_depan = $fotorumah_depan->getName();
                 //pindahkan gambar
-                $fileSampul->move('img', $namaSampul);
-    
+                $fotorumah_depan->move('web_naila_residence/images_tes/', $rumah_depan);
+
                 //hapus gambar lama digantii gambar baru
-                unlink('img/' . $this->request->getVar('sampulLama'));
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_depan_Lama'));
+            }
+
+            if ($fotorumah_halaman->getError() == 4) {
+                $rumah_halaman = $this->request->getVar('rumah_halaman_Lama');
+            } else {
+                $rumah_halaman = $fotorumah_halaman->getName();
+
+                $fotorumah_halaman->move('web_naila_residence/images_tes/', $rumah_halaman);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_halaman_Lama'));
+            }  
+
+            if ($fotorumah_samping->getError() == 4) {
+                $rumah_samping = $this->request->getVar('rumah_samping_Lama');
+            } else {
+                $rumah_samping = $fotorumah_samping->getName();
+
+                $fotorumah_samping->move('web_naila_residence/images_tes/', $rumah_samping);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_samping_Lama'));
+            } 
+
+            if ($fotorumah_belakang->getError() == 4) {
+                $rumah_belakang = $this->request->getVar('rumah_belakang_Lama');
+            } else {
+                $rumah_belakang = $fotorumah_belakang->getName();
+
+                $fotorumah_belakang->move('web_naila_residence/images_tes/', $rumah_belakang);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_belakang_Lama'));
+            }            
+            
+            if ($fotoperumahan_depan->getError() == 4) {
+                $perumahan_depan = $this->request->getVar('perumahan_depan_Lama');
+            } else {
+                $perumahan_depan = $fotoperumahan_depan->getName();
+
+                $fotoperumahan_depan->move('web_naila_residence/images_tes/', $perumahan_depan);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_depan_Lama'));
+            }            
+            
+            if ($fotoperumahan_dalam->getError() == 4) {
+                $perumahan_dalam = $this->request->getVar('perumahan_dalam_Lama');
+            } else {
+                $perumahan_dalam = $fotoperumahan_dalam->getName();
+
+                $fotoperumahan_dalam->move('web_naila_residence/images_tes/', $perumahan_dalam);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_dalam_Lama'));
+            }            
+            
+            if ($fotoperumahan_belakang->getError() == 4) {
+                $perumahan_belakang = $this->request->getVar('perumahan_belakang_Lama');
+            } else {
+                $perumahan_belakang = $fotoperumahan_belakang->getName();
+
+                $fotoperumahan_belakang->move('web_naila_residence/images_tes/', $perumahan_belakang);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_belakang_Lama'));
+            }            
+            
+            if ($fotoperumahan_keseluruhan->getError() == 4) {
+                $perumahan_keselurahan = $this->request->getVar('perumahan_keseluruhan_Lama');
+            } else {
+                $perumahan_keselurahan = $fotoperumahan_keseluruhan->getName();
+
+                $fotoperumahan_keseluruhan->move('web_naila_residence/images_tes/', $perumahan_keselurahan);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_keseluruhan_Lama'));
             }
 
             $data = [
-                'image_slider_1' => $image_slider_1,
-                'image_slider_2' => $image_slider_2,
-                'image_slider_3' => $image_slider_3,
+                'fotorumah_depan' => $rumah_depan,
+                'fotorumah_halaman' => $rumah_halaman,
+                'fotorumah_samping' => $rumah_samping,
+                'fotorumah_belakang' => $rumah_belakang,
+                'fotoperumahan_depan' => $perumahan_depan,
+                'fotoperumahan_dalam' => $perumahan_dalam,
+                'fotoperumahan_keseluruhan' => $perumahan_keselurahan,
             ];
-            $this->modelHome->updateSliderHome($data);
+            $this->modelHome->updateDataGaleriHome($data);
             if ($data) {
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/galeri'));
             }    
             else if (!$data) {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/galeri'));
             } 
         } catch (\Exception $e) {
             exit($e->getMessage());
         }
     }
+
     //tengtang kami
     public function tentangKami()
     {

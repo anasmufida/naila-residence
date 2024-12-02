@@ -21,7 +21,16 @@
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form action="<?= base_url('setting/update') ?>" method="post" class="form form-horizontal">
+                                            <form action="<?= base_url('admin/home/galeri/update') ?>" method="post" class="form form-horizontal" enctype="multipart/form-data">
+                                                <?= csrf_field(); ?>
+                                                <input type="hidden" name="rumah_depan_Lama" value="<?= $data_galeri['fotorumah_depan']; ?>">
+                                                <input type="hidden" name="rumah_halaman_Lama" value="<?= $data_galeri['fotorumah_halaman']; ?>">
+                                                <input type="hidden" name="rumah_samping_Lama" value="<?= $data_galeri['fotorumah_samping']; ?>">
+                                                <input type="hidden" name="rumah_belakang_Lama" value="<?= $data_galeri['fotorumah_belakang']; ?>">
+                                                <input type="hidden" name="perumahan_depan_Lama" value="<?= $data_galeri['fotoperumahan_depan']; ?>">
+                                                <input type="hidden" name="perumahan_dalam_Lama" value="<?= $data_galeri['fotoperumahan_dalam']; ?>">
+                                                <input type="hidden" name="perumahan_belakang_Lama" value="<?= $data_galeri['fotoperumahan_belakang']; ?>">
+                                                <input type="hidden" name="perumahan_keseluruhan_Lama" value="<?= $data_galeri['fotoperumahan_keseluruhan']; ?>">
                                                 <div class="form-body">
                                                     <div class="row">
                                                         <div class="col-md-4">
@@ -29,13 +38,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_depan']; ?>"
+                                                                <img id="selectedGaleri1" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_depan']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <input type="file" class="form-control d-none" name="fotorumah_depan" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedGaleri1')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -45,13 +54,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_halaman']; ?>"
+                                                                <img id="selectedGaleri2" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_halaman']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile2">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotorumah_halaman" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedGaleri2')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -61,13 +70,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_samping']; ?>"
+                                                                <img id="selectedGaleri3" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_samping']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile3">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotorumah_samping" accept="image/*" id="customFile3" onchange="displaySelectedImage(event, 'selectedGaleri3')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -77,13 +86,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_belakang']; ?>"
+                                                                <img id="selectedGaleri4" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotorumah_belakang']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile4">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotorumah_belakang" accept="image/*" id="customFile4" onchange="displaySelectedImage(event, 'selectedGaleri4')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -93,13 +102,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_depan']; ?>"
+                                                                <img id="selectedGaleri5" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_depan']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile5">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotoperumahan_depan" accept="image/*" id="customFile5" onchange="displaySelectedImage(event, 'selectedGaleri5')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -109,13 +118,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_dalam']; ?>"
+                                                                <img id="selectedGaleri6" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_dalam']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile6">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotoperumahan_dalam" accept="image/*" id="customFile6" onchange="displaySelectedImage(event, 'selectedGaleri6')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -125,13 +134,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_belakang']; ?>"
+                                                                <img id="selectedGaleri7" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_belakang']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile7">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotoperumahan_belakang" accept="image/*" id="customFile7" onchange="displaySelectedImage(event, 'selectedGaleri7')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -141,13 +150,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>"
+                                                                <img id="selectedGaleri8" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile8">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="fotoperumahan_keseluruhan" accept="image/*" id="customFile8" onchange="displaySelectedImage(event, 'selectedGaleri8')" />
                                                                 </div>
                                                             </div>
                                                         </div>
