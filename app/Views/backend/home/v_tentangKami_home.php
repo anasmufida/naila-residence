@@ -55,6 +55,10 @@
                                                                 </div>
                                                             </div>
                                                         </div>
+                                                        <div class="col-12 d-flex justify-content-end mt-3">
+                                                            <button type="reset" class="btn btn-light-secondary me-1 mb-1">Reset</button>
+                                                            <button type="submit" class="btn btn-primary me-1 mb-1">Submit</button>
+                                                        </div>
                                                     </div>
                                                 </div>
                                             </form>

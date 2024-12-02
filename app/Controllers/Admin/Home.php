@@ -78,9 +78,9 @@ class Home extends BaseController
     public function galeriHome()
     {
         $data = [
-            'title' => 'Edit Slider Image Home',
+            'title' => 'Edit Gelari Home',
             'menu_active' => 'galeri_home',
-            'data_slider' => $this->modelHome->dataGaleriHome(),
+            'data_galeri' => $this->modelHome->dataGaleriHome(),
         ];
         return view('backend/home/v_galeri_home',$data);
     }
