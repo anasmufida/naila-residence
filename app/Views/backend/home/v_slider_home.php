@@ -21,7 +21,11 @@
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form action="<?= base_url('setting/update') ?>" method="post" class="form form-horizontal">
+                                            <form action="<?= base_url('admin/home/slider/update') ?>" method="post" class="form form-horizontal" enctype="multipart/form-data">
+                                                <?= csrf_field(); ?>
+                                                <input type="hidden" name="image_slider_1Lama" value="<?= $data_slider['image_slider_1']; ?>">
+                                                <input type="hidden" name="image_slider_2Lama" value="<?= $data_slider['image_slider_2']; ?>">
+                                                <input type="hidden" name="image_slider_3Lama" value="<?= $data_slider['image_slider_3']; ?>">
                                                 <div class="form-body">
                                                     <div class="row">
                                                         <div class="col-md-4">
@@ -29,13 +33,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_1']; ?>"
+                                                                <img id="selectedSlider1" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_1']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_1')) ? 'is-invalid' : ''; ?>" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedSlider1')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -45,13 +49,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_2']; ?>"
+                                                                <img id="selectedSlider2" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_2']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile2">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_2')) ? 'is-invalid' : ''; ?>" name="image_slider_2" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedSlider2')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -61,13 +65,13 @@
                                                         </div>
                                                         <div class="col-md-8">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_3']; ?>"
+                                                                <img id="selectedSlider3" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_3']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_3" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile3">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_3')) ? 'is-invalid' : ''; ?>" name="image_slider_3" accept="image/*" id="customFile3" onchange="displaySelectedImage(event, 'selectedSlider3')" />
                                                                 </div>
                                                             </div>
                                                         </div>

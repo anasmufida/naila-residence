@@ -18,11 +18,12 @@ $routes->group('admin', static function ($routes) {
     $routes->get('/', 'Admin\Admin::index');
     // home
         //slider
-        $routes->get('home/slider', 'Admin\Home::index');        
+        $routes->get('home/slider', 'Admin\Home::index');
+        $routes->post('home/slider/update', 'Admin\Home::updateDataSlider');        
         //galeri home
         $routes->get('home/galeri', 'Admin\Home::galeriHome');        
         //tengang kami home
-        $routes->get('home/tentang', 'Admin\Home::tentangKami');
+        $routes->get('home/tentang', 'Admin\Home::tentangKamit');
     // price
     $routes->get('price', 'Admin\Price::index');
     // contact us

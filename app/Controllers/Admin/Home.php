@@ -13,62 +13,84 @@ class Home extends BaseController
     }
     public function index()
     {
+        session();
         $data = [
             'title' => 'Edit Slider Image Home',
             'menu_active' => 'home',
+            'validation' => session()->getFlashdata('validation') ?? \Config\Services::validation(),
             'data_slider' => $this->modelHome->dataSliderHome(),
         ];
         return view('backend/home/v_slider_home',$data);
     }
     public function updateDataSlider(){
         try {
-            $validation = \Config\Services::validation();
+            // $validation = \Config\Services::validation();
  
-            $rules = [
-                'image_slider_1' => [
-                    'label' => 'Image Slider 1',
-                    'rules' => 'required',
-                    'errors' => [
-                        'required' => '{field} harus diisi dulu',
-                    ]
-                ],
-            ];
+            // $rules = [
+            //     'image_slider_1' => [
+            //         'label' => 'Image Slider 1',
+            //         'rules' => 'required',
+            //         'errors' => [
+            //             'required' => '{field} harus diisi dulu',
+            //         ]
+            //     ],
+            // ];
  
-            $validation->setRules($rules);
+            // $validation->setRules($rules);
  
-            if (!$validation->withRequest($this->request)->run()) {
-                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-                 return redirect()->to(base_url('home/slider'));
-            }
+            // if (!$validation->withRequest($this->request)->run()) {
+            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+            //      return redirect()->to(base_url('admin/home/slider'));
+            // }
  
             $image_slider_1 = $this->request->getFile('image_slider_1');
             $image_slider_2 = $this->request->getFile('image_slider_2');
             $image_slider_3 = $this->request->getFile('image_slider_3');
+            
             // cek gambar, apakah tetap gambar lama
-            if ($fileSampul->getError() == 4) {
-                $namaSampul = $this->request->getVar('sampulLama');
+            if ($image_slider_1->getError() == 4) {
+                $slider_1 = $this->request->getVar('image_slider_1Lama');
             } else {
-                $namaSampul = $fileSampul->getName();
+                $slider_1 = $image_slider_1->getName();
                 //pindahkan gambar
-                $fileSampul->move('img', $namaSampul);
+                $image_slider_1->move('web_naila_residence/images_tes/', $slider_1);
     
                 //hapus gambar lama digantii gambar baru
-                unlink('img/' . $this->request->getVar('sampulLama'));
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_1Lama'));
+            }
+
+            if ($image_slider_2->getError() == 4) {
+                $slider_2 = $this->request->getVar('image_slider_2Lama');
+            } else {
+                $slider_2 = $image_slider_2->getName();
+
+                $image_slider_2->move('web_naila_residence/images_tes/', $slider_2);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_2Lama'));
+            }            
+            if ($image_slider_3->getError() == 4) {
+                $slider_3 = $this->request->getVar('image_slider_3Lama');
+            } else {
+                $slider_3 = $image_slider_3->getName();
+
+                $image_slider_3->move('web_naila_residence/images_tes/', $slider_3);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_3Lama'));
             }
 
             $data = [
-                'image_slider_1' => $image_slider_1,
-                'image_slider_2' => $image_slider_2,
-                'image_slider_3' => $image_slider_3,
+                'image_slider_1' => $slider_1,
+                'image_slider_2' => $slider_2,
+                'image_slider_3' => $slider_3,
             ];
             $this->modelHome->updateSliderHome($data);
             if ($data) {
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/slider'));
             }    
             else if (!$data) {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/slider'));
             } 
         } catch (\Exception $e) {
             exit($e->getMessage());

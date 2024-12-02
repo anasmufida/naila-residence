@@ -3,15 +3,18 @@
 namespace App\Controllers;
 use App\Models\ModelCta;
 use App\Models\ModelContact;
+use App\Models\ModelHome;
 use App\Controllers\BaseController;
 
 class Frontend extends BaseController
 {
     protected $modelCta;
     protected $modelContact;
+    protected $modelHome;
     public function __construct() {
         $this->modelCta = new ModelCta();
         $this->modelContact = new ModelContact();
+        $this->modelHome = new ModelHome();
     }
     public function index()
     {
@@ -19,6 +22,7 @@ class Frontend extends BaseController
             'menu_active' => 'home',
             'page'  => 'v_home',
             'data_cta'  => $this->modelCta->findAll(),
+            'data_slider'  => $this->modelHome->dataSliderHome(),
         ];
         return view('web_naila_residence',$data);
     }    
