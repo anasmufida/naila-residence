@@ -31,7 +31,7 @@ class ModelHome extends Model
               ->where('id_tentang_kami', 1)->get()->getRowArray();                          
     }
     public function updateDataTentangKami($data){
-         $this->db->table('tentang_kami_home')
+         $this->db->table('tentangkami_home')
                ->where('id_tentang_kami', 1)
                ->update($data);
     }

@@ -13,11 +13,9 @@ class Home extends BaseController
     }
     public function index()
     {
-        session();
         $data = [
             'title' => 'Edit Slider Image Home',
             'menu_active' => 'home',
-            'validation' => session()->getFlashdata('validation') ?? \Config\Services::validation(),
             'data_slider' => $this->modelHome->dataSliderHome(),
         ];
         return view('backend/home/v_slider_home',$data);
@@ -172,53 +170,62 @@ class Home extends BaseController
     }
     public function updateDataTentangKami(){
         try {
-            $validation = \Config\Services::validation();
+            // $validation = \Config\Services::validation();
  
-            $rules = [
-                'image_slider_1' => [
-                    'label' => 'Image Slider 1',
-                    'rules' => 'required',
-                    'errors' => [
-                        'required' => '{field} harus diisi dulu',
-                    ]
-                ],
-            ];
+            // $rules = [
+            //     'image_slider_1' => [
+            //         'label' => 'Image Slider 1',
+            //         'rules' => 'required',
+            //         'errors' => [
+            //             'required' => '{field} harus diisi dulu',
+            //         ]
+            //     ],
+            // ];
  
-            $validation->setRules($rules);
+            // $validation->setRules($rules);
  
-            if (!$validation->withRequest($this->request)->run()) {
-                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-                 return redirect()->to(base_url('home/slider'));
-            }
+            // if (!$validation->withRequest($this->request)->run()) {
+            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+            //      return redirect()->to(base_url('home/tentang'));
+            // }
  
-            $image_slider_1 = $this->request->getFile('image_slider_1');
-            $image_slider_2 = $this->request->getFile('image_slider_2');
-            $image_slider_3 = $this->request->getFile('image_slider_3');
+            $image_tentang_1 = $this->request->getFile('image_1');
+            $image_tentang_2 = $this->request->getFile('image_2');
+            
             // cek gambar, apakah tetap gambar lama
-            if ($fileSampul->getError() == 4) {
-                $namaSampul = $this->request->getVar('sampulLama');
+            if ($image_tentang_1->getError() == 4) {
+                $tentang_1 = $this->request->getVar('image_tentang_1Lama');
             } else {
-                $namaSampul = $fileSampul->getName();
+                $tentang_1 = $image_tentang_1->getName();
                 //pindahkan gambar
-                $fileSampul->move('img', $namaSampul);
+                $image_tentang_1->move('web_naila_residence/images_tes/', $tentang_1);
     
                 //hapus gambar lama digantii gambar baru
-                unlink('img/' . $this->request->getVar('sampulLama'));
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_tentang_1Lama'));
             }
 
+            if ($image_tentang_2->getError() == 4) {
+                $tentang_2 = $this->request->getVar('image_tentang_2Lama');
+            } else {
+                $tentang_2 = $image_tentang_2->getName();
+
+                $image_tentang_2->move('web_naila_residence/images_tes/', $tentang_2);
+
+                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_tentang_2Lama'));
+            } 
+
             $data = [
-                'image_slider_1' => $image_slider_1,
-                'image_slider_2' => $image_slider_2,
-                'image_slider_3' => $image_slider_3,
+                'image_1' => $tentang_1,
+                'image_2' => $tentang_2,
             ];
-            $this->modelHome->updateSliderHome($data);
+            $this->modelHome->updateDataTentangKami($data);
             if ($data) {
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/tentang'));
             }    
             else if (!$data) {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
-                return redirect()->to(base_url('home/slider'));
+                return redirect()->to(base_url('admin/home/tentang'));
             } 
         } catch (\Exception $e) {
             exit($e->getMessage());

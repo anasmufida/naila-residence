@@ -39,7 +39,7 @@
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_1')) ? 'is-invalid' : ''; ?>" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedSlider1')" />
+                                                                    <input type="file" class="form-control d-none" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedSlider1')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -55,7 +55,7 @@
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile2">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_2')) ? 'is-invalid' : ''; ?>" name="image_slider_2" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedSlider2')" />
+                                                                    <input type="file" class="form-control d-none " name="image_slider_2" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedSlider2')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -71,7 +71,7 @@
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile3">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none <?= ($validation->hasError('image_slider_3')) ? 'is-invalid' : ''; ?>" name="image_slider_3" accept="image/*" id="customFile3" onchange="displaySelectedImage(event, 'selectedSlider3')" />
+                                                                    <input type="file" class="form-control d-none " name="image_slider_3" accept="image/*" id="customFile3" onchange="displaySelectedImage(event, 'selectedSlider3')" />
                                                                 </div>
                                                             </div>
                                                         </div>

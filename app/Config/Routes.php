@@ -22,8 +22,9 @@ $routes->group('admin', static function ($routes) {
         $routes->post('home/slider/update', 'Admin\Home::updateDataSlider');        
         //galeri home
         $routes->get('home/galeri', 'Admin\Home::galeriHome');        
-        //tengang kami home
-        $routes->get('home/tentang', 'Admin\Home::tentangKamit');
+        //tentang kami home
+        $routes->get('home/tentang', 'Admin\Home::tentangKami');
+        $routes->post('home/tentang/update', 'Admin\Home::updateDataTentangKami'); 
     // price
     $routes->get('price', 'Admin\Price::index');
     // contact us

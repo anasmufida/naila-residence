@@ -21,7 +21,10 @@
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form action="<?= base_url('setting/update') ?>" method="post" class="form form-horizontal">
+                                            <form action="<?= base_url('admin/home/tentang/update') ?>" method="POST" class="form form-horizontal" enctype="multipart/form-data">
+                                                <?= csrf_field(); ?>
+                                                <input type="hidden" name="image_tentang_1Lama" value="<?= $data_tentang['image_1']; ?>">
+                                                <input type="hidden" name="image_tentang_2Lama" value="<?= $data_tentang['image_2']; ?>">
                                                 <div class="form-body">
                                                     <div class="row">
                                                         <div class="col-md-4">
@@ -29,13 +32,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_tentang['image_1']; ?>"
+                                                                <img id="selectedTentang1" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_tentang['image_1']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                     <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <input type="file" class="form-control d-none" name="image_1" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedTentang1')" />
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -45,13 +48,13 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedImage" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_tentang['image_2']; ?>"
+                                                                <img id="selectedTentang2" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_tentang['image_2']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
                                                                 <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
-                                                                    <label class="form-label text-white m-1" for="customFile1">Ubah Gambar</label>
-                                                                    <input type="file" class="form-control d-none" name="image_slider_2" accept="image/*" id="customFile1" onchange="displaySelectedImage(event, 'selectedImage')" />
+                                                                    <label class="form-label text-white m-1" for="customFile2">Ubah Gambar</label>
+                                                                    <input type="file" class="form-control d-none" name="image_2" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedTentang2')" />
                                                                 </div>
                                                             </div>
                                                         </div>
