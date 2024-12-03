@@ -34,4 +34,5 @@ $routes->group('admin', static function ($routes) {
     $routes->get('cta', 'Admin\Cta::index');
     // footer
     $routes->get('footer', 'Admin\Footer::index');
+    $routes->post('footer/update', 'Admin\Footer::updateFooter');
 });

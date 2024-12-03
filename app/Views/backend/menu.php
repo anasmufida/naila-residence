@@ -20,8 +20,6 @@
                         </li>
 
 
-                    
-
                         <li class="sidebar-title text-white">Edit Menu</li>
                         
                         <li class="sidebar-item <?= $menu_active == 'home' ? 'active' : ''; ?>  has-sub ">

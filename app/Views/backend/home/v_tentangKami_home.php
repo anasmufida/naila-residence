@@ -8,7 +8,7 @@
                         <div class="row match-height">
                                 <div class="card">
                                     <div class="card-header">
-                                        <h4 class="card-title">Ubah Data Tentang Kami Home</h4>
+                                        <h4 class="card-title">Form Ubah Data Tentang Kami Home</h4>
                                     </div>
                                     <div class="row">
                                         <div class="col-md-6">
