@@ -93,13 +93,13 @@
         <div class="widget">
           <h3 >Menu</h3>
           <ul class="list-unstyled float-start links ">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="feature.html">Feature</a></li>
-            <li><a href="360_view.html">360° View</a></li>
-            <li><a href="price.html">Price</a></li>
-            <li><a href="KPR.html">Simulasi KPR</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="<?= base_url('/') ?>">Home</a></li>
+            <li><a href="<?= base_url('about') ?>">About</a></li>
+            <li><a href="<?= base_url('feature') ?>">Feature</a></li>
+            <li><a href="<?= base_url('360View') ?>">360° View</a></li>
+            <li><a href="<?= base_url('price') ?>">Price</a></li>
+            <li><a href="<?= base_url('kpr') ?>">Simulasi KPR</a></li>
+            <li><a href="<?= base_url('contact') ?>">Contact Us</a></li>
           </ul>
         </div>
         <!-- /.widget -->

@@ -44,8 +44,8 @@
               <div class="phone mt-4">
                 <i class="icon-phone"></i>
                 <h4 class="mb-2">Call:</h4>
-                <p><a href="https://wa.me/+<?= $value['no_telp_1']; ?>" target="_blank">+<?= $value['no_telp_1']; ?> -Moh Nadin</a></p>
-                <p><a href="https://wa.me/+<?= $value['no_telp_2']; ?>" target="_blank">+<?= $value['no_telp_2']; ?> -Ahmat Fauzy</a></p>
+                <p><a href="https://wa.me/<?= $value['no_telp_1']; ?>" target="_blank"><?= $value['no_telp_1']; ?> -Moh Nadin</a></p>
+                <p><a href="https://wa.me/<?= $value['no_telp_2']; ?>" target="_blank"><?= $value['no_telp_2']; ?> -Ahmat Fauzy</a></p>
               </div>
             </div>
           </div>
