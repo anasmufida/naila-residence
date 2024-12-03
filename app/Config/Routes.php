@@ -30,6 +30,7 @@ $routes->group('admin', static function ($routes) {
     $routes->get('price', 'Admin\Price::index');
     // contact us
     $routes->get('contact', 'Admin\Contact::index');
+    $routes->post('contact/update', 'Admin\Contact::updateContact');
     // call to action
     $routes->get('cta', 'Admin\Cta::index');
     // footer
