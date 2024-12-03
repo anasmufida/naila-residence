@@ -16,6 +16,7 @@ class Home extends BaseController
         $data = [
             'title' => 'Edit Slider Image Home',
             'menu_active' => 'home',
+            'sub_menu_active' => 'slider',
             'data_slider' => $this->modelHome->dataSliderHome(),
         ];
         return view('backend/home/v_slider_home',$data);
@@ -100,7 +101,8 @@ class Home extends BaseController
     {
         $data = [
             'title' => 'Edit Gelari Home',
-            'menu_active' => 'galeri_home',
+            'menu_active' => 'home',
+            'sub_menu_active' => 'galeri_home',
             'data_galeri' => $this->modelHome->dataGaleriHome(),
         ];
         return view('backend/home/v_galeri_home',$data);
@@ -244,7 +246,8 @@ class Home extends BaseController
     {
         $data = [
             'title' => 'Edit Tengtang Kami Home',
-            'menu_active' => 'tentang_kami',
+            'menu_active' => 'home',
+            'sub_menu_active' => 'tentang_kami',
             'data_tentang' => $this->modelHome->dataTentangKami(),
         ];
         return view('backend/home/v_tentangKami_home',$data);

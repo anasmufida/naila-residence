@@ -28,13 +28,13 @@
                                 <span class="text-white">Home</span>
                             </a>
                             <ul class="submenu <?= $menu_active == 'home' ? 'active' : ''; ?> submenu-open" style="--submenu-height: 172px;">     
-                                <li class="submenu-item <?= $menu_active == 'home' ? 'active' : ''; ?>">
+                                <li class="submenu-item <?= $sub_menu_active == 'slider' ? 'active' : ''; ?>">
                                     <a href="<?= base_url('admin/home/slider') ?>" class="submenu-link">Slider Image</a>
                                 </li>     
-                                <li class="submenu-item <?= $menu_active == 'galeri_home' ? 'active' : ''; ?>">
+                                <li class="submenu-item <?= $sub_menu_active == 'galeri_home' ? 'active' : ''; ?> ">
                                     <a href="<?= base_url('admin/home/galeri') ?>" class=" submenu-link">Galeri</a>
                                 </li>  
-                                <li class="submenu-item <?= $menu_active == 'tentang_kami' ? 'active' : ''; ?>">
+                                <li class="submenu-item <?= $sub_menu_active == 'tentang_kami' ? 'active' : ''; ?>">
                                     <a href="<?= base_url('admin/home/tentang') ?>" class="submenu-link">Tentang Kami</a>  
                                 </li>
                             </ul>
