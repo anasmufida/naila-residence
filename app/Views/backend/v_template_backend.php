@@ -42,39 +42,8 @@
         </div>
         
         <div id="main">
-        <?= $this->renderSection('content') ?>
-        <!-- <?php if (session()->getflashdata('success')) : ?>  
-            <div class="swal" data-swal="<?= session()->getFlashdata('success'); ?>">
+            <?= $this->renderSection('content') ?>
         </div>
-        <?php endif; ?>
-        <?php if (session()->getflashdata('failed')) : ?>
-            <div class="failed" data-swal="<?= session()->getFlashdata('failed'); ?>">
-        </div>
-        <?php endif; ?> -->
-
-            <!-- <header class="mb-3">
-                <a href="#" class="burger-btn d-block d-xl-none">
-                    <i class="bi bi-justify fs-3"></i>
-                </a>
-            </header>
-
-            <div class="page-heading fas fa-user">
-                <h3>Dashboard</h3>
-            </div>
-            
-            <div class="page-content">
-         
-                    </div>
-                    <div class="col-12 col-lg-3">
-                       
-                        </div>
-                        <div class="card">
-                           
-                    </div> -->
-                </section>
-            </div>
-
-
             <footer>
                 <div class="footer clearfix mb-0 text-muted">
                     <div class="float-start">

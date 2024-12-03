@@ -16,6 +16,7 @@ class Contact extends BaseController
         $data = [
             'title' => 'Edit Menu Contact',
             'menu_active' => 'contact',
+            'sub_menu_active' => 'sub_contact',
             'data_contact' => $this->modelContact->dataContact(),
         ];
         return view('backend/contact/v_admin_contact',$data);

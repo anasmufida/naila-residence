@@ -14,6 +14,7 @@ class Footer extends BaseController
         $data = [
             'title' => 'Edit Footer',
             'menu_active' => 'footer',
+            'sub_menu_active' => 'sub_footer',
             'data_footer' => $this->modelFooter->dataFooter(),
         ];
         return view('backend/footer/v_admin_footer',$data);

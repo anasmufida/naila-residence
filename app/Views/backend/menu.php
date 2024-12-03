@@ -82,15 +82,8 @@
                         <li class="sidebar-item">
                             <a href="#" class='sidebar-link'>
                                 <i class="text-white bi bi-person-badge"></i>
-                                <span class="text-white">Profile</span>
+                                <span class="text-white">Akun</span>
                                 <span class="badge bg-danger" style="margin-left:83px;">soon</span>
-                            </a>
-                        </li>                        
-                        <li class="sidebar-item">
-                            <a href="#" class='sidebar-link'>
-                                <i class="text-white bi bi-eye-slash-fill"></i>
-                                <span class="text-white">Ubah Password</span>
-                                <span class="badge bg-danger" style="margin-left:60px;">soon</span>
                             </a>
                         </li>                        
                         <li class="sidebar-item">

@@ -33,6 +33,9 @@ $routes->group('admin', static function ($routes) {
     $routes->post('contact/update', 'Admin\Contact::updateContact');
     // call to action
     $routes->get('cta', 'Admin\Cta::index');
+    $routes->post('cta/save', 'Admin\Cta::save');
+    $routes->post('cta/update-by/(:num)', 'Admin\Cta::updateBy/$1');
+    $routes->get('cta/delete/(:segment)', 'Admin\Cta::delete/$1');
     // footer
     $routes->get('footer', 'Admin\Footer::index');
     $routes->post('footer/update', 'Admin\Footer::updateFooter');

@@ -68,6 +68,7 @@
         </div>
       </div>
     </nav>
+
     <?php if ($page) {
         echo view($page);
     } ?>  
@@ -162,7 +163,7 @@
         </div>
         <?php foreach ($data_cta as $value) : ?>
           <div class='home-chat'>
-            <a class='informasi' href='https://wa.me/+<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
+            <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
                 <div class='info-avatar'>
                     <img src='https://2.bp.blogspot.com/-y6xNA_8TpFo/XXWzkdYk0MI/AAAAAAAAA5s/RCzTBJ_FbMwVt5AEZKekwQqiDNqdNQJjgCLcBGAs/s70/supportmale.png'/>
                 </div>
