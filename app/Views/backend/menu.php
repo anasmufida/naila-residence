@@ -40,21 +40,21 @@
                             </ul>
                         </li> 
 
-                        <li class="sidebar-item  has-sub">
+                        <li class="sidebar-item <?= $menu_active == 'price' ? 'active' : ''; ?> has-sub">
                             <a href="#" class="sidebar-link">
                                 <i class="text-white bi bi-cash"></i>
                                 <span class="text-white">Price</span>
                             </a>
                             
-                            <ul class="submenu submenu-closed" style="--submenu-height: 344px;">   
-                                <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link text-white">Price Image</a>
+                            <ul class="submenu <?= $menu_active == 'price' ? 'active' : ''; ?> submenu-open" style="--submenu-height: 244px;">   
+                                <li class="submenu-item  <?= $sub_menu_active == 'price_image' ? 'active' : ''; ?>">
+                                    <a href="<?= base_url('admin/price/image') ?>" class="submenu-link ">Price Image</a>
                                 </li>    
                                 <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link text-white">Price Card 1</a>
+                                    <a href="<?= base_url('admin/price/cardOne') ?>" class="submenu-link ">Price Card 1</a>
                                 </li>
                                 <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link text-white">Price Card 2</a>  
+                                    <a href="#" class="submenu-link ">Price Card 2</a>  
                                 </li>
                             </ul>
                         </li>
@@ -82,7 +82,7 @@
                         <li class="sidebar-item">
                             <a href="#" class='sidebar-link'>
                                 <i class="text-white bi bi-person-badge"></i>
-                                <span class="text-white">Akun</span>
+                                <span class="text-white">Akuns</span>
                                 <span class="badge bg-danger" style="margin-left:83px;">soon</span>
                             </a>
                         </li>                        

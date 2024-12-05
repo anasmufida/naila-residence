@@ -44,7 +44,7 @@
                                                         </div>
                                                         <hr>
                                                         <div class="col-md-4">
-                                                            <label for="email-horizontal-icon"><b>Image Tengtang 2 :</b></label>
+                                                            <label for="email-horizontal-icon"><b>Image Tentang 2 :</b></label>
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">

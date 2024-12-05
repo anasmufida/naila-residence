@@ -27,7 +27,13 @@ $routes->group('admin', static function ($routes) {
         $routes->get('home/tentang', 'Admin\Home::tentangKami');
         $routes->post('home/tentang/update', 'Admin\Home::updateDataTentangKami'); 
     // price
-    $routes->get('price', 'Admin\Price::index');
+         //price image
+         $routes->get('price/image', 'Admin\Price::index');  
+         $routes->post('price/image/update', 'Admin\Price::updateDataImagePrice');        
+         //perice card 1
+         $routes->get('price/cardOne', 'Admin\Price::PriceCardOne');         
+         //price card 2
+         $routes->get('price/cardTwo', 'Admin\Price::PriceCardTwo');
     // contact us
     $routes->get('contact', 'Admin\Contact::index');
     $routes->post('contact/update', 'Admin\Contact::updateContact');

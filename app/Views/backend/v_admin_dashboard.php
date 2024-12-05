@@ -12,7 +12,7 @@
                         </div>
                         <div class="ms-3 name">
                             <h5 class="font-bold">Nama : John Duck</h5>
-                            <h6 class="text-muted mb-0">Username : johnducky</h6>
+                            <h6 class="text-muted mb-0">Username :  johnducky</h6>
                         </div>
                     </div>
                 </div>
