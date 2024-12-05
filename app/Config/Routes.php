@@ -14,8 +14,10 @@ $routes->get('kpr', 'Frontend::KPR');
 $routes->get('contact', 'Frontend::contact');
 
 $routes->group('admin', static function ($routes) {
+    //login
+    $routes->get('login', 'Admin\Login::index');
     // dashboard
-    $routes->get('/', 'Admin\Admin::index');
+    $routes->get('dashboard', 'Admin\Admin::index');
     // home
         //slider
         $routes->get('home/slider', 'Admin\Home::index');

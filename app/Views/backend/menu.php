@@ -13,7 +13,7 @@
                     <ul class="menu">
 
                         <li class="sidebar-item  <?= $menu_active == 'dashboard' ? 'active' : ''; ?>">
-                            <a href="<?= base_url('admin') ?>" class="sidebar-link">
+                            <a href="<?= base_url('admin/dashboard') ?>" class="sidebar-link">
                                 <i class="text-white bi bi-speedometer2"></i>
                                 <span class="text-white">Dashboard</span>
                             </a>
