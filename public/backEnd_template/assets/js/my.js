@@ -40,3 +40,20 @@ function displaySelectedImage(event, elementId) {
      rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
      return prefix == undefined ? rupiah : (rupiah ? 'Rp. ' + rupiah : '');
  }
+//autonumeric
+new AutoNumeric('#harga-beli', { 
+    // currencySymbol : 'Rp.', 
+    decimalPlaces : 0,
+});
+new AutoNumeric('#harga-jual', { 
+    // currencySymbol : 'Rp.', 
+    decimalPlaces : 0,
+});
+new AutoNumeric('#edit-harga-beli', {
+    // currencySymbol : 'Rp.', 
+    decimalPlaces : 0,
+});
+new AutoNumeric('#edit-harga-jual', {
+    // currencySymbol : 'Rp.', 
+    decimalPlaces : 0,
+});

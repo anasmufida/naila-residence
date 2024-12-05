@@ -46,7 +46,7 @@
                                                                 <div class="position-relative">
                                                                     <div class="input-group">  
                                                                         <span class="input-group-text">Rp</span>
-                                                                        <input class="form-control" type="text" name="harga_cash" id="rupiah1" value="<?= number_format($data_card_one['harga_cash']); ?>"  
+                                                                        <input class="form-control" type="text" name="harga_cash" id="rupiah1" value="<?= format_rupiah($data_card_one['harga_cash']); ?>"  
                                                                         placeholder="Contoh : 400.000.000 , Rp Otomatis Terisi">
                                                                     </div>
                                                                 </div>
@@ -60,7 +60,7 @@
                                                                 <div class="position-relative">
                                                                     <div class="input-group">  
                                                                         <span class="input-group-text">Rp</span>
-                                                                        <input class="form-control" type="text" id="rupiah2" name="harga_kredit" value="<?= number_format($data_card_one['harga_kredit']); ?>" 
+                                                                        <input class="form-control" type="text" id="rupiah2" name="harga_kredit" value="<?= format_rupiah($data_card_one['harga_kredit']); ?>" 
                                                                         placeholder="Contoh : 420.000.000 , Rp Otomatis Terisi">
                                                                     </div>
                                                                 </div>

@@ -24,8 +24,7 @@
     <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
     <!-- Toastify -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script> 
-    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
 </head>
 
 <body>
@@ -63,7 +62,7 @@
     <script src="<?= base_url('backEnd_template') ?>/assets/vendors/toastify/toastify.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/js/main.js"></script>
     <!-- sweetalert -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/7.2.0/sweetalert2.all.min.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/7.2.0/sweetalert2.all.min.js"></script>
     <!-- my js -->
     <script src="<?= base_url('backEnd_template') ?>/assets/js/app.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/js/my.js"></script>
@@ -76,7 +75,7 @@
                 duration: 3000,
                 gravity: "top", // Posisi atas
                 position: "center", // Posisi kanan
-                backgroundColor: "linear-gradient(90deg, rgba(0,96,65,1) 0%, rgba(10,228,158,1) 50%, rgba(0,96,65,1) 100%)",
+                backgroundColor: "#d1a04b",
                 // backgroundColor: "#435ebe",
             }).showToast();
         <?php endif; ?>

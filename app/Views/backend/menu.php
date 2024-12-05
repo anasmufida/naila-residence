@@ -50,11 +50,11 @@
                                 <li class="submenu-item  <?= $sub_menu_active == 'price_image' ? 'active' : ''; ?>">
                                     <a href="<?= base_url('admin/price/image') ?>" class="submenu-link ">Price Image</a>
                                 </li>    
-                                <li class="submenu-item  ">
+                                <li class="submenu-item <?= $sub_menu_active == 'price_card_one' ? 'active' : '' ; ?> ">
                                     <a href="<?= base_url('admin/price/cardOne') ?>" class="submenu-link ">Price Card 1</a>
                                 </li>
-                                <li class="submenu-item  ">
-                                    <a href="#" class="submenu-link ">Price Card 2</a>  
+                                <li class="submenu-item  <?= $sub_menu_active == 'price_card_two' ? 'active' : ''; ?>">
+                                    <a href="<?= base_url('admin/price/cardTwo') ?>" class="submenu-link ">Price Card 2</a>  
                                 </li>
                             </ul>
                         </li>

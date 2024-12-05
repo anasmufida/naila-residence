@@ -26,6 +26,7 @@ $routes->group('admin', static function ($routes) {
         //tentang kami home
         $routes->get('home/tentang', 'Admin\Home::tentangKami');
         $routes->post('home/tentang/update', 'Admin\Home::updateDataTentangKami'); 
+
     // price
          //price image
          $routes->get('price/image', 'Admin\Price::index');  
@@ -35,14 +36,18 @@ $routes->group('admin', static function ($routes) {
          $routes->post('price/cardOne/update', 'Admin\Price::updatePriceCardOne');     
          //price card 2
          $routes->get('price/cardTwo', 'Admin\Price::PriceCardTwo');
+         $routes->post('price/cardTwo/update', 'Admin\Price::updatePriceCardTwo');     
+
     // contact us
     $routes->get('contact', 'Admin\Contact::index');
     $routes->post('contact/update', 'Admin\Contact::updateContact');
+
     // call to action
     $routes->get('cta', 'Admin\Cta::index');
     $routes->post('cta/save', 'Admin\Cta::save');
     $routes->post('cta/update-by/(:num)', 'Admin\Cta::updateBy/$1');
     $routes->get('cta/delete/(:segment)', 'Admin\Cta::delete/$1');
+
     // footer
     $routes->get('footer', 'Admin\Footer::index');
     $routes->post('footer/update', 'Admin\Footer::updateFooter');
