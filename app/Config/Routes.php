@@ -31,7 +31,8 @@ $routes->group('admin', static function ($routes) {
          $routes->get('price/image', 'Admin\Price::index');  
          $routes->post('price/image/update', 'Admin\Price::updateDataImagePrice');        
          //perice card 1
-         $routes->get('price/cardOne', 'Admin\Price::PriceCardOne');         
+         $routes->get('price/cardOne', 'Admin\Price::PriceCardOne');    
+         $routes->post('price/cardOne/update', 'Admin\Price::updatePriceCardOne');     
          //price card 2
          $routes->get('price/cardTwo', 'Admin\Price::PriceCardTwo');
     // contact us

@@ -14,25 +14,27 @@ class ModelPrice extends Model
          $this->db->table('price_image')
                ->where('id_price_image', 1)
                ->update($data);
-    } 
-    //galeri home   
-    public function dataGaleriHome(){
-        return $this->db->table('galeri_home')
-              ->where('id_galeri', 1)->get()->getRowArray();                          
     }
-    public function updateDataGaleriHome($data){
-         $this->db->table('galeri_home')
-               ->where('id_galeri', 1)
+     
+    //card 1  
+    public function dataCardOne(){
+        return $this->db->table('price_card')
+              ->where('id_price_card', 1)->get()->getRowArray();                          
+    }
+    public function updateDataCardOne($data){
+         $this->db->table('price_card')
+               ->where('id_price_card', 1)
                ->update($data);
-    } 
-    //tentang kami   
-    public function dataTentangKami(){
-        return $this->db->table('tentangkami_home')
-              ->where('id_tentang_kami', 1)->get()->getRowArray();                          
     }
-    public function updateDataTentangKami($data){
-         $this->db->table('tentangkami_home')
-               ->where('id_tentang_kami', 1)
+
+    //card 2   
+    public function dataCardTwo(){
+        return $this->db->table('price_card')
+              ->where('id_price_card', 2)->get()->getRowArray();                          
+    }
+    public function updateDataCardTwo($data){
+         $this->db->table('price_card')
+               ->where('id_price_card', 2)
                ->update($data);
     }
 
