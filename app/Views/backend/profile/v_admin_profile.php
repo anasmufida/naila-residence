@@ -32,15 +32,25 @@
                                                             </div>
                                                         </div>
                                                         <div class="col-12">
-                                                            <div class="form-group">
+                                                            <div class="form-group has-icon-left">
                                                                 <label for="username">Username</label>
-                                                                <input type="text" id="username" class="form-control" name="username" value="<?= $data_admin['username']; ?>" readonly>
+                                                                <div class="position-relative">
+                                                                    <input type="text" id="username" class="form-control" name="username" value="<?= $data_admin['username']; ?>" readonly>
+                                                                    <div class="form-control-icon">
+                                                                        <i class="bi bi-person"></i>
+                                                                    </div>
+                                                                </div>
                                                             </div>
                                                         </div>
                                                         <div class="col-12">
-                                                            <div class="form-group">
+                                                            <div class="form-group has-icon-left">
                                                                 <label for="name">Nama</label>
-                                                                <input type="text" id="name" class="form-control" name="nama" value="<?= $data_admin['nama_user']; ?>">
+                                                                <div class="position-relative">
+                                                                    <input type="text" id="name" class="form-control" name="nama" value="<?= $data_admin['nama_user']; ?>">
+                                                                    <div class="form-control-icon">
+                                                                        <i class="bi bi-person"></i>
+                                                                    </div>
+                                                                </div>
                                                             </div>
                                                         </div>
                                                         <div class="col-12 d-flex justify-content-end">
@@ -58,17 +68,24 @@
                                 <div class="card">
                                     <div class="card-header">
                                         <h4 class="card-title">Edit Password Anda</h4>
+                                        <?php
+                                        if (session()->get('error')) {
+                                            echo "<div class= 'alert alert-light-danger color-danger' role='alert'>" . session()->get('error') . "</div>";
+                                        }
+                                        ?>
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form class="form form-vertical">
+                                            <form action="<?= base_url('admin/profile/update-password') ?>" method="POST" class="form form-vertical">
+                                                <?= csrf_field(); ?>
+                                                <input type="hidden" name="id_user" value="<?= $data_admin['id_user']; ?>">
                                                 <div class="form-body">
                                                     <div class="row">
                                                         <div class="col-12">
                                                             <div class="form-group has-icon-left">
                                                                 <label for="password-id-icon">Password Lama</label>
                                                                 <div class="position-relative">
-                                                                    <input type="password" class="form-control" placeholder="Password Lama" id="password-id-icon">
+                                                                    <input type="password" class="form-control" name="password_lama" placeholder="Password Lama" id="password-id-icon">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-lock"></i>
                                                                     </div>
@@ -77,9 +94,9 @@
                                                         </div>                  
                                                         <div class="col-12">
                                                             <div class="form-group has-icon-left">
-                                                                <label for="password-id-icon">Password Baru</label>
+                                                                <label for="password-id-icon2">Password Baru</label>
                                                                 <div class="position-relative">
-                                                                    <input type="password" class="form-control" placeholder="Password Baru" id="password-id-icon">
+                                                                    <input type="password" class="form-control" name="password_baru" placeholder="Password Baru" id="password-id-icon2">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-lock"></i>
                                                                     </div>
@@ -88,9 +105,9 @@
                                                         </div>                  
                                                         <div class="col-12">
                                                             <div class="form-group has-icon-left">
-                                                                <label for="password-id-icon">Confirm Password Baru</label>
+                                                                <label for="password-id-icon3">Konfirmasi Password Baru</label>
                                                                 <div class="position-relative">
-                                                                    <input type="password" class="form-control" placeholder="Confirm Password Baru" id="password-id-icon">
+                                                                    <input type="password" class="form-control" name="confirm_password" placeholder="Konfirmasi Password Baru" id="password-id-icon3">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-lock"></i>
                                                                     </div>

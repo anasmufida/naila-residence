@@ -9,15 +9,11 @@
                                 <div class="card">
                                     <div class="card-header">
                                         <h4 class="card-title">Form Ubah Data Footer</h4>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <?php
+                                        <?php
                                             if (session()->get('error')) {
                                                 echo "<div class= 'alert alert-light-danger color-danger' role='alert'>" . session()->get('error') . "</div>";
                                             }
-                                            ?>
-                                        </div>
+                                        ?>
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
