@@ -164,8 +164,10 @@
         <p>Sudah Saatnya Anda dan Keluarga Punya Rumah Sendiri. Bersama Kami, Rumah Impian Anda Semakin Dekat. Tanya Konsultan Kami Gratis, Yuk Konsultasi Sekarang.</p>
       </div>
       <div class="col-lg-5 text-end" data-aos="fade-up" data-aos-delay="100" id="button-sec-cta">
-        <a href="https://wa.me/+6285750911052" class="btn btn-outline-white-reverse"><i class="fab fa-whatsapp" style="padding-right: 10px;"></i>Chat Moh.Nadin</a>
-        <a href="https://wa.me/+6285787763053" class="btn btn-outline-white-reverse"><i class="fab fa-whatsapp" style="padding-right: 10px;"></i>Chat Ahmat Fauzi</a>
+        <a href="https://wa.me/<?= $data_contact['no_telp_1']; ?>" class="btn btn-outline-white-reverse" target="_blank">
+            <i class="fab fa-whatsapp" style="padding-right: 10px;"></i>Chat <?= $data_contact['nama_admin1']; ?></a>
+        <a href="https://wa.me/<?= $data_contact['no_telp_2']; ?>" class="btn btn-outline-white-reverse" target="_blank">
+            <i class="fab fa-whatsapp" style="padding-right: 10px;"></i>Chat <?= $data_contact['nama_admin2']; ?></a>
       </div>
     </div>
   </div>

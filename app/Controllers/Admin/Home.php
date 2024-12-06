@@ -52,10 +52,10 @@ class Home extends BaseController
             } else {
                 $slider_1 = $image_slider_1->getName();
                 //pindahkan gambar
-                $image_slider_1->move('web_naila_residence/images_tes/', $slider_1);
+                $image_slider_1->move('web_naila_residence/images/', $slider_1);
     
                 //hapus gambar lama digantii gambar baru
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_1Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_slider_1Lama'));
             }
 
             if ($image_slider_2->getError() == 4) {
@@ -63,18 +63,18 @@ class Home extends BaseController
             } else {
                 $slider_2 = $image_slider_2->getName();
 
-                $image_slider_2->move('web_naila_residence/images_tes/', $slider_2);
+                $image_slider_2->move('web_naila_residence/images/', $slider_2);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_2Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_slider_2Lama'));
             }            
             if ($image_slider_3->getError() == 4) {
                 $slider_3 = $this->request->getVar('image_slider_3Lama');
             } else {
                 $slider_3 = $image_slider_3->getName();
 
-                $image_slider_3->move('web_naila_residence/images_tes/', $slider_3);
+                $image_slider_3->move('web_naila_residence/images/', $slider_3);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_slider_3Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_slider_3Lama'));
             }
 
             $data = [
@@ -142,10 +142,10 @@ class Home extends BaseController
             } else {
                 $rumah_depan = $fotorumah_depan->getName();
                 //pindahkan gambar
-                $fotorumah_depan->move('web_naila_residence/images_tes/', $rumah_depan);
+                $fotorumah_depan->move('web_naila_residence/images/', $rumah_depan);
 
                 //hapus gambar lama digantii gambar baru
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_depan_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('rumah_depan_Lama'));
             }
 
             if ($fotorumah_halaman->getError() == 4) {
@@ -153,9 +153,9 @@ class Home extends BaseController
             } else {
                 $rumah_halaman = $fotorumah_halaman->getName();
 
-                $fotorumah_halaman->move('web_naila_residence/images_tes/', $rumah_halaman);
+                $fotorumah_halaman->move('web_naila_residence/images/', $rumah_halaman);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_halaman_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('rumah_halaman_Lama'));
             }  
 
             if ($fotorumah_samping->getError() == 4) {
@@ -163,9 +163,9 @@ class Home extends BaseController
             } else {
                 $rumah_samping = $fotorumah_samping->getName();
 
-                $fotorumah_samping->move('web_naila_residence/images_tes/', $rumah_samping);
+                $fotorumah_samping->move('web_naila_residence/images/', $rumah_samping);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_samping_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('rumah_samping_Lama'));
             } 
 
             if ($fotorumah_belakang->getError() == 4) {
@@ -173,9 +173,9 @@ class Home extends BaseController
             } else {
                 $rumah_belakang = $fotorumah_belakang->getName();
 
-                $fotorumah_belakang->move('web_naila_residence/images_tes/', $rumah_belakang);
+                $fotorumah_belakang->move('web_naila_residence/images/', $rumah_belakang);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('rumah_belakang_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('rumah_belakang_Lama'));
             }            
             
             if ($fotoperumahan_depan->getError() == 4) {
@@ -183,9 +183,9 @@ class Home extends BaseController
             } else {
                 $perumahan_depan = $fotoperumahan_depan->getName();
 
-                $fotoperumahan_depan->move('web_naila_residence/images_tes/', $perumahan_depan);
+                $fotoperumahan_depan->move('web_naila_residence/images/', $perumahan_depan);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_depan_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('perumahan_depan_Lama'));
             }            
             
             if ($fotoperumahan_dalam->getError() == 4) {
@@ -193,9 +193,9 @@ class Home extends BaseController
             } else {
                 $perumahan_dalam = $fotoperumahan_dalam->getName();
 
-                $fotoperumahan_dalam->move('web_naila_residence/images_tes/', $perumahan_dalam);
+                $fotoperumahan_dalam->move('web_naila_residence/images/', $perumahan_dalam);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_dalam_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('perumahan_dalam_Lama'));
             }            
             
             if ($fotoperumahan_belakang->getError() == 4) {
@@ -203,9 +203,9 @@ class Home extends BaseController
             } else {
                 $perumahan_belakang = $fotoperumahan_belakang->getName();
 
-                $fotoperumahan_belakang->move('web_naila_residence/images_tes/', $perumahan_belakang);
+                $fotoperumahan_belakang->move('web_naila_residence/images/', $perumahan_belakang);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_belakang_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('perumahan_belakang_Lama'));
             }            
             
             if ($fotoperumahan_keseluruhan->getError() == 4) {
@@ -213,9 +213,9 @@ class Home extends BaseController
             } else {
                 $perumahan_keselurahan = $fotoperumahan_keseluruhan->getName();
 
-                $fotoperumahan_keseluruhan->move('web_naila_residence/images_tes/', $perumahan_keselurahan);
+                $fotoperumahan_keseluruhan->move('web_naila_residence/images/', $perumahan_keselurahan);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('perumahan_keseluruhan_Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('perumahan_keseluruhan_Lama'));
             }
 
             $data = [
@@ -282,10 +282,10 @@ class Home extends BaseController
             } else {
                 $tentang_1 = $image_tentang_1->getName();
                 //pindahkan gambar
-                $image_tentang_1->move('web_naila_residence/images_tes/', $tentang_1);
+                $image_tentang_1->move('web_naila_residence/images/', $tentang_1);
     
                 //hapus gambar lama digantii gambar baru
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_tentang_1Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_tentang_1Lama'));
             }
 
             if ($image_tentang_2->getError() == 4) {
@@ -293,9 +293,9 @@ class Home extends BaseController
             } else {
                 $tentang_2 = $image_tentang_2->getName();
 
-                $image_tentang_2->move('web_naila_residence/images_tes/', $tentang_2);
+                $image_tentang_2->move('web_naila_residence/images/', $tentang_2);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_tentang_2Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_tentang_2Lama'));
             } 
 
             $data = [

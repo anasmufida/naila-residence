@@ -148,58 +148,58 @@
 </div>
 <!-- .site-footer -->
   
-    <!-- contact start -->
-    <div id='whatsapp-chat' class='hide'>
-        <div class='header-chat'>
-            <div class='head-home'>
-                <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
-            </div>
+<!-- cta start -->
+<div id='whatsapp-chat' class='hide'>
+    <div class='header-chat'>
+        <div class='head-home'>
+            <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
         </div>
-        <?php foreach ($data_cta as $value) : ?>
-          <div class='home-chat'>
-            <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
-                <div class='info-avatar'>
-                    <img src='https://2.bp.blogspot.com/-y6xNA_8TpFo/XXWzkdYk0MI/AAAAAAAAA5s/RCzTBJ_FbMwVt5AEZKekwQqiDNqdNQJjgCLcBGAs/s70/supportmale.png'/>
-                </div>
-                <div class='info-chat'>
-                    <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
-                    <span class='chat-nama'><?= $value['nama']; ?></span>
-                    <b class="wa-online">Online</b>
-                </div>
-            </a>
-          </div>
-          <?php endforeach; ?>
-          <a class='close-chat' href='javascript:void'>×</a>
-       </div>
-      <a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
-
-          <!-- Preloader -->
-     <div id="overlayer"></div>
-      <div class="loader">
-      <div class="preloader-inner">
-        <span class="dot"></span>
-        <div class="dots">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </div>
     </div>
+    <?php foreach ($data_cta as $value) : ?>
+      <div class='home-chat'>
+        <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
+            <div class='info-avatar'>
+                <img src='<?= base_url('backEnd_template') ?>/assets/foto_user/FotoProfileAnas.jpg'/>
+            </div>
+            <div class='info-chat'>
+                <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
+                <span class='chat-nama'><?= $value['nama']; ?></span>
+                <b class="wa-online">Online</b>
+            </div>
+        </a>
+      </div>
+      <?php endforeach; ?>
+      <a class='close-chat' href='javascript:void'>×</a>
+    </div>
+<a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
 
-    <!-- Lightbox JS --> 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
-    <!-- bootstrap libary JS -->
-    <script src="<?= base_url('web_naila_residence') ?>/js/bootstrap.bundle.min.js"></script>
-    <!-- slider JS -->
-    <script src="<?= base_url('web_naila_residence') ?>/js/tiny-slider.js"></script>
-    <script src="<?= base_url('web_naila_residence') ?>/js/aos.js"></script>
-    <!-- navbar JS -->
-    <script src="<?= base_url('web_naila_residence') ?>/js/navbar.js"></script>
-    <script src="<?= base_url('web_naila_residence') ?>/js/counter.js"></script>
-    <script src="<?= base_url('web_naila_residence') ?>/js/custom.js"></script>
-    <!-- my JS -->
-    <script src="<?= base_url('web_naila_residence') ?>/js/main.js"></script>
-    <script src="<?= base_url('web_naila_residence') ?>/js/app.js"></script>
+  <!-- Preloader -->
+  <div id="overlayer"></div>
+  <div class="loader">
+  <div class="preloader-inner">
+    <span class="dot"></span>
+    <div class="dots">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  </div>
+
+  <!-- Lightbox JS --> 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+  <!-- bootstrap libary JS -->
+  <script src="<?= base_url('web_naila_residence') ?>/js/bootstrap.bundle.min.js"></script>
+  <!-- slider JS -->
+  <script src="<?= base_url('web_naila_residence') ?>/js/tiny-slider.js"></script>
+  <script src="<?= base_url('web_naila_residence') ?>/js/aos.js"></script>
+  <!-- navbar JS -->
+  <script src="<?= base_url('web_naila_residence') ?>/js/navbar.js"></script>
+  <script src="<?= base_url('web_naila_residence') ?>/js/counter.js"></script>
+  <script src="<?= base_url('web_naila_residence') ?>/js/custom.js"></script>
+  <!-- my JS -->
+  <script src="<?= base_url('web_naila_residence') ?>/js/main.js"></script>
+  <script src="<?= base_url('web_naila_residence') ?>/js/app.js"></script>
 
   </body>
   <script type="text/javascript">

@@ -52,10 +52,10 @@ class Price extends BaseController
             } else {
                 $price_1 = $image_price_1->getName();
                 //pindahkan gambar
-                $image_price_1->move('web_naila_residence/images_tes/', $price_1);
+                $image_price_1->move('web_naila_residence/images/', $price_1);
     
                 //hapus gambar lama digantii gambar baru
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_price_1Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_1Lama'));
             }
 
             if ($image_price_2->getError() == 4) {
@@ -63,9 +63,9 @@ class Price extends BaseController
             } else {
                 $price_2 = $image_price_2->getName();
 
-                $image_price_2->move('web_naila_residence/images_tes/', $price_2);
+                $image_price_2->move('web_naila_residence/images/', $price_2);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_price_2Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_2Lama'));
             }             
             
             if ($image_price_3->getError() == 4) {
@@ -73,9 +73,9 @@ class Price extends BaseController
             } else {
                 $price_3 = $image_price_3->getName();
 
-                $image_price_3->move('web_naila_residence/images_tes/', $price_3);
+                $image_price_3->move('web_naila_residence/images/', $price_3);
 
-                unlink('web_naila_residence/images_tes/' . $this->request->getVar('image_price_3Lama'));
+                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_3Lama'));
             } 
 
             $data = [

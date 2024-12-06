@@ -27,9 +27,10 @@ class Frontend extends BaseController
         $data = [
             'menu_active' => 'home',
             'page'  => 'v_home',
-            'data_cta'  => $this->modelCta->findAll(),
             'data_slider'  => $this->modelHome->dataSliderHome(),
-            'data_footer'  => $this->modelFooter->dataFooter()
+            'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter(),
+            'data_contact'  => $this->modelContact->dataContact()
         ];
         return view('web_naila_residence',$data);
     }    
