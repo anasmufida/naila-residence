@@ -2,7 +2,7 @@
 <div class="sidebar-header">
                     <div class="d-flex justify-content-between">
                         <div class="logo" style="margin-left: 18px;">
-                            <a href="index.html" class="text-white">Naila Residence</a>
+                            <a href="index.html" class="text-white">Naila <span style="color:#d1a04b;">Residence</span></a>
                         </div>
                         <div class="toggler">
                             <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
@@ -79,11 +79,10 @@
                          
                         <li class="sidebar-title text-white">profile</li>
 
-                        <li class="sidebar-item">
-                            <a href="#" class='sidebar-link'>
+                        <li class="sidebar-item <?= $menu_active == 'profile' ? 'active' : ''; ?>">
+                            <a href="<?= base_url('admin/profile') ?>" class='sidebar-link'>
                                 <i class="text-white bi bi-person-badge"></i>
                                 <span class="text-white">Akun</span>
-                                <span class="badge bg-danger" style="margin-left:83px;">soon</span>
                             </a>
                         </li>                        
                         <li class="sidebar-item">

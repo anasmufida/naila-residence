@@ -58,4 +58,7 @@ $routes->group('admin', static function ($routes) {
     // footer
     $routes->get('footer', 'Admin\Footer::index');
     $routes->post('footer/update', 'Admin\Footer::updateFooter');
+
+    //profile
+    $routes->get('profile', 'Admin\Profile::index');
 });
