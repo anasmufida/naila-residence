@@ -83,7 +83,7 @@ class Frontend extends BaseController
             'menu_active' => 'contact',
             'page'  => 'v_contact',
             'data_cta'  => $this->modelCta->findAll(),
-            'data_contact'  => $this->modelContact->findAll(),
+            'data_contact'  => $this->modelContact->dataContact(),
         ];
         return view('web_naila_residence' , $data);
     }
