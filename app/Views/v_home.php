@@ -1,19 +1,19 @@
 <div class="hero">
       <div class="hero-slide">
-        <div class="img overlay" style="background-image: url('<?= base_url('web_naila_residence') ?>/images/naila1.jpg')"></div>
-        <div class="img overlay"style="background-image: url('<?= base_url('web_naila_residence') ?>/images/naila2.jpg')"></div>
-        <div class="img overlay" style="background-image: url('<?= base_url('web_naila_residence') ?>/images/naila3.jpg')"></div>
+        <div class="img overlay" style="background-image: url('<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_1']; ?>')"></div>
+        <div class="img overlay"style="background-image: url('<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_2']; ?>')"></div>
+        <div class="img overlay" style="background-image: url('<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_3']; ?>')"></div>
       </div>
 
       <div class="container">
         <div class="row justify-content-center align-items-center">
           <div class="col-lg-9 text-center">
-            <h1 class="heading " data-aos="fade-up" style="color: #d1a04b;">Modern House, <span style="color: white;">Healthy Life</span></h1>
-            
+            <h1 class="heading " data-aos="fade-up" style="color: #d1a04b;">Modern House, <span style="color: white;">Healthy Life</span></h1>    
           </div>
         </div>
       </div>
     </div>
+
     <div class="section">
     <div class="container-fluid event py-6">
       <div class="container">
@@ -29,73 +29,73 @@
                               <div class="row g-4">
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home1.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Depan Rumah</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home1.jpg" data-lightbox="home-1" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" data-lightbox="home-1" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home2.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Halaman Rumah</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home2.jpg" data-lightbox="home-2" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" data-lightbox="home-2" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home3.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Samping Rumah</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home3.jpg" data-lightbox="home-3" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" data-lightbox="home-3" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home4.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Belakang Rumah</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home4.jpg" data-lightbox="home-4" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" data-lightbox="home-4" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home5.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Depan Perumahan</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home5.jpg" data-lightbox="home-5" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" data-lightbox="home-5" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home6.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Dalam Perumahan</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home6.jpg" data-lightbox="home-6" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" data-lightbox="home-6" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home7.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Belakang Perumahan</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home7.jpg" data-lightbox="home-7" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" data-lightbox="home-7" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home8.jpg" alt="">
+                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Keseluruhan Perumahan</h4>
-                                              <a href="<?= base_url('web_naila_residence') ?>/images/home8.jpg" data-lightbox="event-8" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
+                                              <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" data-lightbox="event-8" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
                                           </div>
                                       </div>
                                   </div>
@@ -212,8 +212,8 @@
           </div>
           <div class="col-lg-6">
               <div class="feature-img">
-                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/about1.jpg" alt="">
-                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/about2.jpg" alt="">
+                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_1']; ?>" alt="">
+                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_2']; ?>" alt="">
               </div>
           </div>
       </div>

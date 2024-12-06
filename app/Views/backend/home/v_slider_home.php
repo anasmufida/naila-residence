@@ -33,7 +33,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedSlider1" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_1']; ?>"
+                                                                <img id="selectedSlider1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_1']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -49,7 +49,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedSlider2" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_2']; ?>"
+                                                                <img id="selectedSlider2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_2']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -65,7 +65,7 @@
                                                         </div>
                                                         <div class="col-md-8">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedSlider3" src="<?= base_url('web_naila_residence') ?>/images_tes/<?= $data_slider['image_slider_3']; ?>"
+                                                                <img id="selectedSlider3" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_slider['image_slider_3']; ?>"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">

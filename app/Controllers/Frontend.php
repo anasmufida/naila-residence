@@ -28,6 +28,8 @@ class Frontend extends BaseController
             'menu_active' => 'home',
             'page'  => 'v_home',
             'data_slider'  => $this->modelHome->dataSliderHome(),
+            'data_galeri'  => $this->modelHome->dataGaleriHome(),
+            'data_tentang'  => $this->modelHome->dataTentangKami(),
             'data_cta'  => $this->modelCta->findAll(),
             'data_footer'  => $this->modelFooter->dataFooter(),
             'data_contact'  => $this->modelContact->dataContact()
