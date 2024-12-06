@@ -82,12 +82,12 @@
                         <li class="sidebar-item">
                             <a href="#" class='sidebar-link'>
                                 <i class="text-white bi bi-person-badge"></i>
-                                <span class="text-white">Akuns</span>
+                                <span class="text-white">Akun</span>
                                 <span class="badge bg-danger" style="margin-left:83px;">soon</span>
                             </a>
                         </li>                        
                         <li class="sidebar-item">
-                            <a href="<?= base_url('logout-admin') ?>" class='sidebar-link'>
+                            <a href="<?= base_url('auth/logout') ?>" class='sidebar-link'>
                                 <i class="text-danger bi bi-power"></i>
                                 <span class="text-danger">Logout</span>
                             </a>

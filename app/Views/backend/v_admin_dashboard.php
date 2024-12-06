@@ -8,11 +8,11 @@
                 <div class="card-body py-5 px-4">
                     <div class="d-flex align-items-center">
                         <div class="avatar avatar-xl">
-                            <img src="<?= base_url('backEnd_template') ?>/assets/images/faces/1.jpg" alt="Face 1">
+                            <img src="<?= base_url('backEnd_template') ?>/assets/foto_user/<?= $data_admin['foto_user']; ?>" alt="Face 1">
                         </div>
                         <div class="ms-3 name">
-                            <h5 class="font-bold">Nama : John Duck</h5>
-                            <h6 class="text-muted mb-0">Username :  johnducky</h6>
+                            <h5 class="font-bold">Nama : <?= $data_admin['nama_user']; ?></h5>
+                            <h6 class="text-muted mb-0">Username :  <?= $data_admin['username']; ?></h6>
                         </div>
                     </div>
                 </div>

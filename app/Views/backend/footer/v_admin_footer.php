@@ -69,7 +69,7 @@
                                                         <div class="col-md-8">
                                                             <div class="form-group has-icon-left">
                                                                 <div class="position-relative">
-                                                                    <input class="form-control" type="text" name="link_ig" value="<?= $data_footer['link_ig']; ?>" placeholder="contoh : https://www.youtube.com/channel/UCXXXXX">
+                                                                    <input class="form-control" type="text" name="link_ig" value="<?= $data_footer['link_ig']; ?>" placeholder="contoh : https://www.instagram.com/username">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-instagram"></i>
                                                                     </div>
@@ -95,7 +95,7 @@
                                                         <div class="col-md-8">
                                                             <div class="form-group has-icon-left">
                                                                 <div class="position-relative">
-                                                                    <input class="form-control" type="text" name="link_yt" value="<?= $data_footer['link_yt']; ?>" placeholder="contoh : https://www.instagram.com/username">
+                                                                    <input class="form-control" type="text" name="link_yt" value="<?= $data_footer['link_yt']; ?>" placeholder="contoh : https://www.youtube.com/channel/UCXXXXX">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-youtube"></i>
                                                                     </div>

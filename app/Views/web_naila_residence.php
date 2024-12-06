@@ -47,7 +47,7 @@
       <div class="container">
         <div class="menu-bg-wrap">
           <div class="site-navigation">
-            <a href="index.html" class="logo m-0 float-start" style="font-weight: bold;">
+            <a href="<?= base_url('/') ?>" class="logo m-0 float-start" style="font-weight: bold;">
                <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px;">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
             </a>
             <ul class="js-clone-nav d-none d-lg-inline-block text-start site-menu float-end">

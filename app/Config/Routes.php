@@ -13,9 +13,14 @@ $routes->get('price', 'Frontend::price');
 $routes->get('kpr', 'Frontend::KPR');
 $routes->get('contact', 'Frontend::contact');
 
-$routes->group('admin', static function ($routes) {
+$routes->group('auth', static function ($routes){        
     //login
-    $routes->get('login', 'Admin\Login::index');
+    $routes->get('login', 'Auth\Login::index');
+    $routes->post('login/cek', 'Auth\Login::cekLoginAdmin');
+    $routes->get('logout', 'Auth\Login::logoutAdmin');
+});
+
+$routes->group('admin', static function ($routes) {
     // dashboard
     $routes->get('dashboard', 'Admin\Admin::index');
     // home

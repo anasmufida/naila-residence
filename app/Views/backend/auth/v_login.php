@@ -23,9 +23,9 @@
                     </div>
                     <h6 class="auth-title">Naila <span>Residence</span></h6>
   
-                    <form action="#">
+                    <form action="<?= url_to('auth/login/cek') ?>" method="post">
                         <div class="form-group position-relative has-icon-left mb-4">
-                            <input type="email" class="form-control form-control-xl" name="email" placeholder="Username" autocomplete="off">
+                            <input type="username" class="form-control form-control-xl" name="username" placeholder="Username" autocomplete="off">
                             <div class="form-control-icon">
                                 <i class="bi bi-person"></i>
                             </div>
