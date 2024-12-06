@@ -43,8 +43,8 @@
               <div class="phone mt-4">
                 <i class="icon-phone"></i>
                 <h4 class="mb-2">Call:</h4>
-                <p><a href="https://wa.me/<?= $data_contact['no_telp_1']; ?>" target="_blank"><?= $data_contact['no_telp_1']; ?> -Moh Nadin</a></p>
-                <p><a href="https://wa.me/<?= $data_contact['no_telp_2']; ?>" target="_blank"><?= $data_contact['no_telp_2']; ?> -Ahmat Fauzy</a></p>
+                <p><a href="https://wa.me/<?= $data_contact['no_telp_1']; ?>" target="_blank"><?= $data_contact['no_telp_1']; ?> - <?= $data_contact['nama_admin1']; ?></a></p>
+                <p><a href="https://wa.me/<?= $data_contact['no_telp_2']; ?>" target="_blank"><?= $data_contact['no_telp_2']; ?> - <?= $data_contact['nama_admin2']; ?></a></p>
               </div>
             </div>
           </div>

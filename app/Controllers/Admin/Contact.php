@@ -33,15 +33,29 @@ class Contact extends BaseController
                         'required' => '{field} harus diisi dulu',
                     ]
                 ],                  
+                'nama_admin1' => [
+                    'label' => 'Nama Admin 1',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],                          
                 'no_telp_1' => [
-                    'label' => 'No Telp 1',
+                    'label' => 'No Telp Admin  1',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],                
+                'nama_admin2' => [
+                    'label' => 'Nama Admin 2',
                     'rules' => 'required',
                     'errors' => [
                         'required' => '{field} harus diisi dulu',
                     ]
                 ],                
                 'no_telp_2' => [
-                    'label' => 'No Telp 2',
+                    'label' => 'No Telp  Admin 2',
                     'rules' => 'required',
                     'errors' => [
                         'required' => '{field} harus diisi dulu',
@@ -85,7 +99,9 @@ class Contact extends BaseController
             }
 
             $alamat = $this->request->getPost('alamat');
+            $nama_admin1 = $this->request->getPost('nama_admin1');
             $no_telp_1 = $this->request->getPost('no_telp_1');
+            $nama_admin2 = $this->request->getPost('nama_admin2');
             $no_telp_2 = $this->request->getPost('no_telp_2');
             $jam_buka = $this->request->getPost('jam_buka');
             $jam_tutup = $this->request->getPost('jam_tutup');
@@ -94,7 +110,9 @@ class Contact extends BaseController
 
             $data = [
                 'alamat' => $alamat,
+                'nama_admin1' => $nama_admin1,
                 'no_telp_1' => $no_telp_1,
+                'nama_admin2' => $nama_admin2,
                 'no_telp_2' => $no_telp_2,
                 'jam_buka' => $jam_buka,
                 'jam_tutup' => $jam_tutup,

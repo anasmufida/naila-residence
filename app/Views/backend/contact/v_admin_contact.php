@@ -36,6 +36,19 @@
                                                                     </div>
                                                                 </div>
                                                             </div>
+                                                        </div>                                                        
+                                                        <div class="col-md-4">
+                                                            <label for="first-name-horizontal-icon"><b>Nama Admin 1 :</b></label>
+                                                        </div>
+                                                        <div class="col-md-8">
+                                                            <div class="form-group has-icon-left">
+                                                                <div class="position-relative">
+                                                                    <input class="form-control" type="text" name="nama_admin1" value="<?= $data_contact['nama_admin1']; ?>" placeholder="Contoh :  Agus">
+                                                                    <div class="form-control-icon">
+                                                                        <i class="bi bi-person-fill"></i>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
                                                         </div>
                                                         <div class="col-md-4">
                                                             <label for="email-horizontal-icon"><b>No Telp Admin 1 :</b></label>
@@ -46,6 +59,19 @@
                                                                     <input class="form-control" name="no_telp_1" value="<?= $data_contact['no_telp_1']; ?>" type="text" placeholder="Contoh : +6280000000000">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-telephone-outbound-fill"></i>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                            <label for="first-name-horizontal-icon"><b>Nama Admin 2 :</b></label>
+                                                        </div>
+                                                        <div class="col-md-8">
+                                                            <div class="form-group has-icon-left">
+                                                                <div class="position-relative">
+                                                                    <input class="form-control" type="text" name="nama_admin2" value="<?= $data_contact['nama_admin2']; ?>" placeholder="Contoh :  Agus">
+                                                                    <div class="form-control-icon">
+                                                                        <i class="bi bi-people-fill"></i>
                                                                     </div>
                                                                 </div>
                                                             </div>
