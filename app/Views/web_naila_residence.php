@@ -80,11 +80,11 @@
       <div class="col-lg-4">
         <div class="widget">
           <h3>Kontak Kami</h3>
-          <address><a href="#">Jalan. Ringin Sari.Kubu Raya , Kalimantan Barat</a></address>
+          <address><a href="<?= base_url('contact') ?>"><?= $data_footer['alamat']; ?></a></address>
             <ul class="list-unstyled links">
-                <li><a href="https://wa.me/+6285750911052" target="_blank">+6285750911052</a></li>
-                <li><a href="https://wa.me/+6285787763053" target="_blank">+6285787763053</a></li>
-                <li><a href="#" >nailaresidence.com</a></li>
+                <li><a href="https://wa.me/<?= $data_footer['no_telp1']; ?>" target="_blank"><?= $data_footer['no_telp1']; ?></a></li>
+                <li><a href="https://wa.me/<?= $data_footer['no_telp2']; ?>" target="_blank"><?= $data_footer['no_telp2']; ?></a></li>
+                <li><a href="<?= base_url('/') ?>">nailaresidence.com</a></li>
             </ul>
         </div>
         <!-- /.widget -->
@@ -109,27 +109,26 @@
       <div class="col-lg-4">
         <div class="widget">
           <h3 >Visi & Misi Kami</h3>
-              <p >Memuaskan Konsumen Dengan Kualitas Rumah Yang Bagus Dan Membuka 
-                Lapangan Pekerjaan Bagi Masyarakat Lingkungan Setempat.</p>
+              <p><?= $data_footer['visi_misi']; ?></p>
           <ul class="list-unstyled social">
             <h3 >Ikuti Sosial Media Kami</h3>
               <li>
-                <a href="https://www.instagram.com/nailaresidenceproperty?igsh=d3ZrYXl5Mzgxam4w&utm_source=qr" target="_blank"> 
+                <a href="<?= $data_footer['link_ig']; ?>" target="_blank"> 
                   <span class="bi bi-instagram"></span>
                 </a>
               </li>
               <li>
-                <a href="https://youtube.com/@nailaresidence-h6k?si=onzvXKpTg0Bxr3U5" target="_blank">
+                <a href="<?= $data_footer['link_yt']; ?>" target="_blank">
                   <span class="bi bi-youtube"></span>
                 </a>
               </li>
               <li>
-                <a href="https://www.facebook.com/share/y18ztd6WU51KpfNN/?mibextid=LQQJ4d" target="_blank">
+                <a href="<?= $data_footer['link_fb']; ?>" target="_blank">
                   <span class="bi bi-facebook"></span>
                 </a>
               </li>
               <li>
-                <a href="https://www.tiktok.com/@nailaresidence0?_t=8qVq84Om2Ee&_r=1" target="_blank">
+                <a href="<?= $data_footer['link_tiktok']; ?>" target="_blank">
                   <span class="bi bi-tiktok"></span>
                 </a>
               </li>
@@ -141,12 +140,7 @@
     <!-- .row -->
     <div class="row mt-4">
       <div class="col-12 text-center">
-        <p>Copyright &copy; by Anas Mufida
-          <script>
-            document.write(new Date().getFullYear());
-          </script>
-           &mdash; Designed by Dyan Permana
-        </p>
+        <p>Copyright &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
       </div>
     </div>
   </div>

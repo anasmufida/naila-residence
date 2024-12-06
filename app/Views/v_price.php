@@ -60,7 +60,7 @@
                         </ul>
                           <div class="actplist">
                               <span >Tertarik dengan tipe ini ?</span>
-                              <a href="https://wa.me/<?= $data_card_one['no_telp']; ?>" class="btn-primary" target="blank"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
+                              <a href="https://wa.me/<?= $data_card_one['no_telp']; ?>" class="btn-primary" target="_blank"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
                           </div>
                     </div>
                 </div>
@@ -95,7 +95,7 @@
                         </ul>
                           <div class="actplist">
                               <span >Tertarik dengan tipe ini ?</span>
-                              <a href="https://wa.me/<?= $data_card_two['no_telp']; ?>" class="btn-primary" target="blank"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
+                              <a href="https://wa.me/<?= $data_card_two['no_telp']; ?>" class="btn-primary" target="_blank"><i class="fab fa-whatsapp"></i> Booking Sekarang</a>
                           </div>
                     </div>
                 </div>

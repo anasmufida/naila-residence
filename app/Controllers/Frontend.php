@@ -1,23 +1,26 @@
 <?php
 
 namespace App\Controllers;
+use App\Models\ModelHome;
 use App\Models\ModelCta;
 use App\Models\ModelContact;
-use App\Models\ModelHome;
 use App\Models\ModelPrice;
+use App\Models\ModelFooter;
 use App\Controllers\BaseController;
 
 class Frontend extends BaseController
 {
+    protected $modelHome;
     protected $modelCta;
     protected $modelContact;
-    protected $modelHome;
     protected $modelPrice;
+    protected $modelFooter;
     public function __construct() {
+        $this->modelHome = new ModelHome();
         $this->modelCta = new ModelCta();
         $this->modelContact = new ModelContact();
-        $this->modelHome = new ModelHome();
         $this->modelPrice = new ModelPrice();
+        $this->modelFooter = new ModelFooter();
     }
     public function index()
     {
@@ -26,6 +29,7 @@ class Frontend extends BaseController
             'page'  => 'v_home',
             'data_cta'  => $this->modelCta->findAll(),
             'data_slider'  => $this->modelHome->dataSliderHome(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];
         return view('web_naila_residence',$data);
     }    
@@ -35,6 +39,7 @@ class Frontend extends BaseController
             'menu_active' => 'about',
             'page'  => 'v_about',
             'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];
         return view('web_naila_residence' , $data);
     }    
@@ -44,6 +49,7 @@ class Frontend extends BaseController
             'menu_active' => 'feature',
             'page'  => 'v_feature',
             'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];
         return view('web_naila_residence' ,$data);
     }    
@@ -53,6 +59,7 @@ class Frontend extends BaseController
             'menu_active' => '360_view',
             'page'  => 'v_360',
             'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];   
         return view('web_naila_residence',$data);
     }    
@@ -61,10 +68,11 @@ class Frontend extends BaseController
         $data = [
             'menu_active' => 'price',
             'page'  => 'v_price',
-            'data_cta'  => $this->modelCta->findAll(),
             'data_price_image'  => $this->modelPrice->dataPriceImage(),
             'data_card_one'  => $this->modelPrice->dataCardOne(),
             'data_card_two'  => $this->modelPrice->dataCardTwo(),
+            'data_footer'  => $this->modelFooter->dataFooter(),
+            'data_cta'  => $this->modelCta->findAll()
         ];
         return view('web_naila_residence' ,$data);
     }    
@@ -74,6 +82,7 @@ class Frontend extends BaseController
             'menu_active' => 'kpr',
             'page'  => 'v_kpr',
             'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];
         return view('web_naila_residence' , $data);
     }    
@@ -82,8 +91,9 @@ class Frontend extends BaseController
         $data = [
             'menu_active' => 'contact',
             'page'  => 'v_contact',
-            'data_cta'  => $this->modelCta->findAll(),
             'data_contact'  => $this->modelContact->dataContact(),
+            'data_cta'  => $this->modelCta->findAll(),
+            'data_footer'  => $this->modelFooter->dataFooter()
         ];
         return view('web_naila_residence' , $data);
     }
