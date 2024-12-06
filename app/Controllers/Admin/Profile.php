@@ -20,7 +20,11 @@ class Profile extends BaseController
         return view('backend/profile/v_admin_profile',$data);
     }
     public function updateProfile(){
-
+        try {
+            //code...
+        } catch (\Exception $e) {
+            exit($e->getMessage());
+        }
     }
     public function updatePassword(){
         try {
@@ -57,23 +61,21 @@ class Profile extends BaseController
                  session()->setFlashdata('error', \Config\Services::validation()->listErrors());
                  return redirect()->to(base_url('admin/profile'));
             }
+            
 
+            $id_user = $this->request->getPost('id_user');
             $password_lama = $this->request->getPost('password_lama');
             $password_baru = $this->request->getPost('password_baru');
 
-            // $data = [
-            //     'alamat' => $alamat,
-            //     'no_telp1' => $no_telp1,
-            // ];
-            // $this->modelFooter->updateDataFooter($data);
-            // if ($data) {
-            //     session()->setFlashdata('success', 'Data berhasil ditambahkan');
-            //     return redirect()->to(base_url('admin/footer'));
-            // }    
-            // else if (!$data) {
-            //     session()->setFlashdata('failed', 'Data gagal ditambahkan');
-            //     return redirect()->to(base_url('admin/footer'));
-            // } 
+            $update = $this->modelAuth->ubahPassword($id_user, $password_lama, $password_baru);
+            if ($update) {
+                session()->setFlashdata('success', 'Password Berhasil Di Update');
+                return redirect()->to(base_url('admin/profile'));
+            }    
+            else {
+                session()->setFlashdata('failed', 'Password Gagal Di Update');
+                return redirect()->to(base_url('admin/profile'));
+            } 
         } catch (\Exception $e) {
             exit($e->getMessage());
         }

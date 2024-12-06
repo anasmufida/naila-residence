@@ -5,7 +5,12 @@ namespace App\Models;
 use CodeIgniter\Model;
 
 class ModelAuth extends Model
-{  
+{
+    protected $table            = 'user';
+    protected $primaryKey       = 'id_user';
+    protected $allowedFields    = ['nama_user','username','password','foto_user'];
+    protected $useTimestamps    = true;
+    
     public function LoginAdmin($username, $password){
          return $this->db->table('user')
                 ->where([
@@ -17,5 +22,18 @@ class ModelAuth extends Model
         return $this->db->table('user')
               ->where('id_user' , session()->get('id_user'))
               ->get()->getRowArray();                          
+    }
+    public function ubahPassword($id_user, $password_lama, $password_baru){
+        // Ambil data pengguna berdasarkan id_user
+        $user = $this->find($id_user);
+
+        // Verifikasi password lama
+        if ($user && sha1($password_lama) === $user['password']) {
+            // Update password baru
+            $this->update($id_user, ['password' => sha1($password_baru)]);
+            return true; // Password berhasil diperbarui
+        }
+
+        return false; // Password lama salah
     }
 }
