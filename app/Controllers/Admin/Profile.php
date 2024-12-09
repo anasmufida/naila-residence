@@ -19,9 +19,68 @@ class Profile extends BaseController
         ];
         return view('backend/profile/v_admin_profile',$data);
     }
-    public function updateProfile(){
+    public function updateProfile($id){
         try {
-            //code...
+            // $validation = \Config\Services::validation();
+ 
+            // $rules = [
+            //     'password_lama' => [
+            //         'label' => 'Password Lama',
+            //         'rules' => 'required',
+            //         'errors' => [
+            //             'required' => '{field} harus diisi dulu',
+            //         ]
+            //     ],                  
+            //     'password_baru' => [
+            //         'label' => 'Password Baru',
+            //         'rules' => 'required',
+            //         'errors' => [
+            //             'required' => '{field} harus diisi dulu',
+            //         ]
+            //     ],
+            // ];
+ 
+            // $validation->setRules($rules);
+ 
+            // if (!$validation->withRequest($this->request)->run()) {
+            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+            //      return redirect()->to(base_url('admin/profile'));
+            // }
+             
+            if (!$id) {
+                throw new Exception("id tidak ditemukan");
+            }
+             
+            $foto_user = $this->request->getFile('foto_user');
+            $nama_user = $this->request->getPost('nama_user');
+
+            // cek gambar, apakah tetap gambar lama
+            if ($foto_user->getError() == 4) {
+                $foto = $this->request->getVar('fotoUser_lama');
+            } else {
+                $foto = $foto_user->getName();
+                //pindahkan gambar
+                $foto_user->move('backEnd_template/assets/foto_user/', $foto);
+
+                //hapus gambar lama digantii gambar baru
+                unlink('backEnd_template/assets/foto_user/' . $this->request->getVar('fotoUser_lama'));
+            }
+
+            $update = $this->modelAuth->update($id,[
+                'nama_user' => $nama_user,
+                'foto_user' => $foto,
+             ]
+            );
+
+            if ($update) {
+                session()->setFlashdata('success', 'Profile Berhasil Di Update');
+                return redirect()->to(base_url('admin/profile'));
+            }    
+            else {
+                session()->setFlashdata('failed', 'Profile Gagal Di Update');
+                return redirect()->to(base_url('admin/profile'));
+            } 
+            
         } catch (\Exception $e) {
             exit($e->getMessage());
         }

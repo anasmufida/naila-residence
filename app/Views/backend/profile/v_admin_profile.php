@@ -13,7 +13,9 @@
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form class="form form-vertical">
+                                            <form action="<?= base_url('admin/profile/update-profile/' . $data_admin['id_user']) ?>" method="POST" class="form form-vertical" enctype="multipart/form-data">
+                                                <?= csrf_field(); ?>
+                                                <input type="hidden" name="fotoUser_lama" value="<?= $data_admin['foto_user']; ?>"> 
                                                 <div class="form-body">
                                                     <div class="row">
                                                         <div class="col-12 mb-2">
@@ -26,7 +28,7 @@
                                                                 <div class="d-flex justify-content-center">
                                                                     <div data-mdb-ripple-init class="btn btn-primary btn-rounded">
                                                                         <label class="form-label text-white m-1" for="customFile2">Choose file</label>
-                                                                        <input type="file" class="form-control d-none" id="customFile2" onchange="displaySelectedImage(event, 'selectedAvatar')" />
+                                                                        <input type="file" name="foto_user" class="form-control d-none" accept="image/*" id="customFile2" onchange="displaySelectedImage(event, 'selectedAvatar')" />
                                                                     </div>
                                                                 </div>
                                                             </div>
@@ -46,7 +48,7 @@
                                                             <div class="form-group has-icon-left">
                                                                 <label for="name">Nama</label>
                                                                 <div class="position-relative">
-                                                                    <input type="text" id="name" class="form-control" name="nama" value="<?= $data_admin['nama_user']; ?>">
+                                                                    <input type="text" id="name" class="form-control" name="nama_user" value="<?= $data_admin['nama_user']; ?>">
                                                                     <div class="form-control-icon">
                                                                         <i class="bi bi-person"></i>
                                                                     </div>
@@ -76,7 +78,7 @@
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
-                                            <form action="<?= base_url('admin/profile/update-password') ?>" method="POST" class="form form-vertical">
+                                            <form action="<?= base_url('admin/profile/update-password') ?>" method="POST" class="form form-vertical" enctype="multipart/form-data">
                                                 <?= csrf_field(); ?>
                                                 <input type="hidden" name="id_user" value="<?= $data_admin['id_user']; ?>">
                                                 <div class="form-body">

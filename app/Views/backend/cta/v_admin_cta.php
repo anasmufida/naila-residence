@@ -62,7 +62,7 @@
                                                             <i data-feather="x"></i>
                                                         </button>
                                                     </div>
-                                            <form action="<?= base_url("admin/cta/update-by/". $value['id_cta']);?>" method="post" ecntype="multipart/form-data">
+                                            <form action="<?= base_url('admin/cta/update-by/'. $value['id_cta']);?>" method="post" ecntype="multipart/form-data">
                                                 <div class="modal-body">
                                                     <div class="form-group" style="font-weight: bold;">
                                                         <label for="nama_kategori">Nama Jabatan</label>

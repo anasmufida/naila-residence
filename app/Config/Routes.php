@@ -61,5 +61,6 @@ $routes->group('admin', static function ($routes) {
 
     //profile
     $routes->get('profile', 'Admin\Profile::index');
+    $routes->post('profile/update-profile/(:num)', 'Admin\Profile::updateProfile/$1');
     $routes->post('profile/update-password', 'Admin\Profile::updatePassword');
 });

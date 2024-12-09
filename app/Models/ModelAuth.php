@@ -18,11 +18,19 @@ class ModelAuth extends Model
                     'password' => $password
                 ])->get()->getRowArray();    
     }
+
     public function dataAdmin(){
         return $this->db->table('user')
               ->where('id_user' , session()->get('id_user'))
               ->get()->getRowArray();                          
     }
+
+    public function ubahProfile($id_user , $data){
+        $this->db->table('user')
+            ->where($id_user)
+            ->update($data);
+    }
+
     public function ubahPassword($id_user, $password_lama, $password_baru){
         // Ambil data pengguna berdasarkan id_user
         $user = $this->find($id_user);
@@ -33,7 +41,7 @@ class ModelAuth extends Model
             $this->update($id_user, ['password' => sha1($password_baru)]);
             return true; // Password berhasil diperbarui
         }
-
+        
         return false; // Password lama salah
     }
 }
