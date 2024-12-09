@@ -21,24 +21,53 @@ class Price extends BaseController
     }   
     public function updateDataImagePrice(){
         try {
-            // $validation = \Config\Services::validation();
+            $validation = \Config\Services::validation();
  
-            // $rules = [
-            //     'image_slider_1' => [
-            //         'label' => 'Image Slider 1',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],
-            // ];
+            $rules = [
+                'image_price_1' => [
+                    'label' => 'Image Price 1',
+                    'rules' => [
+                        'mime_in[image_price_1,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_price_1,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],                
+                'image_price_2' => [
+                    'label' => 'Image Price 2',
+                    'rules' => [
+                        'mime_in[image_price_2,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_price_2,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],                
+                'image_price_3' => [
+                    'label' => 'Image Price 3',
+                    'rules' => [
+                        'mime_in[image_price_3,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_price_3,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],
+            ];
  
-            // $validation->setRules($rules);
+            $validation->setRules($rules);
  
-            // if (!$validation->withRequest($this->request)->run()) {
-            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-            //      return redirect()->to(base_url('home/price'));
-            // }
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('admin/price/image'));
+            }
  
             $image_price_1 = $this->request->getFile('image_price_1');
             $image_price_2 = $this->request->getFile('image_price_2');

@@ -21,24 +21,53 @@ class Home extends BaseController
     }
     public function updateDataSlider(){
         try {
-            // $validation = \Config\Services::validation();
+            $validation = \Config\Services::validation();
  
-            // $rules = [
-            //     'image_slider_1' => [
-            //         'label' => 'Image Slider 1',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],
-            // ];
+            $rules = [
+                'image_slider_1' => [
+                    'label' => 'Image Slider 1',
+                    'rules' => [
+                        'mime_in[image_slider_1,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_slider_1,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],
+                'image_slider_2' => [
+                    'label' => 'Image Slider 2',
+                    'rules' => [
+                        'mime_in[image_slider_2,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_slider_2,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],
+                'image_slider_3' => [
+                    'label' => 'Image Slider 3',
+                    'rules' => [
+                        'mime_in[image_slider_3,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_slider_3,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],
+            ];
  
-            // $validation->setRules($rules);
+            $validation->setRules($rules);
  
-            // if (!$validation->withRequest($this->request)->run()) {
-            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-            //      return redirect()->to(base_url('admin/home/slider'));
-            // }
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('admin/home/slider'));
+            }
  
             $image_slider_1 = $this->request->getFile('image_slider_1');
             $image_slider_2 = $this->request->getFile('image_slider_2');
@@ -107,33 +136,118 @@ class Home extends BaseController
     }
     public function updateDataGaleriHome(){
         try {
-            // $validation = \Config\Services::validation();
+            $validation = \Config\Services::validation();
  
-            // $rules = [
-            //     'image_slider_1' => [
-            //         'label' => 'Image Slider 1',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],
-            // ];
+            $rules = [
+                'fotorumah_depan' => [
+                    'label' => 'Foto Depan Rumah',
+                    'rules' => [
+                        'mime_in[fotorumah_depan,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotorumah_depan,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],                
+                'fotorumah_halaman' => [
+                    'label' => 'Foto Halaman Rumah',
+                    'rules' => [
+                        'mime_in[fotorumah_halaman,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotorumah_halaman,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],                
+                'fotorumah_samping' => [
+                    'label' => 'Foto Samping Rumah',
+                    'rules' => [
+                        'mime_in[fotorumah_samping,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotorumah_samping,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],            
+                'fotorumah_belakang' => [
+                    'label' => 'Foto Belakang Rumah',
+                    'rules' => [
+                        'mime_in[fotorumah_belakang,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotorumah_belakang,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],                
+                //perumahan
+                'fotoperumahan_depan' => [
+                    'label' => 'Tampak Depan Perumahan',
+                    'rules' => [
+                        'mime_in[fotoperumahan_depan,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotoperumahan_depan,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],
+                'fotoperumahan_dalam' => [
+                    'label' => 'Tampak Dalam Perumahan',
+                    'rules' => [
+                        'mime_in[fotoperumahan_dalam,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotoperumahan_dalam,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],
+                'fotoperumahan_belakang' => [
+                    'label' => 'Tampak Belakang Perumahan',
+                    'rules' => [
+                        'mime_in[fotoperumahan_belakang , image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotoperumahan_belakang , 5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],
+                'fotoperumahan_keseluruhan' => [
+                    'label' => 'Tampak Keseluruhan Perumahan',
+                    'rules' => [
+                        'mime_in[fotoperumahan_keseluruhan , image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[fotoperumahan_keseluruhan , 5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],
+            ];
  
-            // $validation->setRules($rules);
+            $validation->setRules($rules);
  
-            // if (!$validation->withRequest($this->request)->run()) {
-            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-            //      return redirect()->to(base_url('home/slider'));
-            // }
- 
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('admin/home/galeri'));
+            }
+
+            //foto rumah
             $fotorumah_depan = $this->request->getFile('fotorumah_depan');
             $fotorumah_halaman = $this->request->getFile('fotorumah_halaman');
             $fotorumah_samping = $this->request->getFile('fotorumah_samping');
             $fotorumah_belakang = $this->request->getFile('fotorumah_belakang');
+            //foto perumahan
             $fotoperumahan_depan = $this->request->getFile('fotoperumahan_depan');
             $fotoperumahan_dalam = $this->request->getFile('fotoperumahan_dalam');
             $fotoperumahan_belakang = $this->request->getFile('fotoperumahan_belakang');
             $fotoperumahan_keseluruhan = $this->request->getFile('fotoperumahan_keseluruhan');
+
            // cek gambar, apakah tetap gambar lama
             if ($fotorumah_depan->getError() == 4) {
                 $rumah_depan = $this->request->getVar('rumah_depan_Lama');
@@ -174,8 +288,9 @@ class Home extends BaseController
                 $fotorumah_belakang->move('web_naila_residence/images/', $rumah_belakang);
 
                 unlink('web_naila_residence/images/' . $this->request->getVar('rumah_belakang_Lama'));
-            }            
-            
+            }
+
+            // foto perumahan
             if ($fotoperumahan_depan->getError() == 4) {
                 $perumahan_depan = $this->request->getVar('perumahan_depan_Lama');
             } else {
@@ -252,24 +367,39 @@ class Home extends BaseController
     }
     public function updateDataTentangKami(){
         try {
-            // $validation = \Config\Services::validation();
+            $validation = \Config\Services::validation();
  
-            // $rules = [
-            //     'image_slider_1' => [
-            //         'label' => 'Image Slider 1',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],
-            // ];
+            $rules = [
+                'image_1' => [
+                    'label' => 'Image Tentang 1',
+                    'rules' => [
+                        'mime_in[image_1,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_1,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],                
+                'image_2' => [
+                    'label' => 'Image Tentang 2',
+                    'rules' => [
+                        'mime_in[image_2,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[image_2,5096]',   
+                    ],
+                    'errors' => [
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                ],
+            ];
  
-            // $validation->setRules($rules);
+            $validation->setRules($rules);
  
-            // if (!$validation->withRequest($this->request)->run()) {
-            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-            //      return redirect()->to(base_url('home/tentang'));
-            // }
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('error', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('admin/home/tentang'));
+            }
  
             $image_tentang_1 = $this->request->getFile('image_1');
             $image_tentang_2 = $this->request->getFile('image_2');

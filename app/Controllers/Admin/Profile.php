@@ -19,31 +19,38 @@ class Profile extends BaseController
     }
     public function updateProfile($id){
         try {
-            // $validation = \Config\Services::validation();
+            $validation = \Config\Services::validation();
  
-            // $rules = [
-            //     'password_lama' => [
-            //         'label' => 'Password Lama',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],                  
-            //     'password_baru' => [
-            //         'label' => 'Password Baru',
-            //         'rules' => 'required',
-            //         'errors' => [
-            //             'required' => '{field} harus diisi dulu',
-            //         ]
-            //     ],
-            // ];
+            $rules = [
+                'nama_user' => [
+                    'label' => 'Nama',
+                    'rules' => 'required',
+                    'errors' => [
+                        'required' => '{field} harus diisi dulu',
+                    ]
+                ],                  
+                'foto_user' => [
+                    'label' => 'Foto User',
+                    'rules' => [
+                        'uploaded[foto_user]',
+                        'mime_in[foto_user,image/jpg,image/jpeg,image/gif,image/png]',
+                        'max_size[foto_user,5096]',   
+                    ],
+                    'errors' => [
+                        'uploaded' => '{field} harus diisi dulu',
+                        'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
+                        'max_size' => '{field} Maksimal 5 mb',
+                    ]
+                 
+                ],
+            ];
  
-            // $validation->setRules($rules);
+            $validation->setRules($rules);
  
-            // if (!$validation->withRequest($this->request)->run()) {
-            //      session()->setFlashdata('error', \Config\Services::validation()->listErrors());
-            //      return redirect()->to(base_url('admin/profile'));
-            // }
+            if (!$validation->withRequest($this->request)->run()) {
+                 session()->setFlashdata('errorProfile', \Config\Services::validation()->listErrors());
+                 return redirect()->to(base_url('admin/profile'));
+            }
              
             if (!$id) {
                 throw new Exception("id tidak ditemukan");

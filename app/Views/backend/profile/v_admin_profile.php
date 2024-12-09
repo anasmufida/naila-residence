@@ -10,6 +10,11 @@
                                 <div class="card">
                                     <div class="card-header">
                                         <h4 class="card-title">Edit Profile Anda</h4>
+                                        <?php
+                                        if (session()->get('errorProfile')) {
+                                            echo "<div class= 'alert alert-light-danger color-danger' role='alert'>" . session()->get('errorProfile') . "</div>";
+                                        }
+                                        ?>
                                     </div>
                                     <div class="card-content">
                                         <div class="card-body">
