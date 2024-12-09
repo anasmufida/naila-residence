@@ -28,7 +28,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedTentang1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_1']; ?>"
+                                                                <img id="selectedTentang1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_1']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -44,7 +44,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedTentang2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_2']; ?>"
+                                                                <img id="selectedTentang2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_2']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">

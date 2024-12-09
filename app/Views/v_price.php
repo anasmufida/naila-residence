@@ -23,13 +23,13 @@
           </div>
           <div class="row justify-content-center mb-5">
             <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
-              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_1']; ?>" alt="Image Price 1" class="img-fluid-price" />
+              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_1']; ?>" loading="lazy" alt="Image Price 1" class="img-fluid-price" />
             </div>
             <div class="col-md-4 mt-lg-5" data-aos="fade-up" data-aos-delay="100">
-              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_2']; ?>" alt="Image Price 2" class="img-fluid-price" />
+              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_2']; ?>" loading="lazy" alt="Image Price 2" class="img-fluid-price" />
             </div>
             <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_3']; ?>"" alt="Image Price 3" class="img-fluid-price" />
+              <img src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_3']; ?>" loading="lazy" alt="Image Price 3" class="img-fluid-price" />
             </div>          
             <div class="col-lg-5 plist mt-5">
                   <div class="itemplist">
@@ -51,7 +51,7 @@
                               Payment Cash<span>Cash/Cashless</span></li>
                             <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                               Payment KPR<span>Semua Bank</span></li>
-                            <li><img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" width="150px" height="37px"/><span>                     
+                            <li><img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" loading="lazy" width="150px" height="37px"/><span>                     
                               <div class="text-lg-end mt-1">
                                 <a href="<?= base_url('kpr') ?>" class="btn btn-warning text-white py-2 px-3">Lihat Simulasi KPR Btn Syariah</a>
                               </div>  
@@ -86,7 +86,7 @@
                             <li><svg width="16" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
                               Payment KPR<span>Semua Bank</span></li>
                             <li>
-                              <img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" width="150px" height="37px"/><span>                     
+                              <img src="<?= base_url('web_naila_residence') ?>/images/logo-btn-syariah.png" loading="lazy" width="150px" height="37px"/><span>                     
                               <div class="text-lg-end mt-1">
                                 <a href="<?= base_url('kpr') ?>" class="btn btn-warning text-white py-2 px-3">Lihat Simulasi KPR Btn Syariah</a>
                               </div>  

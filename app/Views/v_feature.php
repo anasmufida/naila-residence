@@ -19,7 +19,7 @@
           <div class="row justify-content-between mb-5">
             <div class="col-lg-7 mb-5 mb-lg-0 order-lg-2">
               <div class="img-about dots ml-9">
-                <img src="<?= base_url('web_naila_residence') ?>/images/feature2.jpg" alt="Image" class="img-fluid" />
+                <img src="<?= base_url('web_naila_residence') ?>/images/feature2.jpg" loading="lazy" alt="Image" class="img-fluid" />
               </div>
             </div>
             <div class="col-lg-4">
@@ -81,7 +81,7 @@
           <div class="row justify-content-between mb-5">
             <div class="col-lg-7 mb-5 mb-lg-0 ml-9">
               <div class="img-about dots ">
-                <img src="<?= base_url('web_naila_residence') ?>/images/feature1.jpg" alt="Image" class="img-fluid" />
+                <img src="<?= base_url('web_naila_residence') ?>/images/feature1.jpg" loading="lazy" alt="Image" class="img-fluid" />
               </div>
             </div>
             <div class="col-lg-4 mr-6">
@@ -143,7 +143,7 @@
                                 <div class="row ">
                                     <div class="col-md-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home1.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home1.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Depan Rumah</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home1.jpg" data-lightbox="home-1" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -152,7 +152,7 @@
                                     </div>
                                     <div class="col-md-4 mb-lg-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home2.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home2.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Halaman Rumah</h4>
                                                 <a href="images/home2.jpg" data-lightbox="home-2" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -161,7 +161,7 @@
                                     </div>
                                     <div class="col-md-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home3.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home3.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Samping Rumah</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home3.jpg" data-lightbox="home-3" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -170,7 +170,7 @@
                                     </div>
                                     <div class="col-md-4 ">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home4.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home4.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Belakang Rumah</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home4.jpg" data-lightbox="home-4" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -179,7 +179,7 @@
                                     </div>
                                     <div class="col-md-4 mb-lg-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home5.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home5.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Depan Perumahan</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home5.jpg" data-lightbox="home-5" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -188,7 +188,7 @@
                                     </div>
                                     <div class="col-md-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home6.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home6.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Dalam Perumahan</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home6.jpg" data-lightbox="home-6" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -197,7 +197,7 @@
                                     </div>
                                     <div class="col-md-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home7.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home7.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Belakang Perumahan</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home7.jpg" data-lightbox="home-7" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -206,7 +206,7 @@
                                     </div>
                                     <div class="col-md-4 mb-lg-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home8.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/home8.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Keseluruhan Perumahan</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home8.jpg" data-lightbox="event-8" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -215,7 +215,7 @@
                                     </div>                                    
                                     <div class="col-md-4">
                                         <div class="event-img position-relative">
-                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/naila1.jpg" alt="">
+                                            <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/naila1.jpg" loading="lazy" alt="">
                                             <div class="event-overlay d-flex flex-column p-4">
                                                 <h4 class="me-auto text-white">Tampak Gapura Perumahan</h4>
                                                 <a href="<?= base_url('web_naila_residence') ?>/images/home8.jpg" data-lightbox="event-8" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -237,7 +237,7 @@
         <div class="row justify-content-between mb-5">
           <div class="col-lg-7 mb-5 mb-lg-0 order-lg-2">
             <div class="img-about dots ml-9">
-              <img src="<?= base_url('web_naila_residence') ?>/images/denah_lokasi.jpg" alt="Image" class="img-fluid" />
+              <img src="<?= base_url('web_naila_residence') ?>/images/denah_lokasi.jpg" loading="lazy" alt="Image" class="img-fluid" />
             </div>
           </div>
           <div class="col-lg-4">

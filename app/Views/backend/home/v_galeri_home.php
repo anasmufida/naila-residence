@@ -34,7 +34,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>"
+                                                                <img id="selectedGaleri1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -50,7 +50,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>"
+                                                                <img id="selectedGaleri2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -66,7 +66,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri3" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>"
+                                                                <img id="selectedGaleri3" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -82,7 +82,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri4" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>"
+                                                                <img id="selectedGaleri4" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -98,7 +98,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri5" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>"
+                                                                <img id="selectedGaleri5" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -114,7 +114,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri6" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>"
+                                                                <img id="selectedGaleri6" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -130,7 +130,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri7" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>"
+                                                                <img id="selectedGaleri7" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -146,7 +146,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedGaleri8" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>"
+                                                                <img id="selectedGaleri8" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">

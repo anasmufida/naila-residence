@@ -39,7 +39,7 @@
                             </div>
                             <div class="card-header">
                               <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                                <img style="min-height: 298px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                                <img style="min-height: 298px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                               </a>
                             </div>
                         </div>
@@ -99,7 +99,7 @@
                             </div>
                             <div class="card-header">
                                 <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                                  <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                                  <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                                 </a>
                               </div>
                         </div>
@@ -164,7 +164,7 @@
                             </div>
                             <div class="card-header">
                                 <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                                  <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                                  <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                                 </a>
                             </div>
                         </div>
@@ -232,7 +232,6 @@
                   <h2 class="font-weight-bold heading mb-4">Detail Angsuran Untuk Bagian Depan<br>
                     <span class="text-danger"> A1 A2 </span><br>
                     <span class="text-warning"> B1 B2 </span></h2>
-                  <!-- <p class="text-black-50">Ayo Wujudkan Impian Keluarga Anda Dengan Rumah Yang Berkualitas Bagus Hanya Di Naila Residence</p> -->
                 </div>
               </div>
             <div class="row mb-5">
@@ -243,7 +242,7 @@
                         </div>
                         <div class="card-header">
                             <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                              <img style="min-height: 298px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                              <img style="min-height: 298px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                             </a>
                         </div>
                     </div>
@@ -303,7 +302,7 @@
                         </div>
                         <div class="card-header">
                             <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                              <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                              <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                             </a>
                         </div>
                     </div>
@@ -368,7 +367,7 @@
                         </div>
                         <div class="card-header">
                             <a href="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" data-lightbox="gallery-1" >
-                              <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg">
+                              <img style="min-height: 341px; width: 100%; display: block;" src="<?= base_url('web_naila_residence') ?>/images/Kpr1.jpg" loading="lazy">
                             </a>
                         </div>
                     </div>

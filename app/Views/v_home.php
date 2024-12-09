@@ -29,7 +29,7 @@
                               <div class="row g-4">
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Depan Rumah</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_depan']; ?>" data-lightbox="home-1" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -38,7 +38,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Halaman Rumah</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_halaman']; ?>" data-lightbox="home-2" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -47,7 +47,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Samping Rumah</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_samping']; ?>" data-lightbox="home-3" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -56,7 +56,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Belakang Rumah</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotorumah_belakang']; ?>" data-lightbox="home-4" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -65,7 +65,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Depan Perumahan</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_depan']; ?>" data-lightbox="home-5" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -74,7 +74,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Dalam Perumahan</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_dalam']; ?>" data-lightbox="home-6" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -83,7 +83,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Belakang Perumahan</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_belakang']; ?>" data-lightbox="home-7" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -92,7 +92,7 @@
                                   </div>
                                   <div class="col-md-6 col-lg-3">
                                       <div class="event-img position-relative">
-                                          <img class="img-fluid rounded w-100" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" alt="">
+                                          <img class="img-fluid rounded w-100" loading="lazy" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" alt="">
                                           <div class="event-overlay d-flex flex-column p-4">
                                               <h4 class="me-auto text-white">Tampak Keseluruhan Perumahan</h4>
                                               <a href="<?= base_url('web_naila_residence') ?>/images/<?= $data_galeri['fotoperumahan_keseluruhan']; ?>" data-lightbox="event-8" class="my-auto"><i class="fas fa-search-plus text-white fa-2x"></i></a>
@@ -127,7 +127,7 @@
     <div class="row">
       <div class="col-lg-10 offset-lg-1">
         <div class="video-frame">
-          <img src="<?= base_url('web_naila_residence') ?>/images/home-1.png" alt="">
+          <img src="<?= base_url('web_naila_residence') ?>/images/home-1.png" loading="lazy" alt="bg-yt">
           <!-- <a href="https://youtube.com" target="_blank"><i class="fa fa-play"></i></a> -->
           <button type="button" class="btn btn-play" data-bs-toggle="modal" data-src="https://youtu.be/PD6j8Qb7a0U?si=_bsjeceIIFttOXK6" data-bs-target="#videoModal">
             <span></span>
@@ -183,7 +183,7 @@
               <div class="row g-4">
                   <div class="col-12">
                       <div class="d-flex align-items-start">
-                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-1.png" alt="Icon">
+                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-1.png" loading="lazy" alt="Icon">
                           <div class="ms-4">
                               <h3>Desain Arsitektur Modern</h3>
                               <p class="mb-0">Rasakan privasi dan keamanan di dalam cluster eksklusif kami. Setiap rumah dirancang dengan konsep modern yang minimalis.</p>
@@ -192,7 +192,7 @@
                   </div>
                   <div class="col-12">
                       <div class="d-flex align-items-start">
-                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-2.png" alt="Icon">
+                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-2.png" loading="lazy" alt="Icon">
                           <div class="ms-4">
                               <h3>Hunian Hijau, Hidup Sehat</h3>
                               <p class="mb-0">Tinggal di rumah yang ramah lingkungan dan hemat energi. Dapatkan udara bersih dan suasana yang tenang setiap hari.</p>
@@ -201,7 +201,7 @@
                   </div>
                   <div class="col-12">
                       <div class="d-flex align-items-start">
-                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-3.png" alt="Icon">
+                          <img class="flex-shrink-0" src="<?= base_url('web_naila_residence') ?>/images/logo-home-3.png" loading="lazy" alt="Icon">
                           <div class="ms-4">
                               <h3>Proses Pembangunan Transparan</h3>
                               <p class="mb-0">Kami berkomitmen untuk memberikan informasi yang transparan mengenai perkembangan proyek kepada Anda. Anda dapat memantau langsung proses pembangunan perumahan Anda.</p>
@@ -212,8 +212,8 @@
           </div>
           <div class="col-lg-6">
               <div class="feature-img">
-                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_1']; ?>" alt="">
-                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_2']; ?>" alt="">
+                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_1']; ?>" loading="lazy" alt="Image Tentang">
+                  <img class="img-fluid" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_tentang['image_2']; ?>" loading="lazy" alt="Image Tentang">
               </div>
           </div>
       </div>

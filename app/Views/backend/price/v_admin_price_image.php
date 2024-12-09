@@ -29,7 +29,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedPrice1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_1']; ?>"
+                                                                <img id="selectedPrice1" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_1']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -45,7 +45,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedPrice2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_2']; ?>"
+                                                                <img id="selectedPrice2" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_2']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
@@ -61,7 +61,7 @@
                                                         </div>
                                                         <div class="col-md-8 mb-3">
                                                             <div class="mb-4 d-flex justify-content-center">
-                                                                <img id="selectedPrice3" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_3']; ?>"
+                                                                <img id="selectedPrice3" src="<?= base_url('web_naila_residence') ?>/images/<?= $data_price_image['image_price_3']; ?>" loading="lazy"
                                                                 alt="example placeholder" style="width: 300px;" />
                                                             </div>
                                                             <div class="d-flex justify-content-center">
