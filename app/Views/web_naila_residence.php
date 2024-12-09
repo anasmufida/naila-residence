@@ -51,13 +51,13 @@
                <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px;">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
             </a>
             <ul class="js-clone-nav d-none d-lg-inline-block text-start site-menu float-end">
-                <li class="<?= $menu_active == 'home' ? 'active' : ''; ?>"><a href="<?= base_url('/') ?>">Home</a></li>
-                <li class="<?= $menu_active == 'about' ? 'active' : ''; ?>"><a href="<?= base_url('about') ?>">About</a></li>
-                <li class="<?= $menu_active == 'feature' ? 'active' : ''; ?>"><a href="<?= base_url('feature') ?>">Feature</a></li>
-                <li class="<?= $menu_active == '360_view' ? 'active' : ''; ?>"><a href="<?= base_url('360View') ?>">360° View</a></li>
-                <li class="<?= $menu_active == 'price' ? 'active' : ''; ?>"><a href="<?= base_url('price') ?>">Price</a></li>
-                <li class="<?= $menu_active == 'kpr' ? 'active' : ''; ?>"><a href="<?= base_url('kpr') ?>" >Simulasi KPR</a></li>
-                <li class="<?= $menu_active == 'contact' ? 'active' : ''; ?>"><a href="<?= base_url('contact') ?>">Contact Us</a></li>
+                <li class="<?= (uri_string() == '') ? 'active' : ''; ?>"><a href="<?= base_url('/') ?>">Home</a></li>
+                <li class="<?= (uri_string() == 'about') ? 'active' : ''; ?>"><a href="<?= base_url('about') ?>">About</a></li>
+                <li class="<?= (uri_string() == 'feature') ? 'active' : ''; ?>"><a href="<?= base_url('feature') ?>">Feature</a></li>
+                <li class="<?= (uri_string() == '360View') ? 'active' : ''; ?>"><a href="<?= base_url('360View') ?>">360° View</a></li>
+                <li class="<?= (uri_string() == 'price') ? 'active' : ''; ?>"><a href="<?= base_url('price') ?>">Price</a></li>
+                <li class="<?= (uri_string() == 'kpr') ? 'active' : ''; ?>"><a href="<?= base_url('kpr') ?>" >Simulasi KPR</a></li>
+                <li class="<?= (uri_string() == 'contact') ? 'active' : ''; ?>"><a href="<?= base_url('contact') ?>">Contact Us</a></li>
             </ul>
 
             <a href="#"class="burger light me-auto float-end mt-1 site-menu-toggle js-menu-toggle d-inline-block d-lg-none" 
