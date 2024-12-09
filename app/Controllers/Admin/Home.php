@@ -127,7 +127,7 @@ class Home extends BaseController
     public function galeriHome()
     {
         $data = [
-            'title' => 'Edit Gelari Home',
+            'title' => 'Edit Galeri Home',
             'menu_active' => 'home',
             'sub_menu_active' => 'galeri_home',
             'data_galeri' => $this->modelHome->dataGaleriHome(),
@@ -358,7 +358,7 @@ class Home extends BaseController
     public function tentangKami()
     {
         $data = [
-            'title' => 'Edit Tengtang Kami Home',
+            'title' => 'Edit Tentang Kami Home',
             'menu_active' => 'home',
             'sub_menu_active' => 'tentang_kami',
             'data_tentang' => $this->modelHome->dataTentangKami(),
