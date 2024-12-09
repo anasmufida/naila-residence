@@ -15,8 +15,6 @@ class Cta extends BaseController
     {
         $data = [
             'title' => 'Call To Action',
-            'menu_active' => 'cta',
-            'sub_menu_active' => 'sub_cta',
             'cta' => $this->modelCta->findAll(),
         ];
         return view('backend/cta/v_admin_cta',$data);

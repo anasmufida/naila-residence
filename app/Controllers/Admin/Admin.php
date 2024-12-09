@@ -18,8 +18,6 @@ class Admin extends BaseController
     {
         $data = [
             'title' => 'Dashboard',
-            'menu_active' => 'dashboard',
-            'sub_menu_active' => 'sub_dashboard',
             'data_admin' => $this->modelAuth->dataAdmin(),
         ];
         return view('backend/v_admin_dashboard',$data);

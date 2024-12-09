@@ -15,8 +15,6 @@ class Home extends BaseController
     {
         $data = [
             'title' => 'Edit Slider Image Home',
-            'menu_active' => 'home',
-            'sub_menu_active' => 'slider',
             'data_slider' => $this->modelHome->dataSliderHome(),
         ];
         return view('backend/home/v_slider_home',$data);

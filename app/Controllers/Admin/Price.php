@@ -15,8 +15,6 @@ class Price extends BaseController
     {
         $data = [
             'title' => 'Edit Menu Price',
-            'menu_active' => 'price',
-            'sub_menu_active' => 'price_image',
             'data_price_image' => $this->modelPrice->dataPriceImage()
         ];
         return view('backend/price/v_admin_price_image',$data);

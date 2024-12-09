@@ -25,7 +25,6 @@ class Frontend extends BaseController
     public function index()
     {
         $data = [
-            'menu_active' => 'home',
             'page'  => 'v_home',
             'data_slider'  => $this->modelHome->dataSliderHome(),
             'data_galeri'  => $this->modelHome->dataGaleriHome(),
@@ -39,7 +38,6 @@ class Frontend extends BaseController
     public function about()
     {
         $data = [
-            'menu_active' => 'about',
             'page'  => 'v_about',
             'data_cta'  => $this->modelCta->findAll(),
             'data_footer'  => $this->modelFooter->dataFooter()
@@ -49,7 +47,6 @@ class Frontend extends BaseController
     public function feature()
     {
         $data = [
-            'menu_active' => 'feature',
             'page'  => 'v_feature',
             'data_cta'  => $this->modelCta->findAll(),
             'data_footer'  => $this->modelFooter->dataFooter()
@@ -59,7 +56,6 @@ class Frontend extends BaseController
     public function threeSixtyView()
     {
         $data = [
-            'menu_active' => '360_view',
             'page'  => 'v_360',
             'data_cta'  => $this->modelCta->findAll(),
             'data_footer'  => $this->modelFooter->dataFooter()
@@ -69,7 +65,6 @@ class Frontend extends BaseController
     public function price()
     {
         $data = [
-            'menu_active' => 'price',
             'page'  => 'v_price',
             'data_price_image'  => $this->modelPrice->dataPriceImage(),
             'data_card_one'  => $this->modelPrice->dataCardOne(),
@@ -82,7 +77,6 @@ class Frontend extends BaseController
     public function KPR()
     {
         $data = [
-            'menu_active' => 'kpr',
             'page'  => 'v_kpr',
             'data_cta'  => $this->modelCta->findAll(),
             'data_footer'  => $this->modelFooter->dataFooter()
@@ -92,7 +86,6 @@ class Frontend extends BaseController
     public function contact()
     {
         $data = [
-            'menu_active' => 'contact',
             'page'  => 'v_contact',
             'data_contact'  => $this->modelContact->dataContact(),
             'data_cta'  => $this->modelCta->findAll(),
