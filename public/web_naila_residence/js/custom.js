@@ -53,7 +53,7 @@
 			var tnsHeroSlider = tns({
 				container: '.hero-slide',
 				mode: 'carousel',
-				speed: 700,
+				speed: 400,
 				autoplay: true,
 				controls: false,
 				nav: false,
@@ -65,7 +65,7 @@
 			var tnsPropertyImageSlider = tns({
 				container: '.img-property-slide',
 				mode: 'carousel',
-				speed: 700,
+				speed: 400,
 				items: 1,
 				gutter: 30,
 				autoplay: true,
@@ -79,7 +79,7 @@
 			var tnsSlider = tns({
 				container: '.property-slider',
 				mode: 'carousel',
-				speed: 700,
+				speed: 400,
 				gutter: 30,
 				items: 3,
 				autoplay: true,
@@ -104,7 +104,7 @@
 			var tnsSlider = tns({
 				container: '.testimonial-slider',
 				mode: 'carousel',
-				speed: 700,
+				speed: 400,
 				items: 3,
 				gutter: 50,
 				autoplay: true,

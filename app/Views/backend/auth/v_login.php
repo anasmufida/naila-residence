@@ -39,13 +39,17 @@
                         <button type="submit" class="btn btn-primary btn-block btn-lg shadow-lg mt-5">Log in</button>
                     </form>
                 </div>
+                <div class="row mt-4">
+                    <div class="col-12 text-center">
+                        <p>Copyright &copy; by Anas Mufida 2024 &mdash;</p>
+                    </div>
+                </div>
             </div>
             <div class="col-lg-7 d-none d-lg-block">
                 <div id="auth-right">
             </div>
-    </div>
+          </div>
         </div>
     </div>
 </body>
-
 </html>
