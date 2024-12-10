@@ -58,12 +58,12 @@ class Login extends BaseController
         if ($cek) {
             session()->set('id_user', $cek['id_user']);
             session()->set('logged_in' , 1);
-
-            session()->setFlashdata('berhasil', 'Username Atau Password Salah');
+                                            
+            session()->setFlashdata('success', 'Selamat Datang');
             return redirect()->to(base_url('admin/dashboard'));
         } 
         else {
-           session()->setFlashdata('gagal', 'Username Atau Password Salah');
+           session()->setFlashdata('failed', 'Username Atau Password Salah');
            return redirect()->to(base_url('auth/login'));
         } 
     }

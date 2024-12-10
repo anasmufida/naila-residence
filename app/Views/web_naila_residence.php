@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Naila Residence</title>
-    <link rel="icon"  type="image/png" href="<?= base_url('web_naila_residence') ?>/images/logo-web.png" />
+    <link rel="icon" type="image/png" href="<?= base_url('web_naila_residence') ?>/images/logo-web.png" />
 
     <meta name="description" content="" />
     <meta name="keywords" content="bootstrap, bootstrap5" />
@@ -68,110 +68,109 @@
         </div>
       </div>
     </nav>
-
+   <!-- content render -->
     <?php if ($page) {
         echo view($page);
     } ?>  
  
-
-<div class="site-footer">
-  <div class="container text-light">
-    <div class="row">
-      <div class="col-lg-4">
-        <div class="widget">
-          <h3>Kontak Kami</h3>
-          <address><a href="<?= base_url('contact') ?>"><?= $data_footer['alamat']; ?></a></address>
-            <ul class="list-unstyled links">
-                <li><a href="https://wa.me/<?= $data_footer['no_telp1']; ?>" target="_blank"><?= $data_footer['no_telp1']; ?></a></li>
-                <li><a href="https://wa.me/<?= $data_footer['no_telp2']; ?>" target="_blank"><?= $data_footer['no_telp2']; ?></a></li>
-                <li><a href="<?= base_url('/') ?>">nailaresidence.com</a></li>
+  <div class="site-footer">
+    <div class="container text-light">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="widget">
+            <h3>Kontak Kami</h3>
+            <address><a href="<?= base_url('contact') ?>"><?= $data_footer['alamat']; ?></a></address>
+              <ul class="list-unstyled links">
+                  <li><a href="https://wa.me/<?= $data_footer['no_telp1']; ?>" target="_blank"><?= $data_footer['no_telp1']; ?></a></li>
+                  <li><a href="https://wa.me/<?= $data_footer['no_telp2']; ?>" target="_blank"><?= $data_footer['no_telp2']; ?></a></li>
+                  <li><a href="<?= base_url('/') ?>">nailaresidence.com</a></li>
+              </ul>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <div class="widget">
+            <h3 >Menu</h3>
+            <ul class="list-unstyled float-start links ">
+              <li><a href="<?= base_url('/') ?>">Home</a></li>
+              <li><a href="<?= base_url('about') ?>">About</a></li>
+              <li><a href="<?= base_url('feature') ?>">Feature</a></li>
+              <li><a href="<?= base_url('360View') ?>">360° View</a></li>
+              <li><a href="<?= base_url('price') ?>">Price</a></li>
+              <li><a href="<?= base_url('kpr') ?>">Simulasi KPR</a></li>
+              <li><a href="<?= base_url('contact') ?>">Contact Us</a></li>
             </ul>
+          </div>
+          <!-- /.widget -->
         </div>
-        <!-- /.widget -->
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <div class="widget">
+            <h3 >Visi & Misi Kami</h3>
+                <p><?= $data_footer['visi_misi']; ?></p>
+            <ul class="list-unstyled social">
+              <h3 >Ikuti Sosial Media Kami</h3>
+                <li>
+                  <a href="<?= $data_footer['link_ig']; ?>" target="_blank"> 
+                    <span class="bi bi-instagram"></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="<?= $data_footer['link_yt']; ?>" target="_blank">
+                    <span class="bi bi-youtube"></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="<?= $data_footer['link_fb']; ?>" target="_blank">
+                    <span class="bi bi-facebook"></span>
+                  </a>
+                </li>
+                <li>
+                  <a href="<?= $data_footer['link_tiktok']; ?>" target="_blank">
+                    <span class="bi bi-tiktok"></span>
+                  </a>
+                </li>
+            </ul>
+          </div>
+          <!-- /.widget -->
+        </div>
       </div>
-      <!-- /.col-lg-4 -->
-      <div class="col-lg-4">
-        <div class="widget">
-          <h3 >Menu</h3>
-          <ul class="list-unstyled float-start links ">
-            <li><a href="<?= base_url('/') ?>">Home</a></li>
-            <li><a href="<?= base_url('about') ?>">About</a></li>
-            <li><a href="<?= base_url('feature') ?>">Feature</a></li>
-            <li><a href="<?= base_url('360View') ?>">360° View</a></li>
-            <li><a href="<?= base_url('price') ?>">Price</a></li>
-            <li><a href="<?= base_url('kpr') ?>">Simulasi KPR</a></li>
-            <li><a href="<?= base_url('contact') ?>">Contact Us</a></li>
-          </ul>
+      <!-- .row -->
+      <div class="row mt-4">
+        <div class="col-12 text-center">
+          <p>Copyright &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
         </div>
-        <!-- /.widget -->
-      </div>
-      <!-- /.col-lg-4 -->
-      <div class="col-lg-4">
-        <div class="widget">
-          <h3 >Visi & Misi Kami</h3>
-              <p><?= $data_footer['visi_misi']; ?></p>
-          <ul class="list-unstyled social">
-            <h3 >Ikuti Sosial Media Kami</h3>
-              <li>
-                <a href="<?= $data_footer['link_ig']; ?>" target="_blank"> 
-                  <span class="bi bi-instagram"></span>
-                </a>
-              </li>
-              <li>
-                <a href="<?= $data_footer['link_yt']; ?>" target="_blank">
-                  <span class="bi bi-youtube"></span>
-                </a>
-              </li>
-              <li>
-                <a href="<?= $data_footer['link_fb']; ?>" target="_blank">
-                  <span class="bi bi-facebook"></span>
-                </a>
-              </li>
-              <li>
-                <a href="<?= $data_footer['link_tiktok']; ?>" target="_blank">
-                  <span class="bi bi-tiktok"></span>
-                </a>
-              </li>
-          </ul>
-        </div>
-        <!-- /.widget -->
       </div>
     </div>
-    <!-- .row -->
-    <div class="row mt-4">
-      <div class="col-12 text-center">
-        <p>Copyright &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
-      </div>
-    </div>
+    <!-- .container -->
   </div>
-  <!-- .container -->
-</div>
-<!-- .site-footer -->
+  <!-- .site-footer -->
   
-<!-- cta start -->
-<div id='whatsapp-chat' class='hide'>
-    <div class='header-chat'>
-        <div class='head-home'>
-            <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
-        </div>
-    </div>
-    <?php foreach ($data_cta as $value) : ?>
-      <div class='home-chat'>
-        <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
-            <div class='info-avatar'>
-                <img src='<?= base_url('backEnd_template') ?>/assets/foto_user/FotoProfileAnas.jpg'/>
-            </div>
-            <div class='info-chat'>
-                <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
-                <span class='chat-nama'><?= $value['nama']; ?></span>
-                <b class="wa-online">Online</b>
-            </div>
-        </a>
+  <!-- cta start -->
+  <div id='whatsapp-chat' class='hide'>
+      <div class='header-chat'>
+          <div class='head-home'>
+              <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:40px; ">&nbsp; Naila<span style="color: #d1a04b;font-weight: bold;"> Residence</span>
+          </div>
       </div>
-      <?php endforeach; ?>
-      <a class='close-chat' href='javascript:void'>×</a>
-    </div>
-<a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
+      <?php foreach ($data_cta as $value) : ?>
+        <div class='home-chat'>
+          <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
+              <div class='info-avatar'>
+                  <img src='<?= base_url('backEnd_template') ?>/assets/foto_user/FotoProfileAnas.jpg'/>
+              </div>
+              <div class='info-chat'>
+                  <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
+                  <span class='chat-nama'><?= $value['nama']; ?></span>
+                  <b class="wa-online">Online</b>
+              </div>
+          </a>
+        </div>
+        <?php endforeach; ?>
+        <a class='close-chat' href='javascript:void'>×</a>
+      </div>
+  <a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
 
   <!-- Preloader -->
   <div id="overlayer"></div>

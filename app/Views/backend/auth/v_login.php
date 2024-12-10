@@ -10,6 +10,9 @@
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/vendors/bootstrap-icons/bootstrap-icons.css">
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/css/app.css">
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/css/pages/auth.css">
+    <!-- notiflix -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notiflix/dist/notiflix-3.2.6.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/notiflix/dist/notiflix-3.2.6.min.js"></script>
 </head>
 
 <body>
@@ -22,6 +25,11 @@
                         <a href="index.html"><img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="Logo"></a>    
                     </div>
                     <h6 class="auth-title">Naila <span>Residence</span></h6>
+                        <?php
+                            if (session()->get('error')) {
+                                echo "<div class= 'alert alert-light-danger color-danger' role='alert'>" . session()->get('error') . "</div>";
+                            }
+                        ?>
   
                     <form action="<?= url_to('auth/login/cek') ?>" method="post">
                         <div class="form-group position-relative has-icon-left mb-4">
@@ -51,5 +59,18 @@
           </div>
         </div>
     </div>
+    <script type="text/javascript">
+       document.addEventListener("DOMContentLoaded", function() {
+            <?php if (session()->getFlashdata('failed')) : ?>
+                Notiflix.Notify.failure('<?= session()->getFlashdata('failed');  ?>', {
+                    position: 'right-top', // Posisi atas tengah
+                    timeout: 4000, // Durasi dalam milidetik
+                    clickToClose: true, // Menutup saat diklik
+                    backgroundColor: '#1b3c35', // Warna background
+                    width: '350px',
+                });
+            <?php endif; ?>  
+        });
+    </script>
 </body>
 </html>
