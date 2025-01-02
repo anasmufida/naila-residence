@@ -83,7 +83,7 @@
               <ul class="list-unstyled links">
                   <li><a href="https://wa.me/<?= $data_footer['no_telp1']; ?>" target="_blank"><?= $data_footer['no_telp1']; ?></a></li>
                   <li><a href="https://wa.me/<?= $data_footer['no_telp2']; ?>" target="_blank"><?= $data_footer['no_telp2']; ?></a></li>
-                  <li><a href="<?= base_url('/') ?>">nailaresidence.com</a></li>
+                  <li><a href="https://nailaresidence.com/" target="_blank">nailaresidence.com</a></li>
               </ul>
           </div>
           <!-- /.widget -->
