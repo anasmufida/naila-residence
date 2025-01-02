@@ -16,6 +16,12 @@
 
     <div class="section">
       <div class="container">
+          <iframe src="<?= $data_contact['link_maps']; ?>" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
         <div class="row">
           <div class="col-lg-4 mb-5 mb-lg-0" data-aos="fade-up" data-aos-delay="100">
             <div class="contact-info">
@@ -49,8 +55,28 @@
             </div>
           </div>
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
-            <iframe src="<?= $data_contact['link_maps']; ?>" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <form action="#">
+              <div class="row">
+                <div class="col-6 mb-3">
+                  <input type="text" class="form-control" placeholder="Your Name"/>
+                </div>
+                <div class="col-6 mb-3">
+                  <input type="email" class="form-control" placeholder="Your Email"/>
+                </div>
+                <div class="col-12 mb-3">
+                  <input type="text" class="form-control" placeholder="Subject"/>
+                </div>
+                <div class="col-12 mb-3">
+                  <textarea name="" id="" cols="30" rows="7" class="form-control"placeholder="Message"></textarea>
+                </div>
+
+                <div class="col-12">
+                  <input type="submit" value="Send Message" class="btn btn-primary"/>
+                </div>
+              </div>
+            </form>
           </div>
         </div>
       </div>
     </div>
+   

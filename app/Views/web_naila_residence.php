@@ -139,7 +139,7 @@
       <!-- .row -->
       <div class="row mt-4">
         <div class="col-12 text-center">
-          <p>Copyright &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
+          <p>Developed By &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
         </div>
       </div>
     </div>
@@ -197,7 +197,6 @@
   <script src="<?= base_url('web_naila_residence') ?>/js/counter.js"></script>
   <script src="<?= base_url('web_naila_residence') ?>/js/custom.js"></script>
   <!-- my JS -->
-  <script src="<?= base_url('web_naila_residence') ?>/js/main.js"></script>
   <script src="<?= base_url('web_naila_residence') ?>/js/app.js"></script>
 
   </body>

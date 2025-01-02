@@ -49,7 +49,7 @@
                 </div>
                 <div class="row mt-4">
                     <div class="col-12 text-center">
-                        <p>Copyright &copy; by Anas Mufida 2024 &mdash;</p>
+                        <p>Developed By &copy; by Anas Mufida 2024 &mdash;</p>
                     </div>
                 </div>
             </div>
