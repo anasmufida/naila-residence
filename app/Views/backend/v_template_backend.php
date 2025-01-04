@@ -76,7 +76,7 @@
             });
             <?php endif; ?>           
             <?php if (session()->getFlashdata('failed')) : ?>
-                Notiflix.Notify.failure('<?= session()->getFlashdata('failed'); ?>', {
+                Notiflix.Notify.success('<?= session()->getFlashdata('failed'); ?>', {
                     position: 'right-top', // Posisi atas tengah
                     timeout: 4000, // Durasi dalam milidetik
                     clickToClose: true, // Menutup saat diklik

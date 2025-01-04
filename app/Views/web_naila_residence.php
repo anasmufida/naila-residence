@@ -159,7 +159,7 @@
         <div class='home-chat'>
           <a class='informasi' href='https://wa.me/<?= $value['no_telp']; ?>' target="_blank" title='Chat Whatsapp'>
               <div class='info-avatar'>
-                  <img src='<?= base_url('backEnd_template') ?>/assets/foto_user/FotoProfileAnas.jpg'/>
+                  <img src="https://2.bp.blogspot.com/-y6xNA_8TpFo/XXWzkdYk0MI/AAAAAAAAA5s/RCzTBJ_FbMwVt5AEZKekwQqiDNqdNQJjgCLcBGAs/s70/supportmale.png"/>
               </div>
               <div class='info-chat'>
                   <span class='chat-label'>Tanya Tanya Bisa Disini Klik Disini</span>
