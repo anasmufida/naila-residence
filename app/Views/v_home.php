@@ -141,15 +141,15 @@
   <div class="modal-dialog">
       <div class="modal-content rounded-0">
           <div class="modal-header">
-              <h5 class="modal-title" id="exampleModalLabel">Youtube Video</h5>
+              <h5 class="modal-title" id="exampleModalLabel">Video</h5>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" ></button>
           </div>
           <div class="modal-body">
               <!-- 16:9 aspect ratio -->
               <div class="ratio ratio-16x9">
-                <iframe id="ytplayer" width="560" height="315" src="https://www.youtube.com/embed/PD6j8Qb7a0U?si=BcPqFkMJaU34zesm" title="YouTube video player" 
-                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <video id="ytplayer" controls>
+                  <source src="<?= base_url('web_naila_residence') ?>/video/video-perumahan.MOV">
+                </video>
               </div>
           </div>
       </div>

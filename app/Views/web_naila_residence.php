@@ -68,6 +68,7 @@
         </div>
       </div>
     </nav>
+    
    <!-- content render -->
     <?php if ($page) {
         echo view($page);

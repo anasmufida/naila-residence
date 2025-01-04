@@ -28,7 +28,7 @@
               <div class="card-360">
                 <h4 class="text-center text-white">Klik Panah Untuk Merasakan Sensasi 360° View</h4>
               </div>
-              <div id="halaman_depan" class="card-body-360" style="height: 600px;"></div>
+              <div id="halaman_depan" class="card-body-360" style="height: 600px;background-image: url(<?= base_url('web_naila_residence') ?>/images/feature12.jpg);"></div>
           </div>
           </div>
         </div>
@@ -39,7 +39,7 @@
   pannellum.viewer('halaman_depan', {   
     "default": {
         "firstScene": "halaman_depan",
-        "autoLoad": true,
+        "autoLoad": false,
         "autoRotate": -5,
         "sceneFadeDuration": 1000
     },
@@ -242,4 +242,14 @@
         
     }
 });
+document.addEventListener("DOMContentLoaded", () => {
+    // Pilih elemen tombol berdasarkan kelas
+    const loadButton = document.querySelector(".pnlm-load-button p");
+
+    // Ubah teks dalam elemen
+    if (loadButton) {
+    loadButton.innerHTML = "Klik untuk Memulai<br>360° View!";
+  }
+});
+
 </script>

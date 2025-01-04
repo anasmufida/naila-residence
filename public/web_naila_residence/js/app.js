@@ -1,25 +1,30 @@
-    var videoSrc = $("#ytplayer").attr("src");
+ //video
+const videoModal = document.getElementById('videoModal');
+const videoPlayer = document.getElementById('ytplayer');
 
-    // Saat modal ditutup
-    $("#videoModal").on('hidden.bs.modal', function (e) {
-        $("#ytplayer").attr("src", "");
-    });
+// Event ketika modal dibuka
+videoModal.addEventListener('shown.bs.modal', function () {
+  videoPlayer.play(); // Mulai pemutaran video
+});
 
-    // Saat modal dibuka kembali
-    $("#videoModal").on('show.bs.modal', function (e) {
-        $("#ytplayer").attr("src", videoSrc);
-    });
+// Event ketika modal ditutup
+videoModal.addEventListener('hidden.bs.modal', function () {
+  videoPlayer.pause(); // Hentikan video
+  videoPlayer.currentTime = 0; // Reset waktu ke awal
+});
 
 
-    // notes jika dibutuhkan
+// notes jika dibutuhkan
 
-    //  // Cek apakah halaman ini diakses pertama kali
-    // const hasVisited = localStorage.getItem('hasVisitedWelcomePage');
-    // if (!hasVisited) {
-    //     // Jika belum pernah diakses, mainkan audio
-    //     const audio = document.getElementById('welcomeAudio');
-    //     audio.play();
+//video
 
-    //     // Tandai bahwa halaman sudah pernah diakses
-    //     localStorage.setItem('hasVisitedWelcomePage', 'true');
-    // }
+//  // Cek apakah halaman ini diakses pertama kali
+// const hasVisited = localStorage.getItem('hasVisitedWelcomePage');
+// if (!hasVisited) {
+//     // Jika belum pernah diakses, mainkan audio
+//     const audio = document.getElementById('welcomeAudio');
+//     audio.play();
+
+//     // Tandai bahwa halaman sudah pernah diakses
+//     localStorage.setItem('hasVisitedWelcomePage', 'true');
+// }

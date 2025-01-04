@@ -55,7 +55,7 @@
             </div>
           </div>
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
-            <form action="#">
+            <form action="<?= base_url('/') ?>">
               <div class="row">
                 <div class="col-6 mb-3">
                   <input type="text" class="form-control" placeholder="Your Name"/>
