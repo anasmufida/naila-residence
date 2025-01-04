@@ -75,7 +75,7 @@
                     "yaw": 335,
                     "type": "scene",
                     "text": "Halaman Utama",
-                    "sceneId": "circle",
+                    "sceneId": "halaman_depan",
                     "targetYaw": -10,
                     "targetPitch": 2
                 },
