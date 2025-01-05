@@ -140,7 +140,7 @@
       <!-- .row -->
       <div class="row mt-4">
         <div class="col-12 text-center">
-          <p>Developed By &copy; by Anas Mufida 2024 &mdash; Designed by Dyan Permana</p>
+          <p>Developed By &copy; by Anas Mufida 2024 &mdash;</p>
         </div>
       </div>
     </div>
