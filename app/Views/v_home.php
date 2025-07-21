@@ -219,6 +219,3 @@
       </div>
   </div>
 </div>
-
-<!-- audio -->
-<audio id="welcomeAudio" src="<?= base_url('web_naila_residence') ?>/audio/selamatdatang.mp3" autoplay></audio>

@@ -23,9 +23,44 @@
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/css/mycss.css">
     <link rel="shortcut icon" href="<?= base_url('backEnd_template') ?>/assets/images/favicon.svg" type="image/x-icon">\
     <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+
+    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="pragma" content="no-cache" />
+    <meta http-equiv="expires" content="0" />
+
     <!-- notiflix -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notiflix/dist/notiflix-3.2.6.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/notiflix/dist/notiflix-3.2.6.min.js"></script>
+    <style>
+        .dt-input{
+            margin-right:15px;
+        }
+        #nilaiOutputEdit {
+            visibility: visible !important;
+        } 
+        .btn-confirm {
+            background-color: #1B3C35 !important; /* hijau bootstrap */
+            color: white !important;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 20px;
+            margin-right:20px;
+        }
+
+        .btn-confirm:focus {
+            box-shadow: none !important;
+            outline: none !important;
+        }
+
+        .btn-cancel {
+            background-color: #ff0019ff !important; /* merah bootstrap */
+            color: white !important;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 20px;
+        }
+    </style>
+
 </head>
 
 <body>

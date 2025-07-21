@@ -10,8 +10,13 @@ $routes->get('about', 'Frontend::about');
 $routes->get('feature', 'Frontend::feature');
 $routes->get('360View', 'Frontend::threeSixtyView');
 $routes->get('price', 'Frontend::price');
-$routes->get('kpr', 'Frontend::KPR');
+$routes->get('kpr', 'Frontend::kpr');
 $routes->get('contact', 'Frontend::contact');
+
+$routes->get('booking-tour', 'Frontend::bookingTour');
+$routes->get('booking-success/(:num)', 'Frontend::bookingSuccess/$1');
+$routes->get('get-available-slots', 'Frontend::getAvailableSlots');
+$routes->post('submit-booking', 'Frontend::submitBooking');
 
 $routes->group('auth', static function ($routes){        
     //login
@@ -20,9 +25,14 @@ $routes->group('auth', static function ($routes){
     $routes->get('logout', 'Auth\Login::logoutAdmin');
 });
 
-$routes->group('admin', static function ($routes) {
+$routes->group('admin',  function($routes) {
     // dashboard
     $routes->get('dashboard', 'Admin\Admin::index');
+    
+     // Booking Tour Management
+    $routes->get('booking-tour', 'Admin\BookingTour::index');
+    $routes->post('booking-tour/update-status', 'Admin\BookingTour::updateStatus');
+
     // home
         //slider
         $routes->get('home/slider', 'Admin\Home::index');

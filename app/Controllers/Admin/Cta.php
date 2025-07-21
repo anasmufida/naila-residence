@@ -76,6 +76,7 @@ class Cta extends BaseController
            if (!$id) {
                throw new Exception("id tidak ditemukan");
            }
+           
            $nama_admin = $this->request->getPost('nama');  
            $no_telp = $this->request->getPost('no_telp');  
           
