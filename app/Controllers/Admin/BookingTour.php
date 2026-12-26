@@ -3,6 +3,7 @@
 namespace App\Controllers\Admin;
 
 use App\Models\ModelBookingTour;
+use App\Models\ModelAuth;
 use App\Controllers\BaseController;
 
 class BookingTour extends BaseController
@@ -17,6 +18,7 @@ class BookingTour extends BaseController
     {
         $data = [
             'title' => 'Manajemen Booking Tour',
+            'data_admin' => (new ModelAuth())->dataAdmin(),
             'bookings' => $this->modelBookingTour->orderBy('created_at', 'DESC')->findAll()
         ];
 
@@ -28,6 +30,10 @@ class BookingTour extends BaseController
         $id = $this->request->getPost('id');
         $status = $this->request->getPost('status');
         
+        if (!is_string($id) || !ctype_digit($id) || !in_array($status, ['approved', 'rejected'], true)) {
+            return $this->response->setJSON(['success' => false, 'message' => 'ID atau status tidak valid']);
+        }
+
         $booking = $this->modelBookingTour->find($id);
         if (!$booking) {
             return $this->response->setJSON([
@@ -36,7 +42,8 @@ class BookingTour extends BaseController
             ]);
         }
 
-        if ($this->modelBookingTour->update($id, ['status' => $status])) {
+        if ($this->modelBookingTour->where('id', $id)->where('status', 'pending')
+                ->set('status', $status)->update() && db_connect()->affectedRows() === 1) {
             // Jika status disetujui, kirim notifikasi WhatsApp
             if ($status === 'approved') {
                 $this->sendWhatsAppNotification($booking);
@@ -77,7 +84,7 @@ class BookingTour extends BaseController
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_ENCODING => '',
             CURLOPT_MAXREDIRS => 10,
-            CURLOPT_TIMEOUT => 0,
+            CURLOPT_TIMEOUT => 10,
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
             CURLOPT_CUSTOMREQUEST => 'POST',

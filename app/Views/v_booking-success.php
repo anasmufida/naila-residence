@@ -9,7 +9,7 @@
 </div>
 
 <div class="section">
-    < <div class="container">
+    <div class="container">
         <div class="success-card">
             <div class="p-4 p-md-5">
                 <!-- Success Icon -->
@@ -27,16 +27,16 @@
                     <div class="detail-grid">
                         <div class="detail-item">
                             <span class="detail-label">Nama:</span>
-                            <span class="detail-value"><?= $booking['customer_name'] ?></span>
+                            <span class="detail-value"><?= esc($booking['customer_name']) ?></span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Telepon:</span>
-                            <span class="detail-value"><?= $booking['customer_phone'] ?></span>
+                            <span class="detail-value"><?= esc($booking['customer_phone']) ?></span>
                         </div>
                         <?php if ($booking['customer_email']): ?>
                         <div class="detail-item">
                             <span class="detail-label">Email:</span>
-                            <span class="detail-value"><?= $booking['customer_email'] ?></span>
+                            <span class="detail-value"><?= esc($booking['customer_email']) ?></span>
                         </div>
                         <?php endif; ?>
                         <div class="detail-item">
@@ -50,7 +50,7 @@
                         <div class="detail-item">
                             <span class="detail-label">Status:</span>
                             <span class="detail-value">
-                                <span class="status-badge">Menunggu Review</span>
+                                <span class="status-badge"><?= esc(['pending' => 'Menunggu Review', 'approved' => 'Disetujui', 'rejected' => 'Ditolak'][$booking['status']]) ?></span>
                             </span>
                         </div>
                     </div>
@@ -58,12 +58,12 @@
                     <?php if ($booking['notes']): ?>
                     <div class="notes-section">
                         <span class="detail-label">Catatan:</span>
-                        <span class="detail-value"><?= $booking['notes'] ?></span>
+                        <span class="detail-value"><?= esc($booking['notes']) ?></span>
                     </div>
                     <?php endif; ?>
                 </div>
                 
-                <!-- Waiting Alert -->
+                <?php if ($booking['status'] === 'pending'): ?>
                 <div class="waiting-alert">
                     <div class="waiting-content">
                         <div class="waiting-icon">
@@ -76,6 +76,7 @@
                     </div>
                 </div>
                 
+                <?php endif; ?>
                 <!-- Action Buttons -->
                 <div class="action-buttons">
                     <a href="<?= base_url('/') ?>" class="btn btn-primary-luxury btn-luxury">

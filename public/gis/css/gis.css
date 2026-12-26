@@ -1,0 +1,125 @@
+/* Peta GIS Naila Residence: halaman publik dan admin. */
+.gis, .gis-admin {
+  --hijau: #1b3c35; --emas: #d1a04b; --teks: #596e69; --garis: #dce5e3; --lembut: #f0f6f3;
+}
+.gis [hidden], .gis-admin [hidden] { display: none !important; }
+
+/* Halaman publik */
+.gis-bagian { padding: 48px 0; color: var(--teks); }
+.gis-abu { background: #f6f9f7; }
+.gis h2, .gis h3 { color: var(--hijau); font-weight: 600; margin: 0; }
+.gis h2 { font-size: 30px; line-height: 1.2; }
+.gis p { margin: 0; }
+.gis-kepala { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+.gis-kepala p { margin-top: 8px; }
+.gis-tab { display: flex; gap: 4px; padding: 4px; background: #eff3f1; border-radius: 9px; }
+.gis-tab button { border: 0; border-radius: 7px; min-height: 44px; padding: 0 20px; background: #fff; color: var(--hijau); font-size: 15px; font-weight: 600; }
+.gis-tab button[aria-selected=true] { background: var(--hijau); color: #fff; }
+.gis-saring { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+form.gis-saring { margin-bottom: 16px; }
+.gis-saring select, .gis-cari { height: 44px; border: 1px solid var(--garis); border-radius: 7px; background: #fff; color: var(--hijau); font-size: 15px; }
+.gis-saring select { padding: 0 34px 0 12px; }
+.gis-cari { display: flex; align-items: center; gap: 10px; padding: 0 14px; margin: 0; }
+.gis-cari input { border: 0; outline: 0; background: none; width: 215px; color: inherit; font-size: inherit; }
+.gis-cari:focus-within { border-color: var(--hijau); box-shadow: 0 0 0 3px rgba(27, 60, 53, .15); }
+.gis-isi { display: grid; grid-template-columns: minmax(0, 1fr) 392px; gap: 28px; }
+.gis-peta { height: 600px; border-radius: 10px; overflow: hidden; background: #d4e2de; isolation: isolate; font-family: inherit; }
+.gis-peta.gis-penuh { position: fixed; inset: 0; height: 100dvh !important; border-radius: 0; z-index: 99999; }
+.gis-peta:fullscreen { height: 100vh !important; border-radius: 0; }
+.gis-galat { padding: 40px; text-align: center; }
+.gis-panel { height: 600px; overflow-y: auto; border: 1px solid var(--garis); border-radius: 12px; background: #fff; padding: 24px; }
+.gis-panel h3 { font-size: 25px; }
+.gis-panel > p { margin-top: 10px; }
+.gis-panel hr { margin: 16px 0; color: var(--garis); opacity: 1; }
+.gis-panel-kepala { display: flex; align-items: center; gap: 10px; }
+.gis-panel-kepala h3 { margin-right: auto; }
+.gis-lencana { background: var(--lembut); color: var(--hijau); font-weight: 600; font-size: 14px; padding: 5px 12px; border-radius: 6px; white-space: nowrap; }
+.gis-tutup { border: 0; background: none; color: var(--teks); width: 36px; height: 36px; border-radius: 6px; }
+.gis-panel dl { margin: 0; display: grid; gap: 11px; }
+.gis-panel dl div { display: flex; justify-content: space-between; gap: 16px; }
+.gis-panel dt { font-weight: 400; }
+.gis-panel dd { margin: 0; color: var(--hijau); font-weight: 600; text-align: right; }
+.gis-status { display: inline-flex; align-items: center; gap: 7px; }
+.gis-status::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--w); }
+.gis-sudut { background: var(--lembut); border-radius: 8px; padding: 14px 16px; margin: 16px 0; font-size: 14px; color: var(--hijau); }
+.gis-sudut summary { display: flex; justify-content: space-between; cursor: pointer; }
+.gis-sudut small { color: var(--teks); }
+.gis-sudut ol { list-style: none; margin: 10px 0 0; padding: 0; counter-reset: t; display: grid; gap: 9px; }
+.gis-sudut li { counter-increment: t; display: grid; grid-template-columns: 34px 1fr 1fr; align-items: center; text-align: right; font-variant-numeric: tabular-nums; }
+.gis-sudut li::before { content: counter(t); width: 20px; height: 20px; border-radius: 50%; background: var(--hijau); color: #fff; font-size: 12px; font-weight: 600; display: grid; place-items: center; }
+.gis-utama { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 46px; border-radius: 30px; background: var(--hijau); color: #fff; font-weight: 600; font-size: 15px; }
+.gis-utama:hover { color: #fff; background: #26534a; }
+.gis-legenda { display: flex; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin-top: 20px; font-size: 14px; }
+.gis-legenda > div { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.gis-legenda a { color: var(--hijau); font-weight: 600; }
+.gis-kunci { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 8px; vertical-align: -2px; }
+.gis .gis-catatan { font-size: 14px; margin-top: 12px; }
+
+.gis-daftar { background: #fff; border: 1px solid var(--garis); border-radius: 10px; overflow: hidden; }
+.gis-daftar > p { padding: 28px; text-align: center; }
+.gis-daftar button, .gis-ringkas button { display: flex; align-items: center; gap: 14px; width: 100%; border: 0; background: none; text-align: left; color: var(--hijau); }
+.gis-daftar button { padding: 14px 20px; min-height: 72px; }
+.gis-daftar button + button { border-top: 1px solid var(--garis); }
+.gis-daftar button:hover, .gis-ringkas button:hover { background: var(--lembut); }
+.gis-daftar button > i, .gis-ringkas button > i { flex: none; width: 36px; height: 36px; border-radius: 50%; background: #faeed8; color: #855210; font: 600 14px/36px inherit; line-height: 36px; font-style: normal; font-weight: 600; font-size: 14px; text-align: center; }
+.gis-daftar span, .gis-ringkas span { flex: 1; min-width: 0; }
+.gis-daftar b, .gis-ringkas b { display: block; font-weight: 600; font-size: 17px; }
+.gis-ringkas b { font-size: 16px; }
+.gis-daftar small, .gis-ringkas small { color: var(--teks); font-size: 14px; }
+.gis-daftar strong, .gis-ringkas strong { font-weight: 600; white-space: nowrap; }
+.gis-daftar em { width: 170px; text-align: right; font-style: normal; font-weight: 500; font-size: 15px; }
+.gis-daftar em i { margin-left: 8px; }
+.gis-ringkas { display: grid; gap: 6px; margin: 0 -10px; }
+.gis-ringkas button { padding: 9px 10px; border-radius: 8px; }
+.gis-tombol { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 14px; border: 1px solid var(--garis); border-radius: 6px; background: #fff; color: var(--hijau); font-weight: 600; font-size: 15px; white-space: nowrap; }
+.gis-tombol:hover:not(:disabled) { background: var(--lembut); color: var(--hijau); }
+.gis-tombol:disabled { background: #e3e7ee; border-color: #e3e7ee; color: #7c8896; cursor: not-allowed; }
+.gis-tombol.utama { background: var(--hijau); border-color: var(--hijau); color: #fff; }
+.gis-tombol.utama:hover:not(:disabled) { background: #26534a; }
+.gis-tombol.utama:disabled { background: #e3e7ee; border-color: #e3e7ee; color: #7c8896; }
+.gis-lainnya { margin: 18px auto 0; display: flex; }
+.gis button:focus-visible, .gis select:focus-visible, .gis-admin button:focus-visible, .gis-admin a:focus-visible, .gis-peta button:focus-visible { outline: 3px solid var(--emas); outline-offset: 2px; }
+
+/* Elemen di dalam peta */
+.gis-peta .leaflet-bar { border: 0; box-shadow: 0 1px 5px rgba(0, 0, 0, .35); border-radius: 5px; overflow: hidden; }
+.gis-peta .leaflet-bar a, .gis-alat button { width: 36px; height: 36px; line-height: 36px; color: #1b3c35; background: #fff; border: 0; border-bottom: 1px solid #dce5e3; display: block; font-size: 15px; padding: 0; text-align: center; }
+.gis-peta .leaflet-bar a { font-size: 20px; }
+.gis-alat button:last-child { border-bottom: 0; }
+.gis-alat button:hover { background: #f0f6f3; }
+.gis-peta .leaflet-control-layers { border: 0; border-radius: 6px; color: #1b3c35; font-size: 14px; }
+.gis-peta .leaflet-control-layers label { margin: 5px 0; }
+.gis-label { pointer-events: none; }
+.gis-label span { position: absolute; transform: translate(-50%, -50%); background: #fff; color: #1b3c35; font-weight: 700; font-size: 14px; line-height: 1; padding: 7px 11px; border-radius: 5px; white-space: nowrap; }
+.gis-label.aktif span { background: #1b3c35; color: #fff; }
+.gis-label-jalan span { background: rgba(20, 40, 36, .85); color: #fff; font-size: 12px; font-weight: 600; padding: 5px 8px; }
+.gis-jauh .gis-label { display: none; }
+.gis-pusat span { display: block; width: 22px; height: 22px; border-radius: 50%; background: #f0503c; border: 4px solid #fff; box-shadow: 0 1px 5px rgba(0, 0, 0, .5); }
+.gis-titik span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: #fff; border: 2px solid #fff; box-shadow: 0 1px 5px rgba(0, 0, 0, .45); font-size: 13px; }
+.gis-popup { display: grid; gap: 5px; font-size: 14px; line-height: 1.4; color: #596e69; }
+.gis-popup strong { font-size: 16px; color: #1b3c35; }
+.gis-popup b { color: #1b3c35; }
+.gis-popup small { font-size: 12px; }
+.gis-popup a { font-weight: 700; color: #17695a !important; }
+.gis-jarak { background: #17785f; color: #fff; border: 0; font-weight: 700; font-size: 13px; }
+.gis-jarak::before { display: none; }
+.gis-jarak.luar { background: #b3261e; }
+
+@media (max-width: 1199px) { .gis-isi { grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; } }
+@media (max-width: 991px) {
+  .gis-isi { display: block; }
+  .gis-bagian .gis-peta { height: min(520px, 68vh); }
+  .gis-bagian .gis-panel { position: fixed; inset: auto 0 0; z-index: 9999; height: auto; max-height: 72vh; border-radius: 16px 16px 0 0; box-shadow: 0 -8px 30px rgba(0, 0, 0, .25); transform: translateY(105%); visibility: hidden; transition: transform .22s ease-out, visibility .22s; }
+  .gis-bagian .gis-panel.terbuka { transform: none; visibility: visible; }
+}
+@media (max-width: 575px) {
+  .gis h2 { font-size: 25px; }
+  .gis-tab, .gis-cari, .gis-kepala .gis-saring { width: 100%; }
+  .gis-tab button { flex: 1; padding: 0 8px; font-size: 14px; }
+  .gis-cari input { width: 100%; }
+  .gis-saring select { flex: 1; min-width: 0; }
+  .gis-saring output { width: 100%; }
+  .gis-daftar button { padding: 14px; gap: 12px; }
+  .gis-daftar b { font-size: 16px; }
+  .gis-daftar em { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .gis-panel { transition: none !important; } }

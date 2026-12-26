@@ -60,243 +60,13 @@
         .booking-form {
             display: none;
         }
-
-          /* Loading Screen Styles */
-        .loading-screen {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: #1B3C35;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 9999;
-            opacity: 1;
-            transition: opacity 0.5s ease-in-out;
-        }
-
-        .loading-screen.fade-out {
-            opacity: 0;
-            pointer-events: none;
-        }
-
-        .loading-container {
-            text-align: center;
-            color: white;
-            animation: bounceIn 1s ease-in-out;
-        }
-
-        .logo-preloder {
-            width: 120px;
-            height: 120px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 30px;
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            animation: pulse 2s infinite;
-        }
-
-        .logo-preloder img {
-            font-size: 3rem;
-            color: white;
-        }
-
-        .loading-text {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin-bottom: 20px;
-            letter-spacing: 1px;
-        }
-
-        .loading-subtitle {
-            font-size: 1rem;
-            opacity: 0.9;
-            margin-bottom: 30px;
-        }
-
-        /* Spinner Styles */
-        .spinner-container {
-            position: relative;
-            width: 60px;
-            height: 60px;
-            margin: 0 auto 20px;
-        }
-
-        .spinner {
-            width: 60px;
-            height: 60px;
-            border: 4px solid rgba(255, 255, 255, 0.3);
-            border-top: 4px solid white;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-        }
-
-        .progress-bar-container {
-            width: 300px;
-            height: 6px;
-            background: rgba(255, 255, 255, 0.3);
-            border-radius: 3px;
-            overflow: hidden;
-            margin: 20px auto;
-        }
-
-        .progress-bar {
-            height: 100%;
-            background: white;
-            width: 0%;
-            border-radius: 3px;
-            transition: width 0.3s ease;
-        }
-
-        .percentage {
-            font-size: 1.1rem;
-            font-weight: 500;
-            margin-top: 10px;
-        }
-
-        /* Floating particles */
-        .particle {
-            position: absolute;
-            width: 8px;
-            height: 8px;
-            background: rgba(255, 255, 255, 0.6);
-            border-radius: 50%;
-            animation: float 3s infinite ease-in-out;
-        }
-
-        .particle:nth-child(1) {
-            top: 20%;
-            left: 20%;
-            animation-delay: 0s;
-        }
-
-        .particle:nth-child(2) {
-            top: 60%;
-            left: 80%;
-            animation-delay: 0.5s;
-        }
-
-        .particle:nth-child(3) {
-            top: 40%;
-            left: 10%;
-            animation-delay: 1s;
-        }
-
-        .particle:nth-child(4) {
-            top: 80%;
-            left: 40%;
-            animation-delay: 1.5s;
-        }
-
-        .particle:nth-child(5) {
-            top: 10%;
-            left: 70%;
-            animation-delay: 2s;
-        }
-
-        /* Animations */
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        @keyframes pulse {
-            0%, 100% { 
-                transform: scale(1);
-                box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
-            }
-            50% { 
-                transform: scale(1.05);
-                box-shadow: 0 0 0 20px rgba(255, 255, 255, 0);
-            }
-        }
-
-        @keyframes bounceIn {
-            0% {
-                transform: scale(0.3);
-                opacity: 0;
-            }
-            50% {
-                transform: scale(1.05);
-                opacity: 0.8;
-            }
-            70% {
-                transform: scale(0.9);
-                opacity: 0.9;
-            }
-            100% {
-                transform: scale(1);
-                opacity: 1;
-            }
-        }
-
-        @keyframes float {
-            0%, 100% {
-                transform: translateY(0px);
-                opacity: 0.7;
-            }
-            50% {
-                transform: translateY(-20px);
-                opacity: 1;
-            }
-        }
-
-        /* Content after loading */
-        .main-content {
-            min-height: 100vh;
-            background: #f8f9fa;
-            display: none;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .welcome-card {
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            text-align: center;
-            max-width: 500px;
-        }
-
-        .welcome-icon {
-            font-size: 4rem;
-            color: #28a745;
-            margin-bottom: 20px;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .loading-container {
-                padding: 20px;
-            }
-            
-            .logo {
-                width: 100px;
-                height: 100px;
-            }
-            
-            .logo img {
-                font-size: 2.5rem;
-            }
-            
-            .loading-text {
-                font-size: 1.3rem;
-            }
-            
-            .progress-bar-container {
-                width: 250px;
-            }
-        }
     </style>
+    <?php if ($page === 'v_peta_gis'): ?>
+    <link rel="stylesheet" href="<?= base_url('gis/vendor/leaflet/leaflet.css') ?>">
+    <link rel="stylesheet" href="<?= base_url('gis/css/gis.css') ?>?v=<?= filemtime(FCPATH . 'gis/css/gis.css') ?>">
+    <?php endif; ?>
   </head>
-  <body style="overflow: hidden;">
+  <body>
     <div class="site-mobile-menu site-navbar-target">
       <div class="site-mobile-menu-header">
         <div class="site-mobile-menu-close">
@@ -319,6 +89,7 @@
                 <li class="<?= (uri_string() == 'feature') ? 'active' : ''; ?>"><a href="<?= base_url('feature') ?>">Feature</a></li>
                 <li class="<?= (uri_string() == '360View') ? 'active' : ''; ?>"><a href="<?= base_url('360View') ?>">360° View</a></li>
                 <li class="<?= (uri_string() == 'price') ? 'active' : ''; ?>"><a href="<?= base_url('price') ?>">Price</a></li>
+                <li class="<?= (uri_string() == 'peta-gis') ? 'active' : ''; ?>"><a href="<?= base_url('peta-gis') ?>">Peta GIS</a></li>
                 <?php $isActive = in_array(uri_string(), ['kpr', 'booking-tour']); ?>
                 <li class="has-children <?= $isActive ? 'active' : ''; ?>">
                   <a href="#">Tour & KPR</a>
@@ -368,6 +139,7 @@
               <li><a href="<?= base_url('feature') ?>">Feature</a></li>
               <li><a href="<?= base_url('360View') ?>">360° View</a></li>
               <li><a href="<?= base_url('price') ?>">Price</a></li>
+              <li><a href="<?= base_url('peta-gis') ?>">Peta GIS</a></li>
               <li><a href="<?= base_url('kpr') ?>">Simulasi KPR</a></li>
               <li><a href="<?= base_url('contact') ?>">Contact Us</a></li>
             </ul>
@@ -438,50 +210,13 @@
           </a>
         </div>
         <?php endforeach; ?>
-        <a class='close-chat' href='javascript:void'>×</a>
+        <a class='close-chat' href='#whatsapp-chat'>×</a>
       </div>
-  <a class='blantershow-chat' href='javascript:void' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
-
-   <!-- Loading Screen -->
-    <div id="mainContent"></div>
-
-    <div class="loading-screen" id="loadingScreen">
-        <!-- Floating Particles -->
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        
-        <div class="loading-container">
-            <!-- Logo -->
-            <div class="logo-preloder">
-               <img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="" style="height:50px;"></span>
-            </div>
-            
-            <!-- Loading Text -->
-            <div class="loading-text">Loading</div>
-            <div class="loading-subtitle">Please wait while we prepare everything...</div>
-            
-            <!-- Spinner -->
-            <div class="spinner-container">
-                <div class="spinner"></div>
-            </div>
-            
-            <!-- Progress Bar -->
-            <div class="progress-bar-container">
-                <div class="progress-bar" id="progressBar"></div>
-            </div>
-            
-            <!-- Percentage -->
-            <div class="percentage" id="percentage">0%</div>
-        </div>
-    </div>
+  <a class='blantershow-chat' href='#whatsapp-chat' title='Show Chat'><i class='fab fa-whatsapp'></i>Hallo, ada yang bisa saya bantu?</a>
 
   <!-- Lightbox JS --> 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/id.js"></script>
+
   <!-- bootstrap libary JS -->
   <script src="<?= base_url('web_naila_residence') ?>/js/bootstrap.bundle.min.js"></script>
   <!-- slider JS -->
@@ -494,16 +229,12 @@
   <!-- my JS -->
   <script src="<?= base_url('web_naila_residence') ?>/js/app.js"></script>
 
-  </body>
-  <script type="text/javascript">
-    $(document).on("click",".show",function(){
-      var a=document.getElementById("chat-input");
-    if(""!=a.value){
-      var b=$("#get-number").text(),value,d="https://web.whatsapp.com/send",e=b,f="&text="+c;if(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent))var d="whatsapp://send";var g=d+"?phone="+e+f;window.open(g, '_blank')}}),$(document).on("click",".informasi",function(){document.getElementById("get-number").innerHTML=$(this).children(".my-number").text(),$(".start-chat,.get-new").addClass("show").removeClass("hide"),$(".home-chat,.head-home").addClass("hide").removeClass("show"),document.getElementById("get-nama").innerHTML=$(this).children(".info-chat").children(".chat-nama").text(),
-      document.getElementById("get-label").innerHTML=$(this).children(".info-chat").children(".chat-label").text()}),$(document).on("click",".close-chat",function(){$("#whatsapp-chat").addClass("hide").removeClass("show")}),$(document).on("click",".blantershow-chat",function(){$("#whatsapp-chat").addClass("show").removeClass("hide")
-    });
-  </script>
-  <!-- booking tour js -->
+  <?php if ($page === 'v_peta_gis'): ?>
+  <?= view('gis/v_skrip', ['skrip' => ['gis-publik.js'], 'geoman' => false]) ?>
+  <?php endif; ?>
+  <?php if ($page === 'v_booking-tour'): ?>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/id.js"></script>
   <script>
         let selectedDate = null;
         let selectedTimeSlot = null;
@@ -516,7 +247,10 @@
             dateFormat: "Y-m-d",
             onChange: function(selectedDates, dateStr, instance) {
                 selectedDate = dateStr;
-                loadTimeSlots(dateStr);
+                selectedTimeSlot = null;
+                document.getElementById('bookingForm').style.display = 'none';
+                document.getElementById('timeSlotsCard').style.display = 'none';
+                if (dateStr) loadTimeSlots(dateStr);
             }
         });
 
@@ -525,6 +259,7 @@
             fetch(`<?= base_url('get-available-slots') ?>?date=${date}`)
                 .then(response => response.json())
                 .then(data => {
+                    if (date !== selectedDate) return;
                     if (data.error) {
                         alert(data.error);
                         return;
@@ -534,6 +269,7 @@
                     document.getElementById('timeSlotsCard').style.display = 'block';
                 })
                 .catch(error => {
+                    if (date !== selectedDate) return;
                     console.error('Error:', error);
                     alert('Gagal memuat slot waktu');
                 });
@@ -544,13 +280,7 @@
             const container = document.getElementById('timeSlots');
             container.innerHTML = '';
             
-            const allSlots = [
-                {start: '08:00', end: '10:00', label: '08:00 - 10:00'},
-                {start: '10:00', end: '12:00', label: '10:00 - 12:00'},
-                {start: '14:00', end: '16:00', label: '14:00 - 16:00'},
-                {start: '16:00', end: '17:00', label: '16:00 - 17:00'}
-            ];
-            
+            const allSlots = <?= json_encode($slots) ?>;
             allSlots.forEach(slot => {
                 const isAvailable = slots.some(availableSlot => 
                     availableSlot.start === slot.start && availableSlot.end === slot.end
@@ -559,7 +289,7 @@
                 const slotElement = document.createElement('div');
                 slotElement.className = `time-slot ${isAvailable ? 'available' : 'unavailable'}`;
                 slotElement.innerHTML = `
-                    <strong>${slot.label}</strong>
+                    <strong>${slot.start} - ${slot.end}</strong>
                     <small class="d-block">${isAvailable ? 'Tersedia' : 'Tidak Tersedia'}</small>
                 `;
                 
@@ -640,10 +370,7 @@
                 if (data.success) {
                     window.location.href = `<?= base_url('booking-success') ?>/${data.booking_id}`;
                 } else {
-                    alert(data.message || 'Gagal menyimpan booking');
-                    if (data.errors) {
-                        console.log('Validation errors:', data.errors);
-                    }
+                    alert(data.errors ? Object.values(data.errors).join('\n') : data.message);
                 }
             })
             .catch(error => {
@@ -652,171 +379,10 @@
             });
         });
 
-         // Validasi nomor HP
-        document.getElementById('customer_phone').addEventListener('input', function(e) {
-            let value = e.target.value;
-            if (!value.startsWith('628') && value.length > 0) {
-                e.target.value = '628' + value.replace(/^628/, '');
-            }
+        document.getElementById('customer_phone').addEventListener('input', function () {
+            this.value = this.value.replace(/[^0-9]/g, '').replace(/^08/, '628');
         });
     </script>
-    <!-- Loading functionality -->
-    <script>
-    class LoadingScreen {
-        constructor() {
-            this.loadingScreen = document.getElementById('loadingScreen');
-            this.mainContent = document.getElementById('mainContent');
-            this.progressBar = document.getElementById('progressBar');
-            this.percentage = document.getElementById('percentage');
-            this.currentProgress = 0;
-            this.targetProgress = 0;
-            this.isLoading = false;
-        }
-
-        
-        // Start loading process
-        startLoading() {
-            this.isLoading = true;
-            this.currentProgress = 0;
-            this.targetProgress = 0;
-
-            // Prevent scrolling during loading
-            document.body.style.overflow = 'hidden';
-
-            // Show loading screen
-            this.loadingScreen.classList.remove('fade-out');
-            this.loadingScreen.style.display = 'flex';
-            this.mainContent.style.display = 'none';
-
-            // Update progress bar
-            this.updateProgressBar();
-
-            // Simulate loading steps
-            this.simulateLoading();
-        }
-
-        // Simulate loading process
-        simulateLoading() {
-            const steps = [
-                { progress: 20, delay: 300, message: 'Initializing...' },
-                { progress: 45, delay: 200, message: 'Loading resources...' },
-                { progress: 70, delay: 400, message: 'Processing data...' },
-                { progress: 90, delay: 500, message: 'Finalizing...' },
-                { progress: 100, delay: 300, message: 'Complete!' }
-            ];
-
-            let currentStep = 0;
-
-            const processStep = () => {
-                if (currentStep < steps.length && this.isLoading) {
-                    const step = steps[currentStep];
-                    this.targetProgress = step.progress;
-
-                    // Update subtitle text
-                    const subtitle = document.querySelector('.loading-subtitle');
-                    subtitle.textContent = step.message;
-
-                    setTimeout(() => {
-                        currentStep++;
-                        processStep();
-                    }, step.delay);
-                } else if (this.isLoading) {
-                    // Loading complete
-                    setTimeout(() => {
-                        this.completeLoading();
-                    }, 500);
-                }
-            };
-
-            processStep();
-        }
-
-        // Update progress bar animation
-        updateProgressBar() {
-            const animate = () => {
-                if (this.currentProgress < this.targetProgress) {
-                    this.currentProgress += 1;
-                    this.progressBar.style.width = this.currentProgress + '%';
-                    this.percentage.textContent = this.currentProgress + '%';
-
-                    // Add some randomness to make it more natural
-                    const delay = Math.random() * 20 + 10;
-                    setTimeout(animate, delay);
-                } else if (this.isLoading) {
-                    // Continue checking for updates
-                    setTimeout(animate, 50);
-                }
-            };
-
-            animate();
-        }
-
-        // Complete loading process
-        completeLoading() {
-            this.isLoading = false;
-
-            // Fade out loading screen
-            this.loadingScreen.classList.add('fade-out');
-
-            // Allow scrolling again
-            document.body.style.overflow = 'hidden';
-
-            // Show main content after fade out
-            setTimeout(() => {
-                this.loadingScreen.style.display = 'none';
-                this.mainContent.style.display = 'flex';
-            }, 500);
-        }
-
-        // Stop loading (for manual control)
-        stopLoading() {
-            this.isLoading = false;
-            this.completeLoading();
-        }
-    }
-
-    // Initialize loading screen
-    const loader = new LoadingScreen();
-
-    // Auto start loading on DOM ready (faster than full window load)
-    document.addEventListener('DOMContentLoaded', () => {
-        loader.startLoading();
-    });
-
-    // Function to show loading again (for demo)
-    function showLoading() {
-        loader.startLoading();
-    }
-
-    // Additional utility functions
-    function showLoadingWithCustomDuration(duration) {
-        loader.startLoading();
-        setTimeout(() => {
-            loader.stopLoading();
-        }, duration);
-    }
-
-    // Add some interactive effects
-    document.addEventListener('DOMContentLoaded', () => {
-        // Add click effect to logo
-        const logo = document.querySelector('.logo');
-        logo.addEventListener('click', () => {
-            logo.style.animation = 'none';
-            setTimeout(() => {
-                logo.style.animation = 'pulse 2s infinite';
-            }, 10);
-        });
-
-        // Add keyboard shortcuts
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'l' || e.key === 'L') {
-                showLoading();
-            }
-            if (e.key === 'Escape') {
-                loader.stopLoading();
-            }
-        });
-    });
-</script>
-
+  <?php endif; ?>
+  </body>
 </html>

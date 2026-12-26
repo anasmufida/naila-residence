@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Web Naila Resience</title>
+    <title>Admin Web Naila Residence</title>
     <link rel="icon"  type="image/png" href="<?= base_url('web_naila_residence') ?>/images/logo-web.png" />
 
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -21,8 +21,6 @@
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/vendors/choices.js/choices.min.css" />
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/css/app.css">
     <link rel="stylesheet" href="<?= base_url('backEnd_template') ?>/assets/css/mycss.css">
-    <link rel="shortcut icon" href="<?= base_url('backEnd_template') ?>/assets/images/favicon.svg" type="image/x-icon">\
-    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
 
     <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="pragma" content="no-cache" />
@@ -60,6 +58,7 @@
             padding: 10px 20px;
         }
     </style>
+    <?= $this->renderSection('styles') ?>
 
 </head>
 
@@ -71,6 +70,9 @@
         </div>
         
         <div id="main">
+            <button type="button" class="burger-btn btn btn-outline-primary d-xl-none mb-3" aria-controls="sidebar" aria-label="Buka menu admin">
+                <i class="bi bi-list"></i> Menu
+            </button>
             <?= $this->renderSection('content') ?>
         </div>
         <footer>
@@ -83,15 +85,10 @@
     <script src="<?= base_url('backEnd_template') ?>/assets/vendors/perfect-scrollbar/perfect-scrollbar.min.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/js/bootstrap.bundle.min.js"></script>
 
-    <script src="<?= base_url('backEnd_template') ?>/assets/vendors/apexcharts/apexcharts.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/vendors/fontawesome/all.min.js"></script>
-    <script src="<?= base_url('backEnd_template') ?>/assets/js/pages/dashboard.js"></script>
 
-    <script src="<?= base_url('backEnd_template') ?>/assets/vendors/perfect-scrollbar/perfect-scrollbar.min.js"></script>
-    <script src="<?= base_url('backEnd_template') ?>/assets/js/bootstrap.bundle.min.js"></script>
 
     <script src="<?= base_url('backEnd_template') ?>/assets/vendors/simple-datatables/simple-datatables.js"></script>
-    <script src="<?= base_url('backEnd_template') ?>/assets/vendors/choices.js/choices.min.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/vendors/choices.js/choices.min.js"></script>
     <script src="<?= base_url('backEnd_template') ?>/assets/js/main.js"></script>
     <!-- my js -->
@@ -111,7 +108,7 @@
             });
             <?php endif; ?>           
             <?php if (session()->getFlashdata('failed')) : ?>
-                Notiflix.Notify.success('<?= session()->getFlashdata('failed'); ?>', {
+                Notiflix.Notify.failure('<?= session()->getFlashdata('failed'); ?>', {
                     position: 'right-top', // Posisi atas tengah
                     timeout: 4000, // Durasi dalam milidetik
                     clickToClose: true, // Menutup saat diklik
@@ -120,7 +117,7 @@
                 });
             <?php endif; ?>   
             <?php if (session()->getFlashdata('delete-success')) : ?>
-                Notiflix.Notify.failure('<?= session()->getFlashdata('delete-success'); ?>', {
+                Notiflix.Notify.success('<?= session()->getFlashdata('delete-success'); ?>', {
                     position: 'right-top', // Posisi atas tengah
                     timeout: 4000, // Durasi dalam milidetik
                     clickToClose: true, // Menutup saat diklik
@@ -130,5 +127,6 @@
             <?php endif; ?>   
     });
 </script>
+<?= $this->renderSection('scripts') ?>
 </body>
 </html>

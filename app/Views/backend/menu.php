@@ -2,7 +2,7 @@
 <div class="sidebar-header">
                     <div class="d-flex justify-content-between">
                         <div class="logo" style="margin-left: 18px;">
-                            <a href="index.html" class="text-white">Naila <span style="color:#d1a04b;">Residence</span></a>
+                            <a href="<?= base_url('admin/dashboard') ?>" class="text-white">Naila <span style="color:#d1a04b;">Residence</span></a>
                         </div>
                         <div class="toggler">
                             <a href="#" class="sidebar-hide d-xl-none d-block"><i class="bi bi-x bi-middle"></i></a>
@@ -12,7 +12,7 @@
                 <div class="sidebar-menu">
                     <ul class="menu">
 
-                        <li class="sidebar-item  <?= (uri_string() == 'admin/dashboard') ? 'active' : ''; ?>">
+                        <li class="sidebar-item  <?= in_array(uri_string(), ['admin/dashboard', 'admin/booking-tour'], true) ? 'active' : ''; ?>">
                             <a href="<?= base_url('admin/dashboard') ?>" class="sidebar-link">
                                 <i class="text-white bi bi-speedometer2"></i>
                                 <span class="text-white">Dashboard</span>
@@ -77,6 +77,23 @@
                             </a>
                         </li>
                          
+                        <li class="sidebar-title text-white">Peta GIS</li>
+
+                        <?php foreach ([
+                            ['admin/gis', 'fa-map-marked-alt', 'Kelola Peta'],
+                            ['admin/gis/denah', 'fa-draw-polygon', 'Tambah Denah'],
+                            ['admin/gis/fasilitas', 'fa-map-marker-alt', 'Fasilitas Terdekat'],
+                            ['admin/gis/lokasi', 'fa-crosshairs', 'Pengaturan Lokasi'],
+                        ] as [$url, $ikon, $teks]): ?>
+                        <?php $aktif = $url === 'admin/gis' ? uri_string() === $url : str_starts_with(uri_string(), $url); ?>
+                        <li class="sidebar-item <?= $aktif ? 'active' : ''; ?>">
+                            <a href="<?= base_url($url) ?>" class="sidebar-link">
+                                <i class="text-white fas <?= $ikon ?>"></i>
+                                <span class="text-white"><?= $teks ?></span>
+                            </a>
+                        </li>
+                        <?php endforeach; ?>
+
                         <li class="sidebar-title text-white">profile</li>
 
                         <li class="sidebar-item <?= (uri_string() == 'admin/profile') ? 'active' : ''; ?>">

@@ -13,6 +13,10 @@ $routes->get('price', 'Frontend::price');
 $routes->get('kpr', 'Frontend::kpr');
 $routes->get('contact', 'Frontend::contact');
 
+// Peta GIS
+$routes->get('peta-gis', 'PetaGis::index');
+$routes->get('peta-gis/data', 'PetaGis::data');
+
 $routes->get('booking-tour', 'Frontend::bookingTour');
 $routes->get('booking-success/(:num)', 'Frontend::bookingSuccess/$1');
 $routes->get('get-available-slots', 'Frontend::getAvailableSlots');
@@ -68,6 +72,28 @@ $routes->group('admin',  function($routes) {
     // footer
     $routes->get('footer', 'Admin\Footer::index');
     $routes->post('footer/update', 'Admin\Footer::updateFooter');
+
+    // peta gis (filterAdmin berlaku untuk admin/*)
+    $routes->get('gis', 'Admin\Gis::index');
+    $routes->get('gis/data', 'Admin\Gis::data');
+    $routes->get('gis/denah', 'Admin\Gis::denah');
+    $routes->get('gis/fasilitas', 'Admin\Gis::daftarFasilitas');
+    $routes->get('gis/fasilitas/tambah', 'Admin\Gis::formFasilitas');
+    $routes->get('gis/fasilitas/edit/(:num)', 'Admin\Gis::formFasilitas/$1');
+    $routes->get('gis/lokasi', 'Admin\Gis::lokasi');
+    $routes->group('gis', ['filter' => 'csrf'], static function ($routes) {
+        $routes->post('kavling/simpan', 'Admin\Gis::simpanKavling');
+        $routes->post('kavling/simpan/(:num)', 'Admin\Gis::simpanKavling/$1');
+        $routes->post('kavling/status/(:num)', 'Admin\Gis::ubahStatus/$1');
+        $routes->post('kavling/hapus/(:num)', 'Admin\Gis::hapusKavling/$1');
+        $routes->post('jalan/simpan', 'Admin\Gis::simpanJalan');
+        $routes->post('jalan/simpan/(:num)', 'Admin\Gis::simpanJalan/$1');
+        $routes->post('jalan/hapus/(:num)', 'Admin\Gis::hapusJalan/$1');
+        $routes->post('fasilitas/simpan', 'Admin\Gis::simpanFasilitas');
+        $routes->post('fasilitas/simpan/(:num)', 'Admin\Gis::simpanFasilitas/$1');
+        $routes->post('fasilitas/hapus/(:num)', 'Admin\Gis::hapusFasilitas/$1');
+        $routes->post('lokasi/simpan', 'Admin\Gis::simpanLokasi');
+    });
 
     //profile
     $routes->get('profile', 'Admin\Profile::index');

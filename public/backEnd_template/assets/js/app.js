@@ -1,10 +1,12 @@
-let dataTable = new simpleDatatables.DataTable(
+if (document.getElementById("table1")) {
+  let dataTable = new simpleDatatables.DataTable(
     document.getElementById("table1")
   )
   // Move "per page dropdown" selector element out of label
   // to make it work with bootstrap 5. Add bs5 classes.
   function adaptPageDropdown() {
     const selector = dataTable.wrapper.querySelector(".dataTable-selector")
+    if (!selector) return
     selector.parentNode.parentNode.insertBefore(selector, selector.parentNode)
     selector.classList.add("form-select")
   }
@@ -50,3 +52,5 @@ let dataTable = new simpleDatatables.DataTable(
   
   // Re-patch pagination after the page was changed
   dataTable.on("datatable.page", adaptPagination)
+
+}

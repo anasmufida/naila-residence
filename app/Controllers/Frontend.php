@@ -104,6 +104,7 @@ class Frontend extends BaseController
     {
         $data = [
             'page' => 'v_booking-tour',
+            'slots' => ModelBookingTour::SLOTS,
             'data_cta' => $this->modelCta->findAll(),
             'data_footer' => $this->modelFooter->dataFooter()
         ];
@@ -111,11 +112,20 @@ class Frontend extends BaseController
         return view('web_naila_residence', $data);
     }
 
+    private function validTourDate($date): bool
+    {
+        return is_string($date)
+            && preg_match('/^\d{4}-\d{2}-\d{2}$/D', $date)
+            && date('Y-m-d', strtotime($date) ?: 0) === $date
+            && $date >= date('Y-m-d')
+            && $date <= date('Y-m-d', strtotime('+30 days'));
+    }
+
     public function getAvailableSlots()
     {
         $date = $this->request->getGet('date');
         
-        if (!$date || strtotime($date) < strtotime(date('Y-m-d'))) {
+        if (!$this->validTourDate($date)) {
             return $this->response->setJSON(['error' => 'Tanggal tidak valid']);
         }
 
@@ -140,12 +150,17 @@ class Frontend extends BaseController
             'notes' => $this->request->getPost('notes')
         ];
 
-        // Validasi tanggal tidak boleh masa lalu
-        if (strtotime($data['booking_date']) < strtotime(date('Y-m-d'))) {
+        if (!$this->validTourDate($data['booking_date'])) {
             return $this->response->setJSON([
                 'success' => false,
-                'message' => 'Tanggal booking tidak boleh di masa lalu'
+                'message' => 'Pilih tanggal hari ini hingga 30 hari ke depan.'
             ]);
+        }
+
+        $slot = ['start' => $data['booking_time_start'], 'end' => $data['booking_time_end']];
+        if (!in_array($slot, ModelBookingTour::SLOTS, true)
+            || $data['booking_date'] . ' ' . $slot['start'] <= date('Y-m-d H:i')) {
+            return $this->response->setJSON(['success' => false, 'message' => 'Pilih jam tour yang masih tersedia.']);
         }
 
         // Cek ketersediaan slot waktu
@@ -161,10 +176,12 @@ class Frontend extends BaseController
         }
 
         if ($this->modelBookingTour->save($data)) {
+            $id = (int) $this->modelBookingTour->getInsertID();
+            session()->set('tour_bookings', array_merge(session('tour_bookings') ?? [], [$id]));
             return $this->response->setJSON([
                 'success' => true,
                 'message' => 'Booking berhasil! Silakan tunggu konfirmasi admin.',
-                'booking_id' => $this->modelBookingTour->getInsertID()
+                'booking_id' => $id
             ]);
         } else {
             return $this->response->setJSON([
@@ -177,13 +194,13 @@ class Frontend extends BaseController
 
     public function bookingSuccess($id = null)
     {
-        if (!$id) {
-            return redirect()->to('/calendar-booking');
+        if (!in_array((int) $id, session('tour_bookings') ?? [], true)) {
+            return redirect()->to(base_url('booking-tour'));
         }
 
         $booking = $this->modelBookingTour->find($id);
         if (!$booking) {
-            return redirect()->to('/calendar-booking');
+            return redirect()->to(base_url('booking-tour'));
         }
 
         $data = [

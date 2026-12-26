@@ -6,6 +6,13 @@ use CodeIgniter\Model;
 
 class ModelBookingTour extends Model
 {
+    public const SLOTS = [
+        ['start' => '08:00', 'end' => '10:00'],
+        ['start' => '10:00', 'end' => '12:00'],
+        ['start' => '14:00', 'end' => '16:00'],
+        ['start' => '16:00', 'end' => '17:00']
+    ];
+
     protected $table = 'booking_tour';
     protected $primaryKey = 'id';
     protected $useAutoIncrement = true;
@@ -63,15 +70,11 @@ class ModelBookingTour extends Model
     // Get available time slots untuk tanggal tertentu
     public function getAvailableTimeSlots($date)
     {
-        $timeSlots = [
-            ['start' => '08:00', 'end' => '10:00'],
-            ['start' => '10:00', 'end' => '12:00'],
-            ['start' => '14:00', 'end' => '16:00'],
-            ['start' => '16:00', 'end' => '17:00']
-        ];
-
         $availableSlots = [];
-        foreach ($timeSlots as $slot) {
+        foreach (self::SLOTS as $slot) {
+            if ($date . ' ' . $slot['start'] <= date('Y-m-d H:i')) {
+                continue;
+            }
             if ($this->isTimeSlotAvailable($date, $slot['start'], $slot['end'])) {
                 $availableSlots[] = $slot;
             }

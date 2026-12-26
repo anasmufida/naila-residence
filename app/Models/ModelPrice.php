@@ -11,7 +11,7 @@ class ModelPrice extends Model
               ->where('id_price_image', 1)->get()->getRowArray();                          
     }
     public function updatePriceImage($data){
-         $this->db->table('price_image')
+         return $this->db->table('price_image')
                ->where('id_price_image', 1)
                ->update($data);
     }

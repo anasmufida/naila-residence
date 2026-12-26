@@ -33,8 +33,8 @@
                             <?php $no = 1; foreach ($bookings as $booking): ?>
                             <tr>
                                 <td><?= $no++ ?></td>
-                                <td><?= $booking['customer_name'] ?></td>
-                                <td><?= $booking['customer_phone'] ?></td>
+                                <td><?= esc($booking['customer_name']) ?></td>
+                                <td><?= esc($booking['customer_phone']) ?></td>
                                 <td><?= date('d/m/Y', strtotime($booking['booking_date'])) ?></td>
                                 <td><?= $booking['booking_time_start'] ?> - <?= $booking['booking_time_end'] ?></td>
                                 <td>

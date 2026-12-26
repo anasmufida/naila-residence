@@ -23,7 +23,7 @@
             <div class="col-lg-5 col-12">
                 <div id="auth-left">
                     <div class="auth-logo">
-                        <a href="index.html"><img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="Logo"></a>    
+                        <a href="<?= base_url('/') ?>"><img src="<?= base_url('web_naila_residence') ?>/images/logo-web.png" alt="Logo"></a>
                     </div>
                     <h6 class="auth-title">Naila <span>Residence</span></h6>
                         <?php

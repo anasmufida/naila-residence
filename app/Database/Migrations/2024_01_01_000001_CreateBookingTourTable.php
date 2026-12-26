@@ -56,7 +56,7 @@ class CreateBookingTourTable extends Migration
             ],
         ]);
         $this->forge->addKey('id', true);
-        $this->forge->createTable('booking_tour');
+        $this->forge->createTable('booking_tour', true);
     }
 
     public function down()

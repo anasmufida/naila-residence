@@ -1,30 +1,26 @@
- //video
 const videoModal = document.getElementById('videoModal');
 const videoPlayer = document.getElementById('ytplayer');
 
-// Event ketika modal dibuka
-videoModal.addEventListener('shown.bs.modal', function () {
-  videoPlayer.play(); // Mulai pemutaran video
-});
+if (videoModal && videoPlayer) {
+  videoModal.addEventListener('shown.bs.modal', () => {
+    videoPlayer.play().catch(() => {
+      // Kontrol video tetap tersedia jika browser memblokir autoplay.
+    });
+  });
+  videoModal.addEventListener('hidden.bs.modal', () => {
+    videoPlayer.pause();
+    videoPlayer.currentTime = 0;
+  });
+}
 
-// Event ketika modal ditutup
-videoModal.addEventListener('hidden.bs.modal', function () {
-  videoPlayer.pause(); // Hentikan video
-  videoPlayer.currentTime = 0; // Reset waktu ke awal
-});
-
-
-// notes jika dibutuhkan
-
-//video
-
-//  // Cek apakah halaman ini diakses pertama kali
-// const hasVisited = localStorage.getItem('hasVisitedWelcomePage');
-// if (!hasVisited) {
-//     // Jika belum pernah diakses, mainkan audio
-//     const audio = document.getElementById('welcomeAudio');
-//     audio.play();
-
-//     // Tandai bahwa halaman sudah pernah diakses
-//     localStorage.setItem('hasVisitedWelcomePage', 'true');
-// }
+const whatsappChat = document.getElementById('whatsapp-chat');
+if (whatsappChat) {
+  document.querySelectorAll('.blantershow-chat, .close-chat').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      const open = link.classList.contains('blantershow-chat');
+      whatsappChat.classList.toggle('show', open);
+      whatsappChat.classList.toggle('hide', !open);
+    });
+  });
+}

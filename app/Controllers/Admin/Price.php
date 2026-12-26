@@ -7,6 +7,8 @@ use App\Controllers\BaseController;
 
 class Price extends BaseController
 {
+    use HandlesImages;
+
     protected $modelPrice;
     public function __construct() {
         $this->modelPrice = new ModelPrice();
@@ -62,6 +64,10 @@ class Price extends BaseController
                 ],
             ];
  
+            $rules = array_intersect_key($rules, $this->request->getFiles());
+            if (!$rules) {
+                return redirect()->back()->with('failed', 'Pilih gambar terlebih dahulu.');
+            }
             $validation->setRules($rules);
  
             if (!$validation->withRequest($this->request)->run()) {
@@ -69,58 +75,18 @@ class Price extends BaseController
                  return redirect()->to(base_url('admin/price/image'));
             }
  
-            $image_price_1 = $this->request->getFile('image_price_1');
-            $image_price_2 = $this->request->getFile('image_price_2');
-            $image_price_3 = $this->request->getFile('image_price_3');
-            
-            // cek gambar, apakah tetap gambar lama
-            if ($image_price_1->getError() == 4) {
-                $price_1 = $this->request->getVar('image_price_1Lama');
-            } else {
-                $price_1 = $image_price_1->getName();
-                //pindahkan gambar
-                $image_price_1->move('web_naila_residence/images/', $price_1);
-    
-                //hapus gambar lama digantii gambar baru
-                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_1Lama'));
-            }
-
-            if ($image_price_2->getError() == 4) {
-                $price_2 = $this->request->getVar('image_price_2Lama');
-            } else {
-                $price_2 = $image_price_2->getName();
-
-                $image_price_2->move('web_naila_residence/images/', $price_2);
-
-                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_2Lama'));
-            }             
-            
-            if ($image_price_3->getError() == 4) {
-                $price_3 = $this->request->getVar('image_price_3Lama');
-            } else {
-                $price_3 = $image_price_3->getName();
-
-                $image_price_3->move('web_naila_residence/images/', $price_3);
-
-                unlink('web_naila_residence/images/' . $this->request->getVar('image_price_3Lama'));
-            } 
-
-            $data = [
-                'image_price_1' => $price_1,
-                'image_price_2' => $price_2,
-                'image_price_3' => $price_3
-            ];
-            $this->modelPrice->updatePriceImage($data);
-            if ($data) {
+            $data = $this->uploadedImages(array_keys($rules));
+            if ($data && $this->modelPrice->updatePriceImage($data)) {
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
                 return redirect()->to(base_url('admin/price/image'));
             }    
-            else if (!$data) {
+            else {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
                 return redirect()->to(base_url('admin/price/image'));
             } 
         } catch (\Exception $e) {
-            exit($e->getMessage());
+            log_message('error', 'Pembaruan admin gagal: {exception}', ['exception' => $e]);
+            return redirect()->back()->with('failed', 'Perubahan gagal disimpan. Silakan coba lagi.');
         }
     }
     
@@ -230,12 +196,13 @@ class Price extends BaseController
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
                 return redirect()->to(base_url('admin/price/cardOne'));
             }    
-            else if (!$data) {
+            else {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
                 return redirect()->to(base_url('admin/price/cardOne'));
             } 
         } catch (\Exception $e) {
-            exit($e->getMessage());
+            log_message('error', 'Pembaruan admin gagal: {exception}', ['exception' => $e]);
+            return redirect()->back()->with('failed', 'Perubahan gagal disimpan. Silakan coba lagi.');
         }
     }
     
@@ -345,12 +312,13 @@ class Price extends BaseController
                 session()->setFlashdata('success', 'Data berhasil ditambahkan');
                 return redirect()->to(base_url('admin/price/cardTwo'));
             }    
-            else if (!$data) {
+            else {
                 session()->setFlashdata('failed', 'Data gagal ditambahkan');
                 return redirect()->to(base_url('admin/price/cardTwo'));
             } 
         } catch (\Exception $e) {
-            exit($e->getMessage());
+            log_message('error', 'Pembaruan admin gagal: {exception}', ['exception' => $e]);
+            return redirect()->back()->with('failed', 'Perubahan gagal disimpan. Silakan coba lagi.');
         }
     }
 }

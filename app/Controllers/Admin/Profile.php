@@ -5,6 +5,8 @@ use App\Controllers\BaseController;
 use App\Models\ModelAuth;
 class Profile extends BaseController
 {
+    use HandlesImages;
+
     protected $modelAuth;
     public function __construct() {
         $this->modelAuth = new ModelAuth();
@@ -32,12 +34,10 @@ class Profile extends BaseController
                 'foto_user' => [
                     'label' => 'Foto User',
                     'rules' => [
-                        'uploaded[foto_user]',
                         'mime_in[foto_user,image/jpg,image/jpeg,image/gif,image/png]',
                         'max_size[foto_user,5096]',   
                     ],
                     'errors' => [
-                        'uploaded' => '{field} harus diisi dulu',
                         'mime_in' => '{field} harus berupa image/jpg,image/jpeg,image/gif,image/png',
                         'max_size' => '{field} Maksimal 5 mb',
                     ]
@@ -45,6 +45,9 @@ class Profile extends BaseController
                 ],
             ];
  
+            if (!$this->request->getFile('foto_user')) {
+                unset($rules['foto_user']);
+            }
             $validation->setRules($rules);
  
             if (!$validation->withRequest($this->request)->run()) {
@@ -52,30 +55,13 @@ class Profile extends BaseController
                  return redirect()->to(base_url('admin/profile'));
             }
              
-            if (!$id) {
-                throw new Exception("id tidak ditemukan");
-            }
-             
-            $foto_user = $this->request->getFile('foto_user');
-            $nama_user = $this->request->getPost('nama_user');
-
-            // cek gambar, apakah tetap gambar lama
-            if ($foto_user->getError() == 4) {
-                $foto = $this->request->getVar('fotoUser_lama');
-            } else {
-                $foto = $foto_user->getName();
-                //pindahkan gambar
-                $foto_user->move('backEnd_template/assets/foto_user/', $foto);
-
-                //hapus gambar lama digantii gambar baru
-                unlink('backEnd_template/assets/foto_user/' . $this->request->getVar('fotoUser_lama'));
+            if ((int) $id !== (int) session('id_user')) {
+                return redirect()->to(base_url('admin/profile'))->with('failed', 'Akun tidak sesuai.');
             }
 
-            $update = $this->modelAuth->update($id,[
-                'nama_user' => $nama_user,
-                'foto_user' => $foto,
-             ]
-            );
+            $data = $this->uploadedImages(['foto_user'], 'backEnd_template/assets/foto_user');
+            $data['nama_user'] = $this->request->getPost('nama_user');
+            $update = $this->modelAuth->update($id, $data);
 
             if ($update) {
                 session()->setFlashdata('success', 'Profile Berhasil Di Update');
@@ -87,7 +73,8 @@ class Profile extends BaseController
             } 
             
         } catch (\Exception $e) {
-            exit($e->getMessage());
+            log_message('error', 'Pembaruan admin gagal: {exception}', ['exception' => $e]);
+            return redirect()->back()->with('failed', 'Perubahan gagal disimpan. Silakan coba lagi.');
         }
     }
     public function updatePassword(){
@@ -127,7 +114,7 @@ class Profile extends BaseController
             }
             
 
-            $id_user = $this->request->getPost('id_user');
+            $id_user = session('id_user');
             $password_lama = $this->request->getPost('password_lama');
             $password_baru = $this->request->getPost('password_baru');
 
@@ -141,7 +128,8 @@ class Profile extends BaseController
                 return redirect()->to(base_url('admin/profile'));
             } 
         } catch (\Exception $e) {
-            exit($e->getMessage());
+            log_message('error', 'Pembaruan admin gagal: {exception}', ['exception' => $e]);
+            return redirect()->back()->with('failed', 'Perubahan gagal disimpan. Silakan coba lagi.');
         }
     }
 }
